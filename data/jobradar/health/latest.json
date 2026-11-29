@@ -1,12 +1,12 @@
 {
- "ts": "2026-11-28T09:00:56+00:00",
+ "ts": "2026-11-29T08:52:08+00:00",
  "sources": [
   {
    "name": "Novo Nordisk",
    "type": "successfactors",
    "ok": true,
-   "listed": 40,
-   "matched": 3,
+   "listed": 42,
+   "matched": 4,
    "problem": null,
    "streak": 0,
    "detail": null
@@ -18,7 +18,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs"
   },
   {
@@ -38,7 +38,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs"
   },
   {
@@ -68,8 +68,8 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 12,
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Copenhagen/Student-Assistant-in-PwC-s-Tax---Legal-Technology-Team_774559WD"
+   "streak": 13,
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs"
   },
   {
    "name": "Carlsberg",
@@ -128,7 +128,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 38,
+   "streak": 39,
    "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.jyskebank.dk/om-os/job-og-karriere/ledige-jobs"
   },
   {
@@ -145,7 +145,7 @@
    "name": "Bestseller",
    "type": "sitemap",
    "ok": true,
-   "listed": 759,
+   "listed": 749,
    "matched": 1,
    "problem": null,
    "streak": 0,
@@ -155,7 +155,7 @@
    "name": "L'Oréal Groupe",
    "type": "sitemap",
    "ok": true,
-   "listed": 1509,
+   "listed": 1485,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -178,7 +178,7 @@
    "listed": 0,
    "matched": 0,
    "problem": "mistænkelig",
-   "streak": 4,
+   "streak": 5,
    "detail": "0 opslag (sidst 69)"
   },
   {
@@ -198,8 +198,8 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
-   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/job/Headquarters/Senior-KYC-Insti-Analyst_R-19652"
+   "streak": 15,
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs"
   },
   {
    "name": "Finansministeriet",
@@ -255,7 +255,7 @@
    "name": "Pandora",
    "type": "sitemap",
    "ok": true,
-   "listed": 9455,
+   "listed": 9435,
    "matched": 1,
    "problem": null,
    "streak": 0,
@@ -385,7 +385,7 @@
    "name": "Amazon",
    "type": "amazon",
    "ok": true,
-   "listed": 6,
+   "listed": 8,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -415,17 +415,17 @@
    "name": "Forsvaret",
    "type": "generic",
    "ok": true,
-   "listed": 0,
+   "listed": 53,
    "matched": 0,
-   "problem": "mistænkelig",
-   "streak": 1,
-   "detail": "0 opslag (sidst 54)"
+   "problem": null,
+   "streak": 0,
+   "detail": null
   },
   {
    "name": "IKEA",
    "type": "generic",
    "ok": true,
-   "listed": 30,
+   "listed": 29,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -444,12 +444,12 @@
   {
    "name": "Accenture",
    "type": "workday",
-   "ok": true,
-   "listed": 0,
-   "matched": 0,
-   "problem": "mistænkelig",
-   "streak": 14,
-   "detail": "0 opslag (sidst 2)"
+   "ok": false,
+   "listed": null,
+   "matched": null,
+   "problem": "fejl",
+   "streak": 15,
+   "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs"
   },
   {
    "name": "Danmarks Radio",
@@ -465,7 +465,7 @@
    "name": "DSV",
    "type": "sitemap",
    "ok": true,
-   "listed": 2077,
+   "listed": 2073,
    "matched": 2,
    "problem": null,
    "streak": 0,
@@ -498,7 +498,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://novonesis.wd103.myworkdayjobs.com/wday/cxs/novonesis/Novonesis_Careers/jobs"
   },
   {
@@ -528,7 +528,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 34,
+   "streak": 35,
    "detail": "HTTPError: 454 Client Error:  for url: https://gorrissenfederspiel.com/jobs/"
   },
   {
@@ -575,7 +575,7 @@
    "name": "DLA Piper Denmark",
    "type": "generic",
    "ok": true,
-   "listed": 3,
+   "listed": 2,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -715,8 +715,8 @@
    "name": "Københavns Kommune",
    "type": "generic",
    "ok": true,
-   "listed": 277,
-   "matched": 9,
+   "listed": 269,
+   "matched": 8,
    "problem": null,
    "streak": 0,
    "detail": null
@@ -758,7 +758,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://if.wd502.myworkdayjobs.com/wday/cxs/if/Careers/jobs"
   },
   {
@@ -875,7 +875,7 @@
    "name": "Capgemini Danmark",
    "type": "sitemap",
    "ok": true,
-   "listed": 6377,
+   "listed": 6351,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -908,7 +908,7 @@
    "listed": 0,
    "matched": 0,
    "problem": "mistænkelig",
-   "streak": 13,
+   "streak": 14,
    "detail": "0 opslag (sidst 1)"
   },
   {
@@ -925,7 +925,7 @@
    "name": "DTU",
    "type": "oracle",
    "ok": true,
-   "listed": 405,
+   "listed": 401,
    "matched": 2,
    "problem": null,
    "streak": 0,
@@ -988,7 +988,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://svitzer.wd3.myworkdayjobs.com/wday/cxs/svitzer/Svitzer_Careers/jobs"
   },
   {
@@ -1068,7 +1068,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://gn.wd3.myworkdayjobs.com/wday/cxs/gn/GN-Careers/jobs"
   },
   {
@@ -1108,14 +1108,14 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://flsmidth.wd3.myworkdayjobs.com/wday/cxs/flsmidth/FLS_Global/jobs"
   },
   {
    "name": "ISS",
    "type": "sitemap",
    "ok": true,
-   "listed": 72,
+   "listed": 71,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -1125,7 +1125,7 @@
    "name": "Genmab",
    "type": "phenom",
    "ok": true,
-   "listed": 135,
+   "listed": 134,
    "matched": 6,
    "problem": null,
    "streak": 0,
@@ -1155,7 +1155,7 @@
    "name": "Region Hovedstaden",
    "type": "hrmanager",
    "ok": true,
-   "listed": 351,
+   "listed": 350,
    "matched": 12,
    "problem": null,
    "streak": 0,
@@ -1308,7 +1308,7 @@
    "listed": 0,
    "matched": 0,
    "problem": "aldrig data",
-   "streak": 12,
+   "streak": 13,
    "detail": null
   },
   {
@@ -1968,7 +1968,7 @@
    "listed": 0,
    "matched": 0,
    "problem": "mistænkelig",
-   "streak": 8,
+   "streak": 9,
    "detail": "0 opslag (sidst 1)"
   },
   {
@@ -2028,7 +2028,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs"
   },
   {
@@ -2038,7 +2038,7 @@
    "listed": 0,
    "matched": 0,
    "problem": "mistænkelig",
-   "streak": 28,
+   "streak": 29,
    "detail": "0 opslag (sidst 1)"
   },
   {
@@ -2088,7 +2088,7 @@
    "listed": 0,
    "matched": 0,
    "problem": "mistænkelig",
-   "streak": 3,
+   "streak": 4,
    "detail": "0 opslag (sidst 1)"
   },
   {
@@ -2208,7 +2208,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://stark.wd3.myworkdayjobs.com/wday/cxs/stark/STARK-Denmark/jobs"
   },
   {
@@ -2275,7 +2275,7 @@
    "name": "Egedal Kommune",
    "type": "emply",
    "ok": true,
-   "listed": 55,
+   "listed": 54,
    "matched": 1,
    "problem": null,
    "streak": 0,
@@ -2298,7 +2298,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://zealandpharma.wd3.myworkdayjobs.com/wday/cxs/zealandpharma/ExternalCareer/jobs"
   },
   {
@@ -2348,7 +2348,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://sedgwick.wd1.myworkdayjobs.com/wday/cxs/sedgwick/Sedgwick/jobs"
   },
   {
@@ -2358,7 +2358,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://photonics.wd103.myworkdayjobs.com/wday/cxs/photonics/Job_Index/jobs"
   },
   {
@@ -2378,14 +2378,14 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Careers/jobs"
   },
   {
    "name": "KFUM's Sociale Arbejde",
    "type": "hrmanager",
    "ok": true,
-   "listed": 7,
+   "listed": 6,
    "matched": 0,
    "problem": null,
    "streak": 0,
@@ -2478,7 +2478,7 @@
    "listed": null,
    "matched": null,
    "problem": "fejl",
-   "streak": 14,
+   "streak": 15,
    "detail": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
   },
   {
@@ -2643,31 +2643,31 @@
   }
  ],
  "alerts": [
-  "**A.P. Møller - Mærsk** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
-  "**LEGO Group** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs",
-  "**PwC** (workday): fejl i 12 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Copenhagen/Student-Assistant-in-PwC-s-Tax---Legal-Technology-Team_77455",
-  "**Jyske Bank** (generic): fejl i 38 kørsler i træk – HTTPError: 403 Client Error: Forbidden for url: https://www.jyskebank.dk/om-os/job-og-karriere/ledige-jobs",
-  "**Vestas** (successfactors): mistænkelig i 4 kørsler i træk – 0 opslag (sidst 69)",
-  "**Saxo Bank** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/job/Headquarters/Senior-KYC-Insti-Analyst_R-19652",
-  "**Accenture** (workday): mistænkelig i 14 kørsler i træk – 0 opslag (sidst 2)",
-  "**Novonesis** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://novonesis.wd103.myworkdayjobs.com/wday/cxs/novonesis/Novonesis_Careers/jobs",
-  "**Gorrissen Federspiel** (generic): fejl i 34 kørsler i træk – HTTPError: 454 Client Error:  for url: https://gorrissenfederspiel.com/jobs/",
-  "**If Skadeforsikring** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://if.wd502.myworkdayjobs.com/wday/cxs/if/Careers/jobs",
-  "**Visma DataLøn** (teamtailor): mistænkelig i 13 kørsler i træk – 0 opslag (sidst 1)",
-  "**Svitzer** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://svitzer.wd3.myworkdayjobs.com/wday/cxs/svitzer/Svitzer_Careers/jobs",
-  "**GN Group** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://gn.wd3.myworkdayjobs.com/wday/cxs/gn/GN-Careers/jobs",
-  "**FLSmidth** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://flsmidth.wd3.myworkdayjobs.com/wday/cxs/flsmidth/FLS_Global/jobs",
-  "**Copenhagen Economics** (generic): aldrig data i 12 kørsler i træk",
-  "**NetNordic Denmark A/S** (teamtailor): mistænkelig i 8 kørsler i træk – 0 opslag (sidst 1)",
-  "**Agilent Technologies Denmark** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs",
-  "**GEV** (emply): mistænkelig i 28 kørsler i træk – 0 opslag (sidst 1)",
-  "**Visma Public Technologies A/S** (teamtailor): mistænkelig i 3 kørsler i træk – 0 opslag (sidst 1)",
-  "**STARK Danmark** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://stark.wd3.myworkdayjobs.com/wday/cxs/stark/STARK-Denmark/jobs",
-  "**Zealand Pharma A/S** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://zealandpharma.wd3.myworkdayjobs.com/wday/cxs/zealandpharma/ExternalCareer/jobs",
-  "**Sedgwick Danmark** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://sedgwick.wd1.myworkdayjobs.com/wday/cxs/sedgwick/Sedgwick/jobs",
-  "**Hamamatsu Photonics** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://photonics.wd103.myworkdayjobs.com/wday/cxs/photonics/Job_Index/jobs",
-  "**IFF** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Careers/jobs",
-  "**Shell Biogas A/S** (workday): fejl i 14 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
+  "**A.P. Møller - Mærsk** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+  "**LEGO Group** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs",
+  "**PwC** (workday): fejl i 13 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
+  "**Jyske Bank** (generic): fejl i 39 kørsler i træk – HTTPError: 403 Client Error: Forbidden for url: https://www.jyskebank.dk/om-os/job-og-karriere/ledige-jobs",
+  "**Vestas** (successfactors): mistænkelig i 5 kørsler i træk – 0 opslag (sidst 69)",
+  "**Saxo Bank** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs",
+  "**Accenture** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs",
+  "**Novonesis** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://novonesis.wd103.myworkdayjobs.com/wday/cxs/novonesis/Novonesis_Careers/jobs",
+  "**Gorrissen Federspiel** (generic): fejl i 35 kørsler i træk – HTTPError: 454 Client Error:  for url: https://gorrissenfederspiel.com/jobs/",
+  "**If Skadeforsikring** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://if.wd502.myworkdayjobs.com/wday/cxs/if/Careers/jobs",
+  "**Visma DataLøn** (teamtailor): mistænkelig i 14 kørsler i træk – 0 opslag (sidst 1)",
+  "**Svitzer** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://svitzer.wd3.myworkdayjobs.com/wday/cxs/svitzer/Svitzer_Careers/jobs",
+  "**GN Group** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://gn.wd3.myworkdayjobs.com/wday/cxs/gn/GN-Careers/jobs",
+  "**FLSmidth** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://flsmidth.wd3.myworkdayjobs.com/wday/cxs/flsmidth/FLS_Global/jobs",
+  "**Copenhagen Economics** (generic): aldrig data i 13 kørsler i træk",
+  "**NetNordic Denmark A/S** (teamtailor): mistænkelig i 9 kørsler i træk – 0 opslag (sidst 1)",
+  "**Agilent Technologies Denmark** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://agilent.wd5.myworkdayjobs.com/wday/cxs/agilent/Agilent_Careers/jobs",
+  "**GEV** (emply): mistænkelig i 29 kørsler i træk – 0 opslag (sidst 1)",
+  "**Visma Public Technologies A/S** (teamtailor): mistænkelig i 4 kørsler i træk – 0 opslag (sidst 1)",
+  "**STARK Danmark** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://stark.wd3.myworkdayjobs.com/wday/cxs/stark/STARK-Denmark/jobs",
+  "**Zealand Pharma A/S** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://zealandpharma.wd3.myworkdayjobs.com/wday/cxs/zealandpharma/ExternalCareer/jobs",
+  "**Sedgwick Danmark** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://sedgwick.wd1.myworkdayjobs.com/wday/cxs/sedgwick/Sedgwick/jobs",
+  "**Hamamatsu Photonics** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://photonics.wd103.myworkdayjobs.com/wday/cxs/photonics/Job_Index/jobs",
+  "**IFF** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Careers/jobs",
+  "**Shell Biogas A/S** (workday): fejl i 15 kørsler i træk – HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs"
  ],
  "active": 217
 }

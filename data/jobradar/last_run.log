@@ -56,12 +56,12 @@ Traceback (most recent call last):
   File "/home/runner/work/job-scraper/job-scraper/scraper/platform_run.py", line 530, in <lambda>
     listed, jobs = _with_timeout(lambda: ADAPTERS[typ](cfg), SOURCE_TIMEOUT)
                                          ^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/job-scraper/job-scraper/scraper/adapters/workday.py", line 58, in scrape
-    d = get(f"{api}{path}", headers={"Accept": "application/json"}).json()
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 104, in get
-    return http("GET", url, **kw)
-           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/adapters/workday.py", line 37, in scrape
+    r = post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 108, in post
+    return http("POST", url, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 100, in http
     raise last  # type: ignore[misc]
     ^^^^^^^^^^
@@ -69,7 +69,7 @@ Traceback (most recent call last):
     r.raise_for_status()
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1028, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Copenhagen/Student-Assistant-in-PwC-s-Tax---Legal-Technology-Team_774559WD
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs
 Traceback (most recent call last):
   File "/home/runner/work/job-scraper/job-scraper/scraper/platform_run.py", line 530, in main
     listed, jobs = _with_timeout(lambda: ADAPTERS[typ](cfg), SOURCE_TIMEOUT)
@@ -104,12 +104,12 @@ Traceback (most recent call last):
   File "/home/runner/work/job-scraper/job-scraper/scraper/platform_run.py", line 530, in <lambda>
     listed, jobs = _with_timeout(lambda: ADAPTERS[typ](cfg), SOURCE_TIMEOUT)
                                          ^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/job-scraper/job-scraper/scraper/adapters/workday.py", line 58, in scrape
-    d = get(f"{api}{path}", headers={"Accept": "application/json"}).json()
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 104, in get
-    return http("GET", url, **kw)
-           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/adapters/workday.py", line 37, in scrape
+    r = post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 108, in post
+    return http("POST", url, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 100, in http
     raise last  # type: ignore[misc]
     ^^^^^^^^^^
@@ -117,7 +117,31 @@ Traceback (most recent call last):
     r.raise_for_status()
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1028, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/job/Headquarters/Senior-KYC-Insti-Analyst_R-19652
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs
+Traceback (most recent call last):
+  File "/home/runner/work/job-scraper/job-scraper/scraper/platform_run.py", line 530, in main
+    listed, jobs = _with_timeout(lambda: ADAPTERS[typ](cfg), SOURCE_TIMEOUT)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/run.py", line 46, in _with_timeout
+    return fn()
+           ^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/platform_run.py", line 530, in <lambda>
+    listed, jobs = _with_timeout(lambda: ADAPTERS[typ](cfg), SOURCE_TIMEOUT)
+                                         ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/adapters/workday.py", line 37, in scrape
+    r = post(f"{api}/jobs", json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": term},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 108, in post
+    return http("POST", url, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 100, in http
+    raise last  # type: ignore[misc]
+    ^^^^^^^^^^
+  File "/home/runner/work/job-scraper/job-scraper/scraper/common.py", line 92, in http
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1028, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
 Traceback (most recent call last):
   File "/home/runner/work/job-scraper/job-scraper/scraper/platform_run.py", line 530, in main
     listed, jobs = _with_timeout(lambda: ADAPTERS[typ](cfg), SOURCE_TIMEOUT)
@@ -262,28 +286,28 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1028, in raise_for_status
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://flsmidth.wd3.myworkdayjobs.com/wday/cxs/flsmidth/FLS_Global/jobs
-Novo Nordisk                         successfactors  True 40 3 
+Novo Nordisk                         successfactors  True 42 4 
 A.P. Møller - Mærsk                  workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs
 McKinsey & Company                   mckinsey        True 12 2 
 LEGO Group                           workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs
 Danske Bank                          oracle          True 118 2 
 Deloitte                             smartrecruiters True 28 5 
-PwC                                  workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Copenhagen/Student-Assistant-in-PwC-s-Tax---Legal-Technology-Team_774559WD
+PwC                                  workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs
 Carlsberg                            sitemap         True 109 0 
 Boston Consulting Group (BCG)        eightfold       True 4 3 
 Nordea                               nordea          True 96 1 
 EY                                   yello           True 7 5 
 Jyske Bank                           generic         False   HTTPError: 403 Client Error: Forbidden for url: https://www.jyskebank.dk/om-os/job-og-karriere/ledige-jobs
 Nykredit                             browser         True 36 7 
-Bestseller                           sitemap         True 759 1 
-L'Oréal Groupe                       sitemap         True 1509 0 
+Bestseller                           sitemap         True 749 1 
+L'Oréal Groupe                       sitemap         True 1485 0 
 Bain & Company                       avature         True 255 0 
 Vestas                               successfactors  True 0 0 0 opslag (sidst 69)
 Implement                            smartrecruiters True 15 1 
-Saxo Bank                            workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/job/Headquarters/Senior-KYC-Insti-Analyst_R-19652
+Saxo Bank                            workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs
 Bang & Olufsen                       browser         True 4 0 
 Arla Foods                           phenom          True 10 1 
-Pandora                              sitemap         True 9455 1 
+Pandora                              sitemap         True 9435 1 
 Dansk Industri                       teamtailor      True 11 5 
 Nordnet                              teamtailor      True 14 0 
 Ørsted                               browser         True 37 1 
@@ -295,14 +319,14 @@ Danske Commodities                   teamtailor      True 8 1
 Netcompany                           smartrecruiters True 33 4 
 PFA Pension                          browser         True 9 2 
 SAS                                  sitemap         True 23 0 
-Amazon                               amazon          True 6 0 
+Amazon                               amazon          True 8 0 
 Beierholm                            generic         True 29 4 
 AL Sydbank                           teamtailor      True 27 2 
-Forsvaret                            generic         True 0 0 0 opslag (sidst 54)
-IKEA                                 generic         True 30 0 
-Accenture                            workday         True 0 0 0 opslag (sidst 2)
+Forsvaret                            generic         True 53 0 
+IKEA                                 generic         True 29 0 
+Accenture                            workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs
 Danmarks Radio                       sitemap         True 16 3 
-DSV                                  sitemap         True 2077 2 
+DSV                                  sitemap         True 2073 2 
 BDO                                  emply           True 24 3 
 Rambøll                              smartrecruiters True 77 1 
 Novonesis                            workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://novonesis.wd103.myworkdayjobs.com/wday/cxs/novonesis/Novonesis_Careers/jobs
@@ -312,13 +336,13 @@ Gorrissen Federspiel                 generic         False   HTTPError: 454 Clie
 Bech-Bruun                           generic         True 3 1 
 Accura                               hrmanager       True 4 0 
 Poul Schmith / Kammeradvokaten       emply           True 5 1 
-DLA Piper Denmark                    generic         True 3 0 
+DLA Piper Denmark                    generic         True 2 0 
 Mazanti-Andersen                     generic         True 3 0 
 Schjødt                              hrmanager       True 3 0 
 Lund Elmer Sandager                  hrmanager       True 1 0 
 Grant Thornton                       generic         True 9 1 
 Statens Rekrutteringsløsning (staten) hrmanager       True 376 41 
-Københavns Kommune                   generic         True 277 9 
+Københavns Kommune                   generic         True 269 8 
 Frederiksberg Kommune                emply           True 68 1 
 Tryg                                 sitemap         True 35 4 
 If Skadeforsikring                   workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://if.wd502.myworkdayjobs.com/wday/cxs/if/Careers/jobs
@@ -331,10 +355,10 @@ KMD                                  sitemap         True 30 3
 EG                                   teamtailor      True 29 1 
 Twoday                               teamtailor      True 27 0 
 Columbus                             teamtailor      True 9 0 
-Capgemini Danmark                    sitemap         True 6377 0 
+Capgemini Danmark                    sitemap         True 6351 0 
 Visma DataLøn                        teamtailor      True 0 0 0 opslag (sidst 1)
 Danske Spil                          teamtailor      True 3 0 
-DTU                                  oracle          True 405 2 
+DTU                                  oracle          True 401 2 
 IT-Universitetet                     hrmanager       True 6 1 
 Københavns Universitet               generic         True 17 0 
 CBS                                  generic         True 18 4 
@@ -351,11 +375,11 @@ Coloplast                            sitemap         True 263 1
 Lundbeck                             sitemap         True 102 1 
 Demant                               sitemap         True 312 0 
 FLSmidth                             workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://flsmidth.wd3.myworkdayjobs.com/wday/cxs/flsmidth/FLS_Global/jobs
-ISS                                  sitemap         True 72 0 
-Genmab                               phenom          True 135 6 
+ISS                                  sitemap         True 71 0 
+Genmab                               phenom          True 134 6 
 Novo Nordisk Fonden                  workable        True 6 1 
 Ambu                                 sitemap         True 158 1 
-Region Hovedstaden                   hrmanager       True 351 12 
+Region Hovedstaden                   hrmanager       True 350 12 
 Hvidovre Kommune                     hrmanager       True 33 0 
 Vallensbæk Kommune                   hrmanager       True 8 0 
 Red Barnet                           hrmanager       True 12 5 
@@ -589,7 +613,7 @@ Furesø Kommune                       emply           True 35 0
 Stevns Kommune                       emply           True 15 1 
 Brøndby Kommune                      emply           True 39 0 
 AFRY                                 smartrecruiters True 19 0 
-Egedal Kommune                       emply           True 55 1 
+Egedal Kommune                       emply           True 54 1 
 HMF Group A/S                        emply           True 5 0 
 Zealand Pharma A/S                   workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://zealandpharma.wd3.myworkdayjobs.com/wday/cxs/zealandpharma/ExternalCareer/jobs
 DGI                                  emply           True 12 7 
@@ -600,7 +624,7 @@ Sedgwick Danmark                     workday         False   HTTPError: 429 Clie
 Hamamatsu Photonics                  workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://photonics.wd103.myworkdayjobs.com/wday/cxs/photonics/Job_Index/jobs
 Sabroe Selection                     hrmanager       True 8 1 
 IFF                                  workday         False   HTTPError: 429 Client Error: Too Many Requests for url: https://iff.wd5.myworkdayjobs.com/wday/cxs/iff/IFF_Careers/jobs
-KFUM's Sociale Arbejde               hrmanager       True 7 0 
+KFUM's Sociale Arbejde               hrmanager       True 6 0 
 Gyldendal A/S                        emply           True 2 1 
 KIRKBI A/S                           teamtailor      True 1 0 
 Syddjurs Kommune                     emply           True 26 0 
@@ -626,7 +650,7 @@ Danmarks Naturfredningsforening      emply           True 7 3
 Dagrofa ApS                          hrmanager       True 71 0 
 Dantherm A/S                         hrmanager       True 4 0 
 Caljan A/S                           teamtailor      True 13 0 
-Linkkontrol: {'unknown': 56, 'ok': 478, 'dead': 30}, lukket 1 døde og 0 forældede job, 28 døde karrieresider
+Linkkontrol: {'unknown': 58, 'ok': 476, 'dead': 30}, lukket 1 døde og 0 forældede job, 28 døde karrieresider
 AI-strukturering: {'cached': 0, 'new': 0, 'failed': 0, 'skipped_no_key': 217, 'over_limit': 0}
 
 Færdig: 220 fundet i dag, 217 aktive. Pr. type: {'studiejob': 160, 'praktik': 43, 'graduate': 14}
