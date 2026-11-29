@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T08:29:27+00:00",
+ "generated_at": "2026-11-29T07:59:06+00:00",
  "sources": [
   {
    "name": "Novo Nordisk",
    "type": "successfactors",
    "ok": true,
-   "listed": 5,
-   "matched": 2,
+   "listed": 6,
+   "matched": 3,
    "error": null
   },
   {
@@ -31,7 +31,7 @@
    "ok": false,
    "listed": null,
    "matched": null,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/job/Billund/Student-Worker---MD-I_0000039788"
   },
   {
    "name": "Danske Bank",
@@ -309,7 +309,7 @@
    "name": "Amazon",
    "type": "amazon",
    "ok": true,
-   "listed": 6,
+   "listed": 8,
    "matched": 0,
    "error": null
   },
@@ -341,7 +341,7 @@
    "name": "IKEA",
    "type": "generic",
    "ok": true,
-   "listed": 30,
+   "listed": 29,
    "matched": 0,
    "error": null
   },
@@ -405,7 +405,7 @@
    "name": "(Jobindex RSS)",
    "type": "jobindex",
    "ok": true,
-   "listed": 420,
+   "listed": 419,
    "matched": 37,
    "error": null
   }

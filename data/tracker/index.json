@@ -1,13 +1,30 @@
 {
- "updated": "2026-11-28T08:29:27+00:00",
+ "updated": "2026-11-29T07:59:06+00:00",
  "run": {
-  "updated": "2026-11-28T08:29:27+00:00",
-  "active_count": 159,
+  "updated": "2026-11-29T07:59:06+00:00",
+  "active_count": 160,
   "sources_ok": 20,
   "sources_total": 50,
   "jobindex_ok": true
  },
  "jobs": [
+  {
+   "id": "c507e1715953",
+   "active": true,
+   "company": "Novo Nordisk",
+   "title": "Student Assistant",
+   "top50": true,
+   "fit": "sikker",
+   "location": "Hillerød, Capital Region of Denmark, DK",
+   "deadline": "2026-12-06",
+   "tags": [
+    "Data & analyse",
+    "Automatisering",
+    "Portfolio & investering",
+    "Power BI / Excel"
+   ],
+   "excerpt": "**Student Assistant**\n\n**Location: Hillerød**\n\n**Your impact begins here**Are you interested in using data and analytical thinking to solve practical challenges? As our Student Assistant, you will help create insights that support portfolio planning, forecasting and decisions about the team’s future capacity.\n\nYou will work with real business and technical data and help turn it into useful information for the team. This is an opportunity to apply what you are learning at university to concrete tasks and take ownership as your experience grows.\n\n**What you'll bring**Your specific field of study is less important than your technical curiosity and ability to work with data and systems.\n\nWe are looking for someone who:\n\n* Is currently in the final part of a bachelor’s degree or beginning of a master’s degree within Computer Science, Automation, Mechanical Engineering, Design & Innovation or another relevant technical field.\n* Has an interest in data analysis, systems and automation combined with good technical understanding.\n* Has a basic understanding of statistics.\n* Has experience with or an interest in Power BI. Programming or coding skills are an advantage, but not a requirement.\n* Enjoys digging into problems and finding practical solutions.\n* Is proactive, hands-on and able to work independently once the direction is clear.\n* Who is comfortable communicating in English, as English is required for the role.\n\n**What you'll do**You will support the team with practical analyti"
+  },
   {
    "id": "41d9f5a9e2c6",
    "active": true,
@@ -3296,11 +3313,6 @@
    "deadline": ""
   },
   {
-   "id": "29b149a289b9",
-   "active": false,
-   "deadline": ""
-  },
-  {
    "id": "22861cdfe118",
    "active": false,
    "deadline": "2026-10-09"
@@ -3356,16 +3368,6 @@
    "deadline": ""
   },
   {
-   "id": "36b69ea1137e",
-   "active": false,
-   "deadline": ""
-  },
-  {
-   "id": "c7b41a50e371",
-   "active": false,
-   "deadline": ""
-  },
-  {
    "id": "456790e7d098",
    "active": false,
    "deadline": "2026-10-01"
@@ -3381,11 +3383,6 @@
    "deadline": ""
   },
   {
-   "id": "60a5c21f17ba",
-   "active": false,
-   "deadline": "2026-10-07"
-  },
-  {
    "id": "7c549f67cb63",
    "active": false,
    "deadline": ""
@@ -3397,11 +3394,6 @@
   },
   {
    "id": "89098005a78b",
-   "active": false,
-   "deadline": ""
-  },
-  {
-   "id": "bbd5ba3e9171",
    "active": false,
    "deadline": ""
   },
@@ -3457,21 +3449,6 @@
   },
   {
    "id": "2d87d175ff97",
-   "active": false,
-   "deadline": ""
-  },
-  {
-   "id": "ee487e780253",
-   "active": false,
-   "deadline": ""
-  },
-  {
-   "id": "a8a46ffff603",
-   "active": false,
-   "deadline": ""
-  },
-  {
-   "id": "a8b8ba034970",
    "active": false,
    "deadline": ""
   }
