@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:59:06+00:00",
+ "updated": "2026-11-30T09:04:11+00:00",
  "companies": [
   {
    "company": "Novo Nordisk",
@@ -8,7 +8,7 @@
    "ok": true,
    "listed": 6,
    "matched": 3,
-   "seconds": 2.5
+   "seconds": 3.0
   },
   {
    "company": "A.P. Møller - Mærsk",
@@ -17,7 +17,7 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
    "last_good_listed": 404,
-   "seconds": 15.1
+   "seconds": 15.6
   },
   {
    "company": "McKinsey & Company",
@@ -31,9 +31,9 @@
    "rank": 4,
    "source": "workday",
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/job/Billund/Student-Worker---MD-I_0000039788",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lego.wd103.myworkdayjobs.com/wday/cxs/lego/LEGO_External/jobs",
    "last_good_listed": 53,
-   "seconds": 30.9
+   "seconds": 15.6
   },
   {
    "company": "Danske Bank",
@@ -42,16 +42,16 @@
    "ok": true,
    "listed": 5,
    "matched": 2,
-   "seconds": 4.2
+   "seconds": 2.2
   },
   {
    "company": "Deloitte",
    "rank": 6,
    "source": "smartrecruiters",
    "ok": true,
-   "listed": 28,
+   "listed": 29,
    "matched": 6,
-   "seconds": 6.5
+   "seconds": 8.3
   },
   {
    "company": "PwC",
@@ -60,7 +60,7 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs",
    "last_good_listed": 7,
-   "seconds": 15.0
+   "seconds": 15.7
   },
   {
    "company": "Carlsberg",
@@ -76,16 +76,16 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "company": "Nordea",
    "rank": 10,
    "source": "nordea",
    "ok": true,
-   "listed": 8,
+   "listed": 7,
    "matched": 1,
-   "seconds": 1.8
+   "seconds": 3.0
   },
   {
    "company": "Microsoft",
@@ -101,7 +101,7 @@
    "ok": true,
    "listed": 7,
    "matched": 3,
-   "seconds": 1.4
+   "seconds": 2.0
   },
   {
    "company": "Jyske Bank",
@@ -115,9 +115,9 @@
    "rank": 14,
    "source": "browser",
    "ok": true,
-   "listed": 36,
-   "matched": 7,
-   "seconds": 57.3
+   "listed": 35,
+   "matched": 6,
+   "seconds": 55.9
   },
   {
    "company": "Bestseller",
@@ -149,7 +149,7 @@
    "matched": 0,
    "suspect": "0 opslag (sidst 7)",
    "last_good_listed": 7,
-   "seconds": 1.4
+   "seconds": 1.7
   },
   {
    "company": "Implement",
@@ -165,7 +165,7 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://saxobank.wd3.myworkdayjobs.com/wday/cxs/saxobank/CareeratSaxoBank/jobs",
    "last_good_listed": 24,
-   "seconds": 15.0
+   "seconds": 15.6
   },
   {
    "company": "Finansministeriet",
@@ -195,7 +195,7 @@
    "ok": true,
    "listed": 10,
    "matched": 0,
-   "seconds": 19.6
+   "seconds": 30.0
   },
   {
    "company": "Udenrigsministeriet",
@@ -218,7 +218,7 @@
    "ok": true,
    "listed": 11,
    "matched": 4,
-   "seconds": 1.9
+   "seconds": 0.7
   },
   {
    "company": "Nordnet",
@@ -232,9 +232,9 @@
    "rank": 29,
    "source": "browser",
    "ok": true,
-   "listed": 37,
+   "listed": 34,
    "matched": 1,
-   "seconds": 12.4
+   "seconds": 14.0
   },
   {
    "company": "KPMG",
@@ -243,7 +243,7 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "seconds": 0.9
+   "seconds": 1.4
   },
   {
    "company": "Matas",
@@ -264,9 +264,9 @@
    "rank": 33,
    "source": "smartrecruiters",
    "ok": true,
-   "listed": 10,
+   "listed": 11,
    "matched": 0,
-   "seconds": 2.5
+   "seconds": 3.4
   },
   {
    "company": "Københavns Lufthavne",
@@ -282,25 +282,25 @@
    "ok": true,
    "listed": 8,
    "matched": 2,
-   "seconds": 1.9
+   "seconds": 0.7
   },
   {
    "company": "Netcompany",
    "rank": 36,
    "source": "smartrecruiters",
    "ok": true,
-   "listed": 33,
+   "listed": 32,
    "matched": 3,
-   "seconds": 7.3
+   "seconds": 9.5
   },
   {
    "company": "PFA Pension",
    "rank": 37,
    "source": "browser",
    "ok": true,
-   "listed": 9,
+   "listed": 8,
    "matched": 2,
-   "seconds": 21.2
+   "seconds": 23.1
   },
   {
    "company": "SAS",
@@ -316,7 +316,7 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "seconds": 0.6
+   "seconds": 0.4
   },
   {
    "company": "Beierholm",
@@ -344,9 +344,9 @@
    "rank": 43,
    "source": "generic",
    "ok": true,
-   "listed": 29,
+   "listed": 30,
    "matched": 0,
-   "seconds": 0.8
+   "seconds": 1.2
   },
   {
    "company": "Statsministeriet",
@@ -362,7 +362,7 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs",
    "last_good_listed": 2,
-   "seconds": 17.2
+   "seconds": 15.6
   },
   {
    "company": "Danmarks Radio",
@@ -373,7 +373,7 @@
    "matched": 0,
    "suspect": "0 opslag (sidst 16)",
    "last_good_listed": 16,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "company": "DSV",
@@ -394,9 +394,9 @@
    "rank": 49,
    "source": "smartrecruiters",
    "ok": true,
-   "listed": 77,
+   "listed": 78,
    "matched": 1,
-   "seconds": 16.5
+   "seconds": 23.7
   },
   {
    "company": "Novonesis",
@@ -405,19 +405,19 @@
    "ok": false,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://novonesis.wd103.myworkdayjobs.com/wday/cxs/novonesis/Novonesis_Careers/jobs",
    "last_good_listed": 47,
-   "seconds": 15.2
+   "seconds": 15.6
   },
   {
    "company": "(Jobindex RSS)",
    "source": "jobindex",
    "ok": true,
-   "listed": 419,
-   "matched": 37,
+   "listed": 414,
+   "matched": 39,
    "fit": {
-    "sikker": 33,
+    "sikker": 34,
     "sandsynlig": 1,
-    "mulig": 3,
-    "body_fetch": 4
+    "mulig": 4,
+    "body_fetch": 11
    }
   }
  ]
