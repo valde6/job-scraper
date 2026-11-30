@@ -1037,3 +1037,13 @@ employers:
     at: '2026-11-28'
     via: jobindex-link
     evidence: https://career.caljan.com/jobs/8800978-executive-business-assistant?promotion=2315614-jobindex
+- name: Danske Regioner
+  career_url: https://regioner.career.emply.com
+  status: opdaget
+  source:
+    type: emply
+    url: https://regioner.career.emply.com
+  discovered:
+    at: '2026-11-30'
+    via: jobindex-link
+    evidence: https://regioner.career.emply.com/ad/engageret-konsulent-til-interessevaretagelse-pa-uddannelsesomradet/98mvri/da

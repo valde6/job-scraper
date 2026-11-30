@@ -1,27 +1,27 @@
 {
- "updated": "2026-11-29T08:52:08+00:00",
+ "updated": "2026-11-30T09:58:25+00:00",
  "companies": [
   {
    "company": "Novo Nordisk",
    "source": "successfactors",
    "lines": [],
    "ok": true,
-   "listed": 42,
-   "matched": 4,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 37,
+   "matched": 5,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 5.4
+   "seconds": 8.0
   },
   {
    "company": "A.P. Møller - Mærsk",
    "source": "workday",
    "lines": [],
    "ok": false,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/jobs",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://maersk.wd3.myworkdayjobs.com/wday/cxs/maersk/Maersk_Careers/job/Denmark-Copenhagen-1098/Law-Student-Assistant--Early-Careers-_R203717",
    "last_good_listed": 632,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 14.9
+   "seconds": 31.2
   },
   {
    "company": "McKinsey & Company",
@@ -30,9 +30,9 @@
    "ok": true,
    "listed": 12,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 25.4
+   "seconds": 25.8
   },
   {
    "company": "LEGO Group",
@@ -43,29 +43,29 @@
    "last_good_listed": 108,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.0
+   "seconds": 15.7
   },
   {
    "company": "Danske Bank",
    "source": "oracle",
    "lines": [],
    "ok": true,
-   "listed": 118,
+   "listed": 115,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 15.7
+   "seconds": 5.9
   },
   {
    "company": "Deloitte",
    "source": "smartrecruiters",
    "lines": [],
    "ok": true,
-   "listed": 28,
+   "listed": 29,
    "matched": 5,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 6.7
+   "seconds": 8.9
   },
   {
    "company": "PwC",
@@ -76,18 +76,18 @@
    "last_good_listed": 4,
    "last_data": "2026-11-17T09:46:19+00:00",
    "failing_since": "2026-11-17T12:07:42+00:00",
-   "seconds": 14.9
+   "seconds": 15.8
   },
   {
    "company": "Carlsberg",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 109,
+   "listed": 107,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 7.0
+   "seconds": 10.5
   },
   {
    "company": "Boston Consulting Group (BCG)",
@@ -96,20 +96,20 @@
    "ok": true,
    "listed": 4,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.5
+   "seconds": 0.9
   },
   {
    "company": "Nordea",
    "source": "nordea",
    "lines": [],
    "ok": true,
-   "listed": 96,
+   "listed": 94,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.5
+   "seconds": 6.6
   },
   {
    "company": "Microsoft",
@@ -125,9 +125,9 @@
    "ok": true,
    "listed": 7,
    "matched": 5,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.9
+   "seconds": 2.6
   },
   {
    "company": "Jyske Bank",
@@ -138,40 +138,40 @@
    "last_good_listed": 32,
    "last_data": "2026-10-22T06:37:45+00:00",
    "failing_since": "2026-10-24T06:15:54+00:00",
-   "seconds": 6.3
+   "seconds": 7.1
   },
   {
    "company": "Nykredit",
    "source": "browser",
    "lines": [],
    "ok": true,
-   "listed": 36,
-   "matched": 7,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 35,
+   "matched": 6,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 52.1
+   "seconds": 54.0
   },
   {
    "company": "Bestseller",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 749,
+   "listed": 721,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 10.4
+   "seconds": 14.7
   },
   {
    "company": "L'Oréal Groupe",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 1485,
+   "listed": 1464,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 21.5
+   "seconds": 20.3
   },
   {
    "company": "Bain & Company",
@@ -180,9 +180,9 @@
    "ok": true,
    "listed": 255,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 41.3
+   "seconds": 53.6
   },
   {
    "company": "Vestas",
@@ -195,7 +195,7 @@
    "last_good_listed": 69,
    "last_data": "2026-11-23T09:15:46+00:00",
    "failing_since": null,
-   "seconds": 3.6
+   "seconds": 5.3
   },
   {
    "company": "Implement",
@@ -204,9 +204,9 @@
    "ok": true,
    "listed": 15,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 3.4
+   "seconds": 5.3
   },
   {
    "company": "Saxo Bank",
@@ -217,7 +217,7 @@
    "last_good_listed": 52,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.0
+   "seconds": 15.8
   },
   {
    "company": "Finansministeriet",
@@ -233,9 +233,9 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 9.2
+   "seconds": 10.5
   },
   {
    "company": "Danmarks Nationalbank",
@@ -250,10 +250,10 @@
    "lines": [],
    "ok": true,
    "listed": 10,
-   "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "matched": 0,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 76.5
+   "seconds": 126.3
   },
   {
    "company": "Udenrigsministeriet",
@@ -267,11 +267,11 @@
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 9435,
+   "listed": 9325,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 9.8
+   "seconds": 12.9
   },
   {
    "company": "Dansk Industri",
@@ -280,9 +280,9 @@
    "ok": true,
    "listed": 11,
    "matched": 5,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.7
+   "seconds": 0.8
   },
   {
    "company": "Nordnet",
@@ -291,20 +291,20 @@
    "ok": true,
    "listed": 14,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "company": "Ørsted",
    "source": "browser",
    "lines": [],
    "ok": true,
-   "listed": 37,
+   "listed": 34,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 12.5
+   "seconds": 13.2
   },
   {
    "company": "KPMG",
@@ -313,9 +313,9 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.8
+   "seconds": 1.1
   },
   {
    "company": "Matas",
@@ -324,9 +324,9 @@
    "ok": true,
    "listed": 23,
    "matched": 4,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.4
+   "seconds": 3.5
   },
   {
    "company": "Salling Group",
@@ -340,22 +340,22 @@
    "source": "smartrecruiters",
    "lines": [],
    "ok": true,
-   "listed": 10,
+   "listed": 11,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.3
+   "seconds": 4.0
   },
   {
    "company": "Københavns Lufthavne",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 17,
+   "listed": 12,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 29.5
+   "seconds": 4.5
   },
   {
    "company": "Danske Commodities",
@@ -364,42 +364,42 @@
    "ok": true,
    "listed": 8,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "company": "Netcompany",
    "source": "smartrecruiters",
    "lines": [],
    "ok": true,
-   "listed": 33,
+   "listed": 32,
    "matched": 4,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 6.9
+   "seconds": 9.9
   },
   {
    "company": "PFA Pension",
    "source": "browser",
    "lines": [],
    "ok": true,
-   "listed": 9,
+   "listed": 8,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 19.9
+   "seconds": 21.7
   },
   {
    "company": "SAS",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 23,
+   "listed": 19,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 27.0
+   "seconds": 27.8
   },
   {
    "company": "Amazon",
@@ -408,9 +408,9 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.7
   },
   {
    "company": "Beierholm",
@@ -419,42 +419,42 @@
    "ok": true,
    "listed": 29,
    "matched": 4,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.4
+   "seconds": 9.1
   },
   {
    "company": "AL Sydbank",
    "source": "teamtailor",
    "lines": [],
    "ok": true,
-   "listed": 27,
-   "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 26,
+   "matched": 1,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 1.3
   },
   {
    "company": "Forsvaret",
    "source": "generic",
    "lines": [],
    "ok": true,
-   "listed": 53,
+   "listed": 50,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 4.9
+   "seconds": 5.5
   },
   {
    "company": "IKEA",
    "source": "generic",
    "lines": [],
    "ok": true,
-   "listed": 29,
+   "listed": 30,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.6
+   "seconds": 1.6
   },
   {
    "company": "Statsministeriet",
@@ -472,38 +472,38 @@
    "last_good_listed": 2,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-29T08:52:08+00:00",
-   "seconds": 25.2
+   "seconds": 17.6
   },
   {
    "company": "Danmarks Radio",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 16,
+   "listed": 17,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 57.4
+   "seconds": 7.6
   },
   {
    "company": "DSV",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 2073,
-   "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 2078,
+   "matched": 3,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 7.8
+   "seconds": 11.3
   },
   {
    "company": "BDO",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 24,
+   "listed": 25,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 5.3
   },
@@ -512,11 +512,11 @@
    "source": "smartrecruiters",
    "lines": [],
    "ok": true,
-   "listed": 77,
+   "listed": 78,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 16.6
+   "seconds": 22.6
   },
   {
    "company": "Novonesis",
@@ -527,7 +527,7 @@
    "last_good_listed": 63,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.1
+   "seconds": 15.7
   },
   {
    "company": "Kromann Reumert",
@@ -536,9 +536,9 @@
    "ok": true,
    "listed": 4,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.4
+   "seconds": 1.9
   },
   {
    "company": "Plesner",
@@ -547,9 +547,9 @@
    "ok": true,
    "listed": 5,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.7
+   "seconds": 1.2
   },
   {
    "company": "Gorrissen Federspiel",
@@ -560,7 +560,7 @@
    "last_good_listed": 1,
    "last_data": "2026-10-27T06:29:28+00:00",
    "failing_since": "2026-10-28T07:25:15+00:00",
-   "seconds": 5.6
+   "seconds": 5.9
   },
   {
    "company": "Bech-Bruun",
@@ -569,9 +569,9 @@
    "ok": true,
    "listed": 3,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.1
+   "seconds": 2.2
   },
   {
    "company": "Accura",
@@ -580,20 +580,20 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "company": "Poul Schmith / Kammeradvokaten",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 5,
+   "listed": 6,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.9
+   "seconds": 3.1
   },
   {
    "company": "HortenDahl",
@@ -607,11 +607,11 @@
    "source": "generic",
    "lines": [],
    "ok": true,
-   "listed": 2,
+   "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "company": "Mazanti-Andersen",
@@ -620,9 +620,9 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 3.4
+   "seconds": 1.7
   },
   {
    "company": "Schjødt",
@@ -631,7 +631,7 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -649,7 +649,7 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -660,9 +660,9 @@
    "ok": true,
    "listed": 9,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 3.6
+   "seconds": 5.2
   },
   {
    "company": "Partner Revision",
@@ -718,22 +718,22 @@
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 376,
-   "matched": 41,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 330,
+   "matched": 33,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 9.0
+   "seconds": 10.1
   },
   {
    "company": "Københavns Kommune",
    "source": "generic",
    "lines": [],
    "ok": true,
-   "listed": 269,
-   "matched": 8,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 247,
+   "matched": 7,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 11.5
+   "seconds": 9.5
   },
   {
    "company": "Frederiksberg Kommune",
@@ -742,20 +742,20 @@
    "ok": true,
    "listed": 68,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 4.4
+   "seconds": 7.3
   },
   {
    "company": "Tryg",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 35,
+   "listed": 32,
    "matched": 4,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 10.3
+   "seconds": 12.5
   },
   {
    "company": "Alm. Brand Group",
@@ -773,16 +773,16 @@
    "last_good_listed": 42,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 57.9
+   "seconds": 26.2
   },
   {
    "company": "ATP",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 20,
+   "listed": 15,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.5
   },
@@ -793,9 +793,9 @@
    "ok": true,
    "listed": 11,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.6
+   "seconds": 1.4
   },
   {
    "company": "Sampension",
@@ -804,9 +804,9 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 8.1
+   "seconds": 9.5
   },
   {
    "company": "AP Pension",
@@ -822,9 +822,9 @@
    "ok": true,
    "listed": 18,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 14.5
+   "seconds": 16.7
   },
   {
    "company": "Danmarks Skibskredit",
@@ -840,31 +840,31 @@
    "ok": true,
    "listed": 6,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.7
+   "seconds": 2.2
   },
   {
    "company": "KMD",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 30,
+   "listed": 29,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 6.1
+   "seconds": 8.3
   },
   {
    "company": "EG",
    "source": "teamtailor",
    "lines": [],
    "ok": true,
-   "listed": 29,
+   "listed": 30,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.9
   },
   {
    "company": "Twoday",
@@ -873,7 +873,7 @@
    "ok": true,
    "listed": 27,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.8
   },
@@ -884,20 +884,20 @@
    "ok": true,
    "listed": 9,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 1.0
   },
   {
    "company": "Capgemini Danmark",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 6351,
+   "listed": 6365,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 5.4
+   "seconds": 6.6
   },
   {
    "company": "IBM Danmark",
@@ -924,7 +924,7 @@
    "last_good_listed": 1,
    "last_data": "2026-11-16T08:07:48+00:00",
    "failing_since": null,
-   "seconds": 0.1
+   "seconds": 0.6
   },
   {
    "company": "Danske Spil",
@@ -933,20 +933,20 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 0.5
   },
   {
    "company": "DTU",
    "source": "oracle",
    "lines": [],
    "ok": true,
-   "listed": 401,
+   "listed": 393,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 8.5
+   "seconds": 17.4
   },
   {
    "company": "IT-Universitetet",
@@ -955,42 +955,42 @@
    "ok": true,
    "listed": 6,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.9
+   "seconds": 1.2
   },
   {
    "company": "Københavns Universitet",
    "source": "generic",
    "lines": [],
    "ok": true,
-   "listed": 17,
+   "listed": 13,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.1
+   "seconds": 1.4
   },
   {
    "company": "CBS",
    "source": "generic",
    "lines": [],
    "ok": true,
-   "listed": 18,
+   "listed": 17,
    "matched": 4,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.8
+   "seconds": 4.7
   },
   {
    "company": "DSB",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 14,
+   "listed": 12,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 4.4
+   "seconds": 4.7
   },
   {
    "company": "Movia",
@@ -999,9 +999,9 @@
    "ok": true,
    "listed": 5,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 11.8
+   "seconds": 16.8
   },
   {
    "company": "Svitzer",
@@ -1012,7 +1012,7 @@
    "last_good_listed": 36,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 14.9
+   "seconds": 15.7
   },
   {
    "company": "Nordisk Film / Egmont",
@@ -1028,7 +1028,7 @@
    "ok": true,
    "listed": 4,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.3
   },
@@ -1039,20 +1039,20 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.9
+   "seconds": 2.0
   },
   {
    "company": "Ældre Sagen",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 3,
+   "listed": 2,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.1
+   "seconds": 2.2
   },
   {
    "company": "Lederne",
@@ -1066,11 +1066,11 @@
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 202,
+   "listed": 192,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 26.7
+   "seconds": 34.7
   },
   {
    "company": "Royal Unibrew",
@@ -1079,9 +1079,9 @@
    "ok": true,
    "listed": 10,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 12.7
+   "seconds": 13.8
   },
   {
    "company": "GN Group",
@@ -1092,40 +1092,40 @@
    "last_good_listed": 27,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 14.9
+   "seconds": 15.8
   },
   {
    "company": "Coloplast",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 263,
+   "listed": 260,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 3.9
+   "seconds": 5.8
   },
   {
    "company": "Lundbeck",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 102,
+   "listed": 101,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 5.8
+   "seconds": 6.9
   },
   {
    "company": "Demant",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 312,
+   "listed": 310,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 6.7
+   "seconds": 8.5
   },
   {
    "company": "FLSmidth",
@@ -1136,29 +1136,29 @@
    "last_good_listed": 89,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.0
+   "seconds": 15.7
   },
   {
    "company": "ISS",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 71,
+   "listed": 70,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 4.8
+   "seconds": 6.0
   },
   {
    "company": "Genmab",
    "source": "phenom",
    "lines": [],
    "ok": true,
-   "listed": 134,
+   "listed": 131,
    "matched": 6,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 40.5
+   "seconds": 54.6
   },
   {
    "company": "Novo Nordisk Fonden",
@@ -1167,51 +1167,51 @@
    "ok": true,
    "listed": 6,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "company": "Ambu",
    "source": "sitemap",
    "lines": [],
    "ok": true,
-   "listed": 158,
+   "listed": 153,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 18.8
+   "seconds": 24.2
   },
   {
    "company": "Region Hovedstaden",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 350,
+   "listed": 346,
    "matched": 12,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 8.6
+   "seconds": 37.9
   },
   {
    "company": "Hvidovre Kommune",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 33,
+   "listed": 32,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "company": "Vallensbæk Kommune",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 8,
+   "listed": 7,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -1222,9 +1222,9 @@
    "ok": true,
    "listed": 12,
    "matched": 5,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.5
+   "seconds": 0.8
   },
   {
    "company": "Kræftens Bekæmpelse",
@@ -1233,7 +1233,7 @@
    "ok": true,
    "listed": 5,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -1244,9 +1244,9 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 27.2
   },
   {
    "company": "SOS International",
@@ -1255,20 +1255,20 @@
    "ok": true,
    "listed": 11,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 27.8
   },
   {
    "company": "Andel",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 17,
+   "listed": 16,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 0.6
   },
   {
    "company": "TORM",
@@ -1277,18 +1277,18 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.6
+   "seconds": 0.2
   },
   {
    "company": "Tivoli",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 5,
+   "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -1336,7 +1336,7 @@
    "matched": 0,
    "last_data": null,
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 0.6
   },
   {
    "company": "Kraka",
@@ -1413,11 +1413,11 @@
    "source": "teamtailor",
    "lines": [],
    "ok": true,
-   "listed": 19,
+   "listed": 20,
    "matched": 8,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.8
+   "seconds": 1.1
   },
   {
    "company": "Norden",
@@ -1426,9 +1426,9 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.8
+   "seconds": 4.2
   },
   {
    "company": "PostNord",
@@ -1456,11 +1456,11 @@
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 34,
+   "listed": 32,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.9
+   "seconds": 5.9
   },
   {
    "company": "Arp-Hansen Hotel Group",
@@ -1546,9 +1546,9 @@
    "ok": true,
    "listed": 10,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.1
+   "seconds": 0.5
   },
   {
    "company": "Magasin",
@@ -1576,11 +1576,11 @@
    "source": "teamtailor",
    "lines": [],
    "ok": true,
-   "listed": 24,
+   "listed": 23,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 1.2
   },
   {
    "company": "Too Good To Go",
@@ -1596,7 +1596,7 @@
    "ok": true,
    "listed": 35,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.1
   },
@@ -1619,22 +1619,22 @@
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 3,
+   "listed": 1,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.6
+   "seconds": 3.5
   },
   {
    "company": "Energinet",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 24,
+   "listed": 22,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "company": "Whiteaway Group",
@@ -1643,9 +1643,9 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.7
+   "seconds": 4.0
   },
   {
    "company": "Telenor",
@@ -1654,9 +1654,9 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "company": "Landal",
@@ -1677,11 +1677,11 @@
    "source": "teamtailor",
    "lines": [],
    "ok": true,
-   "listed": 43,
+   "listed": 42,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "company": "Medicinrådet",
@@ -1690,20 +1690,20 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.6
+   "seconds": 2.3
   },
   {
    "company": "HOFOR",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 17,
+   "listed": 15,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 1.3
   },
   {
    "company": "Entreprenørfirmaet Nordkysten A/S",
@@ -1712,9 +1712,9 @@
    "ok": true,
    "listed": 11,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.9
   },
   {
    "company": "Grønlands Selvstyre",
@@ -1730,9 +1730,9 @@
    "ok": true,
    "listed": 18,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 4.0
+   "seconds": 5.2
   },
   {
    "company": "Faxe Kommune",
@@ -1741,9 +1741,9 @@
    "ok": true,
    "listed": 25,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "company": "Haderslev Kommune",
@@ -1759,9 +1759,9 @@
    "ok": true,
    "listed": 5,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 3.4
   },
   {
    "company": "Würth Danmark A/S",
@@ -1777,9 +1777,9 @@
    "ok": true,
    "listed": 10,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "company": "Everllence",
@@ -1788,7 +1788,7 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -1799,9 +1799,9 @@
    "ok": true,
    "listed": 10,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.9
+   "seconds": 4.2
   },
   {
    "company": "Assens Kommune",
@@ -1815,11 +1815,11 @@
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 2,
+   "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.1
+   "seconds": 1.9
   },
   {
    "company": "VIA University College",
@@ -1840,11 +1840,11 @@
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 65,
+   "listed": 68,
    "matched": 6,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.4
+   "seconds": 1.9
   },
   {
    "company": "Nine United A/S",
@@ -1853,9 +1853,9 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "company": "Folkekirkens Nødhjælp",
@@ -1864,9 +1864,9 @@
    "ok": true,
    "listed": 3,
    "matched": 2,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.6
+   "seconds": 2.8
   },
   {
    "company": "Orkla Danmark",
@@ -1875,9 +1875,9 @@
    "ok": true,
    "listed": 5,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.3
+   "seconds": 1.6
   },
   {
    "company": "Nordic Computer A/S",
@@ -1886,9 +1886,9 @@
    "ok": true,
    "listed": 5,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 1.0
   },
   {
    "company": "Normal A/S",
@@ -1897,9 +1897,9 @@
    "ok": true,
    "listed": 16,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 1.1
   },
   {
    "company": "NetNordic Denmark A/S",
@@ -1912,7 +1912,7 @@
    "last_good_listed": 1,
    "last_data": "2026-11-20T08:48:38+00:00",
    "failing_since": null,
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "company": "LGC Biosearch Technologies A/S",
@@ -1921,9 +1921,9 @@
    "ok": true,
    "listed": 2,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "company": "Solrød Kommune",
@@ -1932,9 +1932,9 @@
    "ok": true,
    "listed": 12,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 2.3
   },
   {
    "company": "Metroselskabet I/S",
@@ -1943,9 +1943,9 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.7
+   "seconds": 2.2
   },
   {
    "company": "OK a.m.b.a.",
@@ -1954,17 +1954,19 @@
    "ok": true,
    "listed": 19,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 3.0
   },
   {
    "company": "Greve Kommune",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 7,
+   "listed": 0,
    "matched": 0,
+   "suspect": "0 opslag (sidst 7)",
+   "last_good_listed": 7,
    "last_data": "2026-11-29T08:52:08+00:00",
    "failing_since": null,
    "seconds": 0.3
@@ -1991,7 +1993,7 @@
    "last_good_listed": 1,
    "last_data": "2026-11-02T07:52:46+00:00",
    "failing_since": null,
-   "seconds": 1.1
+   "seconds": 2.4
   },
   {
    "company": "Munck Asfalt",
@@ -2000,9 +2002,9 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "company": "Blå Kors Danmark",
@@ -2011,9 +2013,9 @@
    "ok": true,
    "listed": 9,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 2.7
   },
   {
    "company": "PHM Danmark ApS",
@@ -2022,9 +2024,9 @@
    "ok": true,
    "listed": 10,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.7
+   "seconds": 3.4
   },
   {
    "company": "Momentum Energy Group A/S",
@@ -2033,9 +2035,9 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 2.4
   },
   {
    "company": "Visma Public Technologies A/S",
@@ -2048,7 +2050,7 @@
    "last_good_listed": 1,
    "last_data": "2026-11-25T10:23:44+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "company": "Q-Park Operations Denmark A/S",
@@ -2057,9 +2059,9 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.0
+   "seconds": 0.9
   },
   {
    "company": "JYSK",
@@ -2068,9 +2070,9 @@
    "ok": true,
    "listed": 39,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 8.3
+   "seconds": 11.4
   },
   {
    "company": "IBA Erhvervsakademi Kolding",
@@ -2093,7 +2095,7 @@
    "ok": true,
    "listed": 2,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -2102,11 +2104,11 @@
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 4,
+   "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.5
+   "seconds": 2.4
   },
   {
    "company": "Oxfam Danmark",
@@ -2115,9 +2117,9 @@
    "ok": true,
    "listed": 1,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.4
+   "seconds": 2.1
   },
   {
    "company": "SDL Denmark",
@@ -2126,20 +2128,20 @@
    "ok": true,
    "listed": 145,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.7
+   "seconds": 0.4
   },
   {
    "company": "Albertslund Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 18,
+   "listed": 17,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 3.2
   },
   {
    "company": "ARC – Amager Ressourcecenter",
@@ -2148,9 +2150,9 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "company": "HR Company ApS",
@@ -2159,9 +2161,9 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "company": "STARK Danmark",
@@ -2172,7 +2174,7 @@
    "last_good_listed": 12,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.1
+   "seconds": 15.8
   },
   {
    "company": "Truvio Commerce Denmark A/S",
@@ -2181,20 +2183,20 @@
    "ok": true,
    "listed": 15,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "company": "Furesø Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 35,
+   "listed": 34,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.8
+   "seconds": 4.2
   },
   {
    "company": "Stevns Kommune",
@@ -2203,18 +2205,18 @@
    "ok": true,
    "listed": 15,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.7
+   "seconds": 2.5
   },
   {
    "company": "Brøndby Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 39,
+   "listed": 34,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 3.4
   },
@@ -2232,20 +2234,20 @@
    "ok": true,
    "listed": 19,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 4.8
+   "seconds": 6.2
   },
   {
    "company": "Egedal Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 54,
-   "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 48,
+   "matched": 0,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.1
+   "seconds": 3.4
   },
   {
    "company": "HMF Group A/S",
@@ -2254,9 +2256,9 @@
    "ok": true,
    "listed": 5,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 2.5
   },
   {
    "company": "Zealand Pharma A/S",
@@ -2267,29 +2269,29 @@
    "last_good_listed": 14,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 14.9
+   "seconds": 15.7
   },
   {
    "company": "DGI",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 12,
-   "matched": 7,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 11,
+   "matched": 6,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 3.3
   },
   {
    "company": "Aarstiderne",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 2,
+   "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.5
+   "seconds": 2.6
   },
   {
    "company": "Askovfonden",
@@ -2298,9 +2300,9 @@
    "ok": true,
    "listed": 9,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "company": "SCT Transport A/S",
@@ -2309,9 +2311,9 @@
    "ok": true,
    "listed": 2,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.2
+   "seconds": 2.6
   },
   {
    "company": "Sedgwick Danmark",
@@ -2322,7 +2324,7 @@
    "last_good_listed": 89,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 14.2
+   "seconds": 14.3
   },
   {
    "company": "Hamamatsu Photonics",
@@ -2333,7 +2335,7 @@
    "last_good_listed": 11,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.0
+   "seconds": 15.7
   },
   {
    "company": "Sabroe Selection",
@@ -2342,9 +2344,9 @@
    "ok": true,
    "listed": 8,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "company": "IFF",
@@ -2364,9 +2366,9 @@
    "ok": true,
    "listed": 6,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "company": "Gyldendal A/S",
@@ -2375,9 +2377,9 @@
    "ok": true,
    "listed": 2,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.4
+   "seconds": 2.5
   },
   {
    "company": "KIRKBI A/S",
@@ -2386,9 +2388,9 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "company": "Syddjurs Kommune",
@@ -2397,53 +2399,53 @@
    "ok": true,
    "listed": 26,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.0
+   "seconds": 5.9
   },
   {
    "company": "Vejen Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 36,
+   "listed": 35,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.7
+   "seconds": 2.6
   },
   {
    "company": "Nordfyns Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 16,
+   "listed": 18,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.6
+   "seconds": 3.5
   },
   {
    "company": "Herlev Kommune",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 21,
+   "listed": 19,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.8
+   "seconds": 3.5
   },
   {
    "company": "Billund Lufthavn A/S",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 3,
+   "listed": 2,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.6
+   "seconds": 2.4
   },
   {
    "company": "Dansk Boldspil-Union (DBU)",
@@ -2452,7 +2454,7 @@
    "ok": true,
    "listed": 8,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -2465,18 +2467,18 @@
    "last_good_listed": 87,
    "last_data": "2026-11-15T07:55:51+00:00",
    "failing_since": "2026-11-16T08:07:48+00:00",
-   "seconds": 15.1
+   "seconds": 15.6
   },
   {
    "company": "OK-Fonden",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 11,
+   "listed": 10,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.7
+   "seconds": 2.4
   },
   {
    "company": "Cryos International – Denmark ApS",
@@ -2485,9 +2487,9 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.2
+   "seconds": 4.6
   },
   {
    "company": "Colosseumklinikken Danmark ApS",
@@ -2496,18 +2498,18 @@
    "ok": true,
    "listed": 15,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.8
+   "seconds": 1.1
   },
   {
    "company": "DBI – Dansk Brand- og sikringsteknisk Institut",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 4,
-   "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 5,
+   "matched": 1,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -2518,9 +2520,9 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.5
+   "seconds": 2.1
   },
   {
    "company": "DFS Plus",
@@ -2529,9 +2531,9 @@
    "ok": true,
    "listed": 6,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.2
+   "seconds": 1.9
   },
   {
    "company": "HB-Care A/S",
@@ -2540,9 +2542,9 @@
    "ok": true,
    "listed": 11,
    "matched": 1,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 2.1
+   "seconds": 2.9
   },
   {
    "company": "SSI Diagnostica A/S",
@@ -2551,7 +2553,7 @@
    "ok": true,
    "listed": 6,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -2562,29 +2564,29 @@
    "ok": true,
    "listed": 3,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.4
+   "seconds": 2.9
   },
   {
    "company": "Invita Køkkener",
    "source": "teamtailor",
    "lines": [],
    "ok": true,
-   "listed": 38,
+   "listed": 30,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 1.2
   },
   {
    "company": "CHANGE of Scandinavia A/S",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 14,
+   "listed": 13,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.3
   },
@@ -2595,31 +2597,31 @@
    "ok": true,
    "listed": 1,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.3
+   "seconds": 2.4
   },
   {
    "company": "Danmarks Naturfredningsforening",
    "source": "emply",
    "lines": [],
    "ok": true,
-   "listed": 7,
+   "listed": 5,
    "matched": 3,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.5
+   "seconds": 1.9
   },
   {
    "company": "Dagrofa ApS",
    "source": "hrmanager",
    "lines": [],
    "ok": true,
-   "listed": 71,
-   "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "listed": 72,
+   "matched": 1,
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 1.1
+   "seconds": 1.4
   },
   {
    "company": "Dantherm A/S",
@@ -2628,7 +2630,7 @@
    "ok": true,
    "listed": 4,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
    "seconds": 0.2
   },
@@ -2639,9 +2641,20 @@
    "ok": true,
    "listed": 13,
    "matched": 0,
-   "last_data": "2026-11-29T08:52:08+00:00",
+   "last_data": "2026-11-30T09:58:25+00:00",
    "failing_since": null,
-   "seconds": 0.3
+   "seconds": 0.2
+  },
+  {
+   "company": "Danske Regioner",
+   "source": "emply",
+   "lines": [],
+   "ok": true,
+   "listed": 3,
+   "matched": 0,
+   "last_data": "2026-11-30T09:58:25+00:00",
+   "failing_since": null,
+   "seconds": 2.6
   }
  ]
 }
