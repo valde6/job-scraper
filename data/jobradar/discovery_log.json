@@ -1,71 +1,56 @@
 {
- "started": "2026-11-30T09:57:12+00:00",
- "ads_read": 12,
+ "started": "2026-12-01T17:30:02+00:00",
+ "ads_read": 51,
  "candidates": [
   {
-   "name": "Danske Regioner",
+   "name": "Inact ApS",
+   "type": "hrmanager",
+   "cfg": {
+    "cid": "3293",
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3293&ProjectId=143578&DepartmentId=18956&MediaId=5"
+   },
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3293&ProjectId=143578&DepartmentId=18956&MediaId=5",
+   "cid": "3293",
+   "listed": 1,
+   "matched": 0
+  },
+  {
+   "name": "Københavns Professionshøjskole",
    "type": "emply",
    "cfg": {
-    "url": "https://regioner.career.emply.com"
+    "url": "https://kp.career.emply.com"
    },
-   "evidence": "https://regioner.career.emply.com/ad/engageret-konsulent-til-interessevaretagelse-pa-uddannelsesomradet/98mvri/da",
-   "listed": 3,
-   "matched": 0
-  },
-  {
-   "name": "Lemvigh-Müller A/S",
-   "type": "hrmanager",
-   "cfg": {
-    "cid": "3341",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3341&ProjectId=143630&DepartmentId=19007&MediaId=4635&SkipAdvertisement=true"
-   },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3341&ProjectId=143630&DepartmentId=19007&MediaId=4635&SkipAdvertisement=true",
-   "cid": "3341",
-   "listed": 0,
-   "matched": 0
-  },
-  {
-   "name": "Bunker Holding A/S",
-   "type": "hrmanager",
-   "cfg": {
-    "cid": "2568",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2568&ProjectId=144497&DepartmentId=18966&MediaId=4655"
-   },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2568&ProjectId=144497&DepartmentId=18966&MediaId=4655",
-   "cid": "2568",
+   "evidence": "https://kp.career.emply.com/ad/adjunkter-lektorer-og-adjunkt-og-lektorvikarer-med-praksiserfaring-til-ergoterap/uhdisi/da",
    "listed": 0,
    "matched": 0
   }
  ],
  "added": [
   {
-   "name": "Danske Regioner",
-   "type": "emply",
-   "listed": 3,
+   "name": "Inact ApS",
+   "type": "hrmanager",
+   "listed": 1,
    "matched": 0
   }
  ],
  "rejected": [
   {
-   "name": "Lemvigh-Müller A/S",
+   "name": "Region Nordjylland",
    "type": "hrmanager",
    "cfg": {
-    "cid": "3341",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3341&ProjectId=143630&DepartmentId=19007&MediaId=4635&SkipAdvertisement=true"
+    "cid": "3318",
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3318&ProjectId=145101&DepartmentId=19283&MediaId=4632&SkipAdvertisement=true"
    },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3341&ProjectId=143630&DepartmentId=19007&MediaId=4635&SkipAdvertisement=true",
-   "cid": "3341",
-   "reason": "0 opslag"
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3318&ProjectId=145101&DepartmentId=19283&MediaId=4632&SkipAdvertisement=true",
+   "reason": "HR-Manager-alias ikke fundet"
   },
   {
-   "name": "Bunker Holding A/S",
-   "type": "hrmanager",
+   "name": "Københavns Professionshøjskole",
+   "type": "emply",
    "cfg": {
-    "cid": "2568",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2568&ProjectId=144497&DepartmentId=18966&MediaId=4655"
+    "url": "https://kp.career.emply.com"
    },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2568&ProjectId=144497&DepartmentId=18966&MediaId=4655",
-   "cid": "2568",
+   "evidence": "https://kp.career.emply.com/ad/adjunkter-lektorer-og-adjunkt-og-lektorvikarer-med-praksiserfaring-til-ergoterap/uhdisi/da",
    "reason": "0 opslag"
   }
  ]
