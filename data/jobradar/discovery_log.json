@@ -1,57 +1,54 @@
 {
- "started": "2026-12-01T17:30:02+00:00",
- "ads_read": 51,
+ "started": "2026-12-02T22:49:06+00:00",
+ "ads_read": 41,
  "candidates": [
   {
-   "name": "Inact ApS",
+   "name": "Nordværk I/S",
    "type": "hrmanager",
    "cfg": {
-    "cid": "3293",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3293&ProjectId=143578&DepartmentId=18956&MediaId=5"
+    "cid": "2768",
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2768&ProjectId=143931&DepartmentId=18973&MediaId=4629"
    },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3293&ProjectId=143578&DepartmentId=18956&MediaId=5",
-   "cid": "3293",
-   "listed": 1,
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2768&ProjectId=143931&DepartmentId=18973&MediaId=4629",
+   "cid": "2768",
+   "listed": 10,
    "matched": 0
   },
   {
-   "name": "Københavns Professionshøjskole",
-   "type": "emply",
+   "name": "Karnov Group Denmark A/S",
+   "type": "teamtailor",
    "cfg": {
-    "url": "https://kp.career.emply.com"
+    "url": "https://karnovgroupdenmark.teamtailor.com"
    },
-   "evidence": "https://kp.career.emply.com/ad/adjunkter-lektorer-og-adjunkt-og-lektorvikarer-med-praksiserfaring-til-ergoterap/uhdisi/da",
-   "listed": 0,
-   "matched": 0
+   "evidence": "https://karnovgroupdenmark.teamtailor.com/sso_login",
+   "listed": 2,
+   "matched": 1
   }
  ],
  "added": [
   {
-   "name": "Inact ApS",
+   "name": "Nordværk I/S",
    "type": "hrmanager",
-   "listed": 1,
+   "listed": 10,
    "matched": 0
+  },
+  {
+   "name": "Karnov Group Denmark A/S",
+   "type": "teamtailor",
+   "listed": 2,
+   "matched": 1
   }
  ],
  "rejected": [
   {
-   "name": "Region Nordjylland",
+   "name": "UC SYD",
    "type": "hrmanager",
    "cfg": {
-    "cid": "3318",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3318&ProjectId=145101&DepartmentId=19283&MediaId=4632&SkipAdvertisement=true"
+    "cid": "5001",
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194588&DepartmentId=8359&MediaId=5"
    },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3318&ProjectId=145101&DepartmentId=19283&MediaId=4632&SkipAdvertisement=true",
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194588&DepartmentId=8359&MediaId=5",
    "reason": "HR-Manager-alias ikke fundet"
-  },
-  {
-   "name": "Københavns Professionshøjskole",
-   "type": "emply",
-   "cfg": {
-    "url": "https://kp.career.emply.com"
-   },
-   "evidence": "https://kp.career.emply.com/ad/adjunkter-lektorer-og-adjunkt-og-lektorvikarer-med-praksiserfaring-til-ergoterap/uhdisi/da",
-   "reason": "0 opslag"
   }
  ]
 }
