@@ -81,12 +81,16 @@
    ]
   },
   "AL Sydbank": {
-   "count": 23,
+   "count": 25,
    "reasons": {
-    "ikke studiejob": 22,
+    "ikke studiejob": 24,
     "uden for Sjælland": 1
    },
    "examples": [
+    {
+     "title": "Uddannelseskoordinator",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Seniorforeningsrådgiver",
      "reason": "ikke studiejob"
@@ -121,6 +125,10 @@
     },
     {
      "title": "Privatrådgiver til Helsingør",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Kunderådgiver",
      "reason": "ikke studiejob"
     },
     {
@@ -183,31 +191,21 @@
    ]
   },
   "ARC – Amager Ressourcecenter": {
-   "count": 3,
+   "count": 1,
    "reasons": {
-    "ikke studiejob": 2,
-    "deltid uden fagligt nøgleord i titlen": 1
+    "ikke studiejob": 1
    },
    "examples": [
     {
-     "title": "Arbejdsmiljøkonsulent med teknisk flair og solid erfaring med beredskabskoordinering til ARC",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "ARC søger to driftsledere til Genbrugsservice",
      "reason": "ikke studiejob"
-    },
-    {
-     "title": "Genbrugsvejledere til Nærgenbrug – fuldtid og deltid",
-     "reason": "deltid uden fagligt nøgleord i titlen",
-     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2158&ProjectId=143941&DepartmentId=18974&MediaId=5"
     }
    ]
   },
   "ATP": {
-   "count": 15,
+   "count": 17,
    "reasons": {
-    "ikke studiejob": 15
+    "ikke studiejob": 17
    },
    "examples": [
     {
@@ -216,6 +214,10 @@
     },
     {
      "title": "Document Specialist til konfigurering af breve",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Ejendomsadministrator med ansvar for erhvervsejendomme",
      "reason": "ikke studiejob"
     },
     {
@@ -264,6 +266,10 @@
     },
     {
      "title": "Senioranalytiker til operationel risikostyring og regulatorisk implementering",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Solution Analyst til udvikling af systemerne bag ATP Livslang Pension",
      "reason": "ikke studiejob"
     },
     {
@@ -321,9 +327,9 @@
    ]
   },
   "Albertslund Kommune": {
-   "count": 20,
+   "count": 21,
    "reasons": {
-    "ikke studiejob": 18,
+    "ikke studiejob": 19,
     "deltid uden fagligt nøgleord i titlen": 2
    },
    "examples": [
@@ -352,15 +358,15 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Tandlægevikar til Albertslund Kommunale Tandpleje",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "SSA til fast dagvagtsstilling til Albertslund Kommunes Hjemme- og Sygepleje",
      "reason": "ikke studiejob"
     },
     {
      "title": "Sagsbehandlende hjælpemiddelsterapeut til Albertslund Kommune – barselsvikariat",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Rusmiddelbehandler til behandlingsteamet i Albertslund Rusmiddelcenter",
      "reason": "ikke studiejob"
     },
     {
@@ -373,6 +379,10 @@
     },
     {
      "title": "Engageret køkkenmedarbejder søges til Børnehuset Kastanjen",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Egelundskolen søger relationsstærk dansklærer til vores skønne 1. klasse",
      "reason": "ikke studiejob"
     },
     {
@@ -458,8 +468,8 @@
   "Ambu": {
    "count": 38,
    "reasons": {
-    "ikke studiejob": 36,
-    "uden for Danmark": 2
+    "ikke studiejob": 35,
+    "uden for Danmark": 3
    },
    "examples": [
     {
@@ -473,99 +483,9 @@
      "url": "https://jobs.ambu.com/job/Ballerup-Imaging-Engineer/1458833233/"
     },
     {
-     "title": "DevOps Engineer to drive MLOps",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-DevOps-Engineer-to-drive-MLOps/1458443233/"
-    },
-    {
-     "title": "Deep Learning Engineer",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Deep-Learning-Engineer/1458865333/"
-    },
-    {
      "title": "Solution Architect",
      "reason": "ikke studiejob",
      "url": "https://jobs.ambu.com/job/Ballerup-Solution-Architect/1456494133/"
-    },
-    {
-     "title": "Product Security Engineer",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Product-Security-Engineer/1451523033/"
-    },
-    {
-     "title": "Global Business Owner, Global Supply Chain, ERP, QMS & PLM Transformation",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Global-Business-Owner%2C-Global-Supply-Chain%2C-ERP%2C-QMS-&-PLM-Transformation/1444764033/"
-    },
-    {
-     "title": "Systems Engineer",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Systems-Engineer/1456052733/"
-    },
-    {
-     "title": "Imaging Engineer",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Imaging-Engineer/1457173733/"
-    },
-    {
-     "title": "Embedded Software Developer (Embedded Linux) 1",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Embedded-Software-Developer-%28Embedded-Linux%29-1/1460162033/"
-    },
-    {
-     "title": "Global Process Owner, Requirement to Inventory, ERP Transformation",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Owner%2C-Requirement-to-Inventory%2C-ERP-Transformation/1441390433/"
-    },
-    {
-     "title": "Global Process Owner, Procure to Pay, ERP Transformation",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Owner%2C-Procure-to-Pay%2C-ERP-Transformation/1441165333/"
-    },
-    {
-     "title": "Global Process Owner, Order to Cash, ERP Transformation",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Owner%2C-Order-to-Cash%2C-ERP-Transformation/1441389233/"
-    },
-    {
-     "title": "Solution Architect, EndoIntelligence Hardware, Global R&D",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Solution-Architect%2C-EndoIntelligence-Hardware%2C-Global-R&D/1442705833/"
-    },
-    {
-     "title": "Project Manager, Anaesthesia & Patient Monitoring Solutions",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Project-Manager%2C-Anaesthesia-&-Patient-Monitoring-Solutions/1448895733/"
-    },
-    {
-     "title": "Associate Category Manager",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Associate-Category-Manager/1449837033/"
-    },
-    {
-     "title": "Global Process Lead - Software Development",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Lead-Software-Development/1453326233/"
-    },
-    {
-     "title": "Global Business Owner, Global Procurement, ERP, QMS & PLM Transformation",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Global-Business-Owner%2C-Global-Procurement%2C-ERP%2C-QMS-&-PLM-Transformation/1450315733/"
-    },
-    {
-     "title": "NPI Engineer (Process Development)",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-NPI-Engineer-%28Process-Development%29/1447187033/"
-    },
-    {
-     "title": "PLM Technical Workstream Lead",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-PLM-Technical-Workstream-Lead/1417641433/"
-    },
-    {
-     "title": "Agile Coach",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Agile-Coach/1458916333/"
     },
     {
      "title": "Associate DevOps Engineer",
@@ -573,14 +493,99 @@
      "url": "https://jobs.ambu.com/job/Ballerup-Associate-DevOps-Engineer/1460757433/"
     },
     {
+     "title": "Agile Coach",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Agile-Coach/1458916333/"
+    },
+    {
+     "title": "DevOps Engineer to drive MLOps",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-DevOps-Engineer-to-drive-MLOps/1458443233/"
+    },
+    {
+     "title": "Global Process Owner, Procure to Pay, ERP Transformation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Owner%2C-Procure-to-Pay%2C-ERP-Transformation/1441165333/"
+    },
+    {
+     "title": "Global Process Lead - Software Development",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Lead-Software-Development/1452103533/"
+    },
+    {
+     "title": "Global Business Owner, Global Supply Chain, ERP, QMS & PLM Transformation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Global-Business-Owner%2C-Global-Supply-Chain%2C-ERP%2C-QMS-&-PLM-Transformation/1444764033/"
+    },
+    {
+     "title": "Global Business Owner, Global Procurement, ERP, QMS & PLM Transformation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Global-Business-Owner%2C-Global-Procurement%2C-ERP%2C-QMS-&-PLM-Transformation/1450315733/"
+    },
+    {
+     "title": "Technical Workstream Lead - Order to Cash",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Technical-Workstream-Lead-Order-to-Cash/1446619733/"
+    },
+    {
+     "title": "Global Process Owner, Requirement to Inventory, ERP Transformation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Owner%2C-Requirement-to-Inventory%2C-ERP-Transformation/1441390433/"
+    },
+    {
+     "title": "Data Engineer",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Data-Engineer/1411183133/"
+    },
+    {
+     "title": "Solution Architect, EndoIntelligence Hardware, Global R&D",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Solution-Architect%2C-EndoIntelligence-Hardware%2C-Global-R&D/1442705833/"
+    },
+    {
      "title": "Product Security Engineer",
      "reason": "ikke studiejob",
      "url": "https://jobs.ambu.com/job/Ballerup-Product-Security-Engineer/1449702633/"
     },
     {
-     "title": "Embedded Software Developer (Embedded Linux)",
+     "title": "Systems Engineer",
      "reason": "ikke studiejob",
-     "url": "https://jobs.ambu.com/job/Ballerup-Embedded-Software-Developer-%28Embedded-Linux%29/1460161933/"
+     "url": "https://jobs.ambu.com/job/Ballerup-Systems-Engineer/1456052733/"
+    },
+    {
+     "title": "Deep Learning Engineer",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Deep-Learning-Engineer/1458865333/"
+    },
+    {
+     "title": "Scrum Master",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Scrum-Master/1458913033/"
+    },
+    {
+     "title": "Project Manager, Anaesthesia & Patient Monitoring Solutions",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Project-Manager%2C-Anaesthesia-&-Patient-Monitoring-Solutions/1448895733/"
+    },
+    {
+     "title": "Technical Workstream Lead - Procure to Pay",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Technical-Workstream-Lead-Procure-to-Pay/1444214033/"
+    },
+    {
+     "title": "Global Process Owner, Order to Cash, ERP Transformation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Global-Process-Owner%2C-Order-to-Cash%2C-ERP-Transformation/1441389233/"
+    },
+    {
+     "title": "Software Test Engineer, Application SW",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Software-Test-Engineer%2C-Application-SW/1463067133/"
+    },
+    {
+     "title": "Embedded Software Developer (Embedded Linux) 1",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Embedded-Software-Developer-%28Embedded-Linux%29-1/1460162033/"
     },
     {
      "title": "Global Product Manager Downstream, EndoIntelligence",
@@ -588,21 +593,31 @@
      "url": "https://jobs.ambu.com/job/Ballerup-Global-Product-Manager-Downstream%2C-EndoIntelligence/1460640633/"
     },
     {
-     "title": "R&D Intern (Computer Science)",
-     "reason": "uden for Danmark ()",
-     "url": "https://jobs.ambu.com/job/Penang-R&D-Intern-%28Computer-Science%29/1461592433/"
+     "title": "Embedded Software Developer (Embedded Linux)",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.ambu.com/job/Ballerup-Embedded-Software-Developer-%28Embedded-Linux%29/1460161933/"
     },
     {
      "title": "R&D Intern (Engineering)",
      "reason": "uden for Danmark ()",
      "url": "https://jobs.ambu.com/job/Penang-R&D-Intern-%28Engineering%29/1460881133/"
+    },
+    {
+     "title": "Intern, Product Development Engineering",
+     "reason": "uden for Danmark ()",
+     "url": "https://jobs.ambu.com/job/Noblesville-Intern%2C-Product-Development-Engineering-IN/1463134733/"
+    },
+    {
+     "title": "Penang R&D Intern (Computer Science)",
+     "reason": "uden for Danmark ()",
+     "url": "https://jobs.ambu.com/job/Penang-R&D-Intern-%28Computer-Science%29/1461592433/"
     }
    ]
   },
   "Andel": {
-   "count": 15,
+   "count": 17,
    "reasons": {
-    "ikke studiejob": 15
+    "ikke studiejob": 17
    },
    "examples": [
     {
@@ -615,6 +630,10 @@
     },
     {
      "title": "Ernæringsassistentelev eller caterelev til vores kantine i Haslev",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "EU Taksonomi & ESG-data Specialist til Koncernbæredygtighed",
      "reason": "ikke studiejob"
     },
     {
@@ -651,6 +670,10 @@
     },
     {
      "title": "Senior Treasury Specialist – Analytics & Risk",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Strategisk Projektleder til Koncernbæredygtighed",
      "reason": "ikke studiejob"
     },
     {
@@ -758,9 +781,9 @@
    ]
   },
   "BDO": {
-   "count": 22,
+   "count": 21,
    "reasons": {
-    "ikke studiejob": 20,
+    "ikke studiejob": 19,
     "uden for Sjælland": 2
    },
    "examples": [
@@ -830,10 +853,6 @@
     },
     {
      "title": "Erfaren revisor til BDO Esbjerg",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Erfaren revisor med høj faglighed søges til BDO i Haderslev",
      "reason": "ikke studiejob"
     },
     {
@@ -929,6 +948,11 @@
    },
    "examples": [
     {
+     "title": "Erfaren rådgiverassistent til investering og formue - København/Søborg",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://beierholm-career.talent-soft.com/job/job-erfaren-radgiverassistent-til-investering-og-formue-k-benhavn-s-borg_1087.aspx"
+    },
+    {
      "title": "Revisor til Mariagerfjord",
      "reason": "ikke studiejob (titel)",
      "url": "https://beierholm-career.talent-soft.com/job/job-revisor-til-mariagerfjord-_784.aspx"
@@ -984,11 +1008,6 @@
      "url": "https://beierholm-career.talent-soft.com/job/job-revisor-med-ambitioner-om-et-arbejdsliv-i-balance-til-vores-kontor-i-s-borg_629.aspx"
     },
     {
-     "title": "Erfaren revisor til Ringkøbing",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://beierholm-career.talent-soft.com/job/job-erfaren-revisor-til-ringk-bing_847.aspx"
-    },
-    {
      "title": "Grafiker med sans for design, branding og digitale medier",
      "reason": "ikke studiejob (titel)",
      "url": "https://beierholm-career.talent-soft.com/job/job-grafiker-med-sans-for-design-branding-og-digitale-medier_1060.aspx"
@@ -1031,22 +1050,17 @@
    ]
   },
   "Bestseller": {
-   "count": 39,
+   "count": 40,
    "reasons": {
     "ikke studiejob": 15,
     "uden for Danmark": 19,
-    "uden for Sjælland": 5
+    "uden for Sjælland": 6
    },
    "examples": [
     {
-     "title": "Regional Buying Manager",
+     "title": "Designer",
      "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/VEROMODA/job/Aarhus-C-Regional-Buying-Manager-8000/1376954457/"
-    },
-    {
-     "title": "Data Scientist, Optimisation & Operations Research",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Aarhus-C-Data-Scientist%2C-Optimisation-&-Operations-Research-8000/1377843457/"
+     "url": "https://opportunities.bestseller.com/PIECES/job/Aarhus-C-Designer-8000/1378203757/"
     },
     {
      "title": "Full Stack Merchandiser",
@@ -1054,14 +1068,49 @@
      "url": "https://opportunities.bestseller.com/BESTSELLER/job/Aarhus-C-Full-Stack-Merchandiser-8000/1377920057/"
     },
     {
+     "title": "Buyer",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/PIECES/job/Aarhus-C-Buyer-8000/1378318457/"
+    },
+    {
+     "title": "Buyer",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/job/Aarhus-C-Buyer-8000/1378657457/"
+    },
+    {
+     "title": "DTC Development Manager",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/VILA/job/Skanderborg-DTC-Development-Manager-8660/1379027057/"
+    },
+    {
+     "title": "Store Helper Lyngby",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/JACKJONES/job/Kongens-Lyngby-Store-Helper-Lyngby-Dani-2800/1374590457/"
+    },
+    {
+     "title": "Trading Specialist",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Aarhus-C-Trading-Specialist-8000/1377465657/"
+    },
+    {
      "title": "Shift Leader",
      "reason": "ikke studiejob",
      "url": "https://opportunities.bestseller.com/BESTSELLER/job/Fredericia%2C-Taulov-Shift-Leader-7000/1378223757/"
     },
     {
-     "title": "Buyer",
+     "title": "Data Scientist, Optimisation & Operations Research",
      "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/PIECES/job/Aarhus-C-Buyer-8000/1378318457/"
+     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Aarhus-C-Data-Scientist%2C-Optimisation-&-Operations-Research-8000/1377843457/"
+    },
+    {
+     "title": "Regional Buying Manager",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Aarhus-C-Regional-Buying-Manager-8000/1376954457/"
+    },
+    {
+     "title": "AI Creative Specialist",
+     "reason": "ikke studiejob",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Aarhus-C-AI-Creative-Specialist-8000/1377264257/"
     },
     {
      "title": "Buying Responsible",
@@ -1074,34 +1123,9 @@
      "url": "https://opportunities.bestseller.com/PIECES/job/Aarhus-C-Graphic-Designer-8000/1378321157/"
     },
     {
-     "title": "Designer",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/PIECES/job/Aarhus-C-Designer-8000/1378203757/"
-    },
-    {
-     "title": "Trading Specialist",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Aarhus-C-Trading-Specialist-8000/1377465657/"
-    },
-    {
-     "title": "AI Creative Specialist",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/VEROMODA/job/Aarhus-C-AI-Creative-Specialist-8000/1377264257/"
-    },
-    {
-     "title": "Buyer",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/job/Aarhus-C-Buyer-8000/1378657457/"
-    },
-    {
      "title": "Supply Planner",
      "reason": "ikke studiejob",
      "url": "https://opportunities.bestseller.com/NOISYMAY/job/Skanderborg-Supply-Planner-8660/1378675557/"
-    },
-    {
-     "title": "Store Helper Lyngby",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/JACKJONES/job/Kongens-Lyngby-Store-Helper-Lyngby-Dani-2800/1374590457/"
     },
     {
      "title": "Junior 3D Product Developer",
@@ -1109,64 +1133,9 @@
      "url": "https://opportunities.bestseller.com/job/Aarhus-C-Junior-3D-Product-Developer-8000/1376917257/"
     },
     {
-     "title": "DTC Development Manager",
-     "reason": "ikke studiejob",
-     "url": "https://opportunities.bestseller.com/VILA/job/Skanderborg-DTC-Development-Manager-8660/1379027057/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime VILA Apeldoorn",
-     "reason": "uden for Danmark (Apeldoorn, GE, NL)",
-     "url": "https://opportunities.bestseller.com/VILA/job/Apeldoorn-Verkoopmedewerker-parttime-VILA-Apeldoorn-GE-7311-KH/1378769157/"
-    },
-    {
-     "title": "Verkoopmedewerker Parttime JACK&JONES / JJXX Amsterdam Style Outlet",
-     "reason": "uden for Danmark (Halfweg, NH, NL)",
-     "url": "https://opportunities.bestseller.com/JACKJONES/job/Halfweg-Verkoopmedewerker-Parttime-JACK&JONES-JJXX-Amsterdam-Style-Outlet-NH-1165-PA/1372836057/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime VILA Maastricht",
-     "reason": "uden for Danmark (Maastricht, LI, NL)",
-     "url": "https://opportunities.bestseller.com/VILA/job/Maastricht-Verkoopmedewerker-parttime-VILA-Maastricht-LI-6211-EG/1372841757/"
-    },
-    {
-     "title": "Verkoopmedewerker Parttime NAME IT Leidschendam",
-     "reason": "uden for Danmark (Leidschendam, ZH, NL)",
-     "url": "https://opportunities.bestseller.com/nameit/job/Leidschendam-Verkoopmedewerker-Parttime-NAME-IT-Leidschendam-ZH-2262-AC/1376998257/"
-    },
-    {
-     "title": "Verkoopmedewerker weekendhulp / parttime JACK&JONES Rotterdam Alexandrium",
-     "reason": "uden for Danmark (Rotterdam, ZH, NL)",
-     "url": "https://opportunities.bestseller.com/JACKJONES/job/Rotterdam-Verkoopmedewerker-weekendhulp-parttime-JACK&JONES-Rotterdam-Alexandrium-ZH-3067-LX/1366540857/"
-    },
-    {
-     "title": "Verkoopmedewerker parttimeVILA Maastricht",
-     "reason": "uden for Danmark (Maastricht, LI, NL)",
-     "url": "https://opportunities.bestseller.com/VILA/job/Maastricht-Verkoopmedewerker-parttimeVILA-Maastricht-LI-6211-EG/1378231857/"
-    },
-    {
-     "title": "Verkoopmedewerker (parttime) JACK&JONES Delft",
-     "reason": "uden for Danmark (Delft, ZH, NL)",
-     "url": "https://opportunities.bestseller.com/JACKJONES/job/Delft-Verkoopmedewerker-%28parttime%29-JACK&JONES-Delft-ZH-2611-MG/1365598757/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime VERO MODA Den Bosch",
-     "reason": "uden for Danmark (Den Bosch, NB, NL)",
-     "url": "https://opportunities.bestseller.com/VEROMODA/job/Den-Bosch-Verkoopmedewerker-parttime-VERO-MODA-Den-Bosch-NB-5211-JN/1373101357/"
-    },
-    {
-     "title": "E-Com Operation Intern",
-     "reason": "uden for Danmark (Istanbul, TR, 34337)",
-     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Istanbul-E-Com-Operation-Intern-34337/1377795057/"
-    },
-    {
      "title": "Verkoopmedewerker parttime VERO MODA Groningen",
      "reason": "uden for Danmark (Groningen, GR, NL)",
      "url": "https://opportunities.bestseller.com/VEROMODA/job/Groningen-Verkoopmedewerker-parttime-VERO-MODA-Groningen-GR-9711-LA/1373313557/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime VILA Rotterdam Alexandrium",
-     "reason": "uden for Danmark (Rotterdam, ZH, NL)",
-     "url": "https://opportunities.bestseller.com/VILA/job/Rotterdam-Verkoopmedewerker-parttime-VILA-Rotterdam-Alexandrium-ZH-3067-LX/1376401557/"
     },
     {
      "title": "Verkoopmedewerker parttime JACK&JONES Den Haag / Leidschendam",
@@ -1174,34 +1143,9 @@
      "url": "https://opportunities.bestseller.com/JACKJONES/job/Den-Haag-Verkoopmedewerker-parttime-JACK&JONES-Den-Haag-Leidschendam-ZH-2511-BJ/1373581757/"
     },
     {
-     "title": "Verkoopmedewerker parttime 24 uur NAME IT Rotterdam Alexandrium",
-     "reason": "uden for Danmark (Rotterdam, ZH, NL)",
-     "url": "https://opportunities.bestseller.com/nameit/job/Rotterdam-Verkoopmedewerker-parttime-24-uur-NAME-IT-Rotterdam-Alexandrium-ZH-3067-LX/1374330657/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime 24 VERO MODA Nijmegen",
-     "reason": "uden for Danmark (Nijmegen, GE, NL)",
-     "url": "https://opportunities.bestseller.com/VEROMODA/job/Nijmegen-Verkoopmedewerker-parttime-24-VERO-MODA-Nijmegen-GE-6511-PX/1370063957/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime VERO MODA Amsterdam The Style Outlets",
-     "reason": "uden for Danmark (Halfweg, NH, NL)",
-     "url": "https://opportunities.bestseller.com/VEROMODA/job/Halfweg-Verkoopmedewerker-parttime-VERO-MODA-Amsterdam-The-Style-Outlets-NH-1165-PA/1374547657/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime VERO MODA Venlo",
-     "reason": "uden for Danmark (Venlo, LI, NL)",
-     "url": "https://opportunities.bestseller.com/VEROMODA/job/Venlo-Verkoopmedewerker-parttime-VERO-MODA-Venlo-LI-5911-DP/1369595657/"
-    },
-    {
-     "title": "Verkoopmedewerker Parttime NAME IT Amersfoort",
-     "reason": "uden for Danmark (Amersfoort, UT, NL)",
-     "url": "https://opportunities.bestseller.com/nameit/job/Amersfoort-Verkoopmedewerker-Parttime-NAME-IT-Amersfoort-UT-3811-AG/1376997957/"
-    },
-    {
-     "title": "Verkoopmedewerker parttime JACK & JONES Roosendaal",
-     "reason": "uden for Danmark (Roosendaal, NB, NL)",
-     "url": "https://opportunities.bestseller.com/JACKJONES/job/Roosendaal-Verkoopmedewerker-parttime-JACK-&-JONES-Roosendaal-NB-4703-TB/1374685457/"
+     "title": "Verkoopmedewerker parttimeVILA Maastricht",
+     "reason": "uden for Danmark (Maastricht, LI, NL)",
+     "url": "https://opportunities.bestseller.com/VILA/job/Maastricht-Verkoopmedewerker-parttimeVILA-Maastricht-LI-6211-EG/1378231857/"
     },
     {
      "title": "Verkoopmedewerker parttime 24 uur NAME IT Hoofddorp",
@@ -1209,14 +1153,89 @@
      "url": "https://opportunities.bestseller.com/nameit/job/Hoofddorp-Verkoopmedewerker-parttime-24-uur-NAME-IT-Hoofddorp-NH-2132-BG/1370788957/"
     },
     {
+     "title": "Verkoopmedewerker parttime 24 uur NAME IT Rotterdam Alexandrium",
+     "reason": "uden for Danmark (Rotterdam, ZH, NL)",
+     "url": "https://opportunities.bestseller.com/nameit/job/Rotterdam-Verkoopmedewerker-parttime-24-uur-NAME-IT-Rotterdam-Alexandrium-ZH-3067-LX/1374330657/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime VERO MODA Amsterdam The Style Outlets",
+     "reason": "uden for Danmark (Halfweg, NH, NL)",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Halfweg-Verkoopmedewerker-parttime-VERO-MODA-Amsterdam-The-Style-Outlets-NH-1165-PA/1374547657/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime JACK & JONES Roosendaal",
+     "reason": "uden for Danmark (Roosendaal, NB, NL)",
+     "url": "https://opportunities.bestseller.com/JACKJONES/job/Roosendaal-Verkoopmedewerker-parttime-JACK-&-JONES-Roosendaal-NB-4703-TB/1374685457/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime 24 VERO MODA Nijmegen",
+     "reason": "uden for Danmark (Nijmegen, GE, NL)",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Nijmegen-Verkoopmedewerker-parttime-24-VERO-MODA-Nijmegen-GE-6511-PX/1370063957/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime 20 - 24 uur VERO MODA Zwolle",
+     "reason": "uden for Danmark (Zwolle, OV, NL)",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Zwolle-Verkoopmedewerker-parttime-20-24-uur-VERO-MODA-Zwolle-OV-8011-RB/1353922457/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime VERO MODA Venlo",
+     "reason": "uden for Danmark (Venlo, LI, NL)",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Venlo-Verkoopmedewerker-parttime-VERO-MODA-Venlo-LI-5911-DP/1369595657/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime VERO MODA Den Bosch",
+     "reason": "uden for Danmark (Den Bosch, NB, NL)",
+     "url": "https://opportunities.bestseller.com/VEROMODA/job/Den-Bosch-Verkoopmedewerker-parttime-VERO-MODA-Den-Bosch-NB-5211-JN/1373101357/"
+    },
+    {
+     "title": "Verkoopmedewerker Parttime NAME IT Amersfoort",
+     "reason": "uden for Danmark (Amersfoort, UT, NL)",
+     "url": "https://opportunities.bestseller.com/nameit/job/Amersfoort-Verkoopmedewerker-Parttime-NAME-IT-Amersfoort-UT-3811-AG/1376997957/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime VILA Maastricht",
+     "reason": "uden for Danmark (Maastricht, LI, NL)",
+     "url": "https://opportunities.bestseller.com/VILA/job/Maastricht-Verkoopmedewerker-parttime-VILA-Maastricht-LI-6211-EG/1372841757/"
+    },
+    {
+     "title": "E-Com Operation Intern",
+     "reason": "uden for Danmark (Istanbul, TR, 34337)",
+     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Istanbul-E-Com-Operation-Intern-34337/1377795057/"
+    },
+    {
+     "title": "Verkoopmedewerker Parttime NAME IT Leidschendam",
+     "reason": "uden for Danmark (Leidschendam, ZH, NL)",
+     "url": "https://opportunities.bestseller.com/nameit/job/Leidschendam-Verkoopmedewerker-Parttime-NAME-IT-Leidschendam-ZH-2262-AC/1376998257/"
+    },
+    {
+     "title": "Verkoopmedewerker parttime VILA Rotterdam Alexandrium",
+     "reason": "uden for Danmark (Rotterdam, ZH, NL)",
+     "url": "https://opportunities.bestseller.com/VILA/job/Rotterdam-Verkoopmedewerker-parttime-VILA-Rotterdam-Alexandrium-ZH-3067-LX/1376401557/"
+    },
+    {
+     "title": "Verkoopmedewerker weekendhulp / parttime JACK&JONES Rotterdam Alexandrium",
+     "reason": "uden for Danmark (Rotterdam, ZH, NL)",
+     "url": "https://opportunities.bestseller.com/JACKJONES/job/Rotterdam-Verkoopmedewerker-weekendhulp-parttime-JACK&JONES-Rotterdam-Alexandrium-ZH-3067-LX/1366540857/"
+    },
+    {
+     "title": "Verkoopmedewerker Parttime JACK&JONES / JJXX Amsterdam Style Outlet",
+     "reason": "uden for Danmark (Halfweg, NH, NL)",
+     "url": "https://opportunities.bestseller.com/JACKJONES/job/Halfweg-Verkoopmedewerker-Parttime-JACK&JONES-JJXX-Amsterdam-Style-Outlet-NH-1165-PA/1372836057/"
+    },
+    {
+     "title": "Verkoopmedewerker (parttime) JACK&JONES Delft",
+     "reason": "uden for Danmark (Delft, ZH, NL)",
+     "url": "https://opportunities.bestseller.com/JACKJONES/job/Delft-Verkoopmedewerker-%28parttime%29-JACK&JONES-Delft-ZH-2611-MG/1365598757/"
+    },
+    {
+     "title": "Timeassistance ONLY & SONS Søndergade, Aarhus",
+     "reason": "uden for Sjælland (Aarhus C, Cent, DK)",
+     "url": "https://opportunities.bestseller.com/ONLYSONS/job/Aarhus-C-Timeassistance-ONLY-&-SONS-S%C3%B8ndergade%2C-Aarhus-Cent-8000/1379239857/"
+    },
+    {
      "title": "Digital Marketing & E-Commerce Intern",
      "reason": "uden for Sjælland (Aarhus C, DK, 8000)",
      "url": "https://opportunities.bestseller.com/PIECES/job/Aarhus-C-Digital-Marketing-&-E-Commerce-Intern-8000/1378225657/"
-    },
-    {
-     "title": "Store Helper Esbjerg Broen",
-     "reason": "uden for Sjælland (Esbjerg, Sout, DK)",
-     "url": "https://opportunities.bestseller.com/JACKJONES/job/Esbjerg-Store-Helper-Esbjerg-Broen-Sout-6700/1375500857/"
     },
     {
      "title": "Finance Graduate",
@@ -1224,14 +1243,19 @@
      "url": "https://opportunities.bestseller.com/BESTSELLER/job/Aarhus-C-Finance-Graduate-8000/1377388757/"
     },
     {
-     "title": "Data & Digitalisation Intern, Logistics",
-     "reason": "uden for Sjælland (Haderslev, DK, 6100)",
-     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Haderslev-Data-&-Digitalisation-Intern%2C-Logistics-6100/1377592257/"
+     "title": "Store Helper Esbjerg Broen",
+     "reason": "uden for Sjælland (Esbjerg, Sout, DK)",
+     "url": "https://opportunities.bestseller.com/JACKJONES/job/Esbjerg-Store-Helper-Esbjerg-Broen-Sout-6700/1375500857/"
     },
     {
      "title": "Social Media Intern",
      "reason": "uden for Sjælland (Brande, DK, 7330)",
      "url": "https://opportunities.bestseller.com/SELECTED/job/Brande-Social-Media-Intern-7330/1378672257/"
+    },
+    {
+     "title": "Data & Digitalisation Intern, Logistics",
+     "reason": "uden for Sjælland (Haderslev, DK, 6100)",
+     "url": "https://opportunities.bestseller.com/BESTSELLER/job/Haderslev-Data-&-Digitalisation-Intern%2C-Logistics-6100/1377592257/"
     }
    ]
   },
@@ -1248,9 +1272,9 @@
    ]
   },
   "Blue Water Shipping": {
-   "count": 31,
+   "count": 32,
    "reasons": {
-    "ikke studiejob": 27,
+    "ikke studiejob": 28,
     "uden for Sjælland": 4
    },
    "examples": [
@@ -1311,6 +1335,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Freight Forwarding Agent Air",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Freight Forwarder Aerospace",
      "reason": "ikke studiejob"
     },
@@ -1348,10 +1376,6 @@
     },
     {
      "title": "Business Development Manager (Remote)",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Business Development & Onboarding Specialist – Courier Sweden",
      "reason": "ikke studiejob"
     },
     {
@@ -1503,15 +1527,15 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Virksomhedskonsulent til Job & Udvikling – vær med til at skabe vejen tilbage til arbejdsmarkedet",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Vil du være med til at skabe magiske hverdage for vores yngste børn?",
      "reason": "ikke studiejob"
     },
     {
      "title": "Vi søger en vuggestuepædagog, der har lyst til at arbejde med natur og til at være del af vores faglige fællesskab",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Vi søger en skarp lærer til vores modtagerklasser",
      "reason": "ikke studiejob"
     },
     {
@@ -1738,9 +1762,9 @@
    ]
   },
   "Caljan A/S": {
-   "count": 12,
+   "count": 13,
    "reasons": {
-    "ikke studiejob": 12
+    "ikke studiejob": 13
    },
    "examples": [
     {
@@ -1784,6 +1808,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "MONTĀŽAS DARBINIEKS/-CE",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "MEHĀNIKAS INŽENIERIS/-E",
      "reason": "ikke studiejob"
     },
@@ -1800,14 +1828,9 @@
    },
    "examples": [
     {
-     "title": "Head of Data Engineering & AI",
+     "title": "Head of Data & AI Governance",
      "reason": "ikke studiejob",
-     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Head-of-Data-Engineering-&-AI/1457611533/"
-    },
-    {
-     "title": "Senior Data Engineer",
-     "reason": "ikke studiejob",
-     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Senior-Data-Engineer/1457597633/"
+     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Head-of-Data-&-AI-Governance/1457632033/"
     },
     {
      "title": "Forward Deployed AI Engineer",
@@ -1815,29 +1838,24 @@
      "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Forward-Deployed-AI-Engineer/1457585333/"
     },
     {
-     "title": "Head of Data & AI Governance",
-     "reason": "ikke studiejob",
-     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Head-of-Data-&-AI-Governance/1457632033/"
-    },
-    {
-     "title": "IT, Security & Cloud Architect",
-     "reason": "ikke studiejob",
-     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-IT%2C-Security-&-Cloud-Architect/1457229733/"
-    },
-    {
      "title": "Principal AI Architect",
      "reason": "ikke studiejob",
      "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Principal-AI-Architect/1457604833/"
     },
     {
+     "title": "Senior Data Engineer",
+     "reason": "ikke studiejob",
+     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Senior-Data-Engineer/1457597633/"
+    },
+    {
+     "title": "Head of Data Engineering & AI",
+     "reason": "ikke studiejob",
+     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Head-of-Data-Engineering-&-AI/1457611533/"
+    },
+    {
      "title": "Java Engineer",
      "reason": "ikke studiejob",
      "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Java-Engineer/1427462733/"
-    },
-    {
-     "title": "Senior Projektleder til sundhedssektoren",
-     "reason": "ikke studiejob",
-     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Senior-Projektleder-til-sundhedssektoren/1453292833/"
     },
     {
      "title": "Microsoft AI Solution Architect",
@@ -1850,17 +1868,28 @@
      "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-AIData-Engineer/1406874933/"
     },
     {
+     "title": "Senior Projektleder til sundhedssektoren",
+     "reason": "ikke studiejob",
+     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-Senior-Projektleder-til-sundhedssektoren/1453292833/"
+    },
+    {
      "title": "AI Data Architect",
      "reason": "ikke studiejob",
      "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-AI-Data-Architect/1406895233/"
+    },
+    {
+     "title": "IT, Security & Cloud Architect",
+     "reason": "ikke studiejob",
+     "url": "https://careers.capgemini.com/job/Copenhagen-%3D-Kobenhavn-IT%2C-Security-&-Cloud-Architect/1457229733/"
     }
    ]
   },
   "Carlsberg": {
-   "count": 16,
+   "count": 19,
    "reasons": {
     "ikke studiejob": 8,
-    "uden for Danmark": 8
+    "uden for Danmark": 10,
+    "uden for Sjælland": 1
    },
    "examples": [
     {
@@ -1874,21 +1903,6 @@
      "url": "https://careers.carlsberg.com/CarlsbergDK/job/Valby-Carlsberg-Brand-Manager%2C-Marketing%2C%E2%80%AFValby%2C-Carlsberg-Denmark/1459556833/"
     },
     {
-     "title": "Salgskonsulent søges til Aarhus, Carlsberg Danmark",
-     "reason": "ikke studiejob",
-     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Fredericia-Salgskonsulent-s%C3%B8ges-til-Aarhus%2C-Carlsberg-Danmark/1459107633/"
-    },
-    {
-     "title": "Technical Expert, Fredericia, Carlsberg Danmark",
-     "reason": "ikke studiejob",
-     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Fredericia-Technical-Expert%2C-Fredericia%2C-Carlsberg-Danmark/1458030733/"
-    },
-    {
-     "title": "Teknisk eventplanlægger til Carlsberg Danmark i Valby",
-     "reason": "ikke studiejob",
-     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Valby-Teknisk-eventplanl%C3%A6gger-til-Carlsberg-Danmark-i-Valby/1459255833/"
-    },
-    {
      "title": "Liquid Development Manager, Carlsberg Denmark, Valby",
      "reason": "ikke studiejob",
      "url": "https://careers.carlsberg.com/CarlsbergDK/job/Valby-Liquid-Development-Manager%2C-Carlsberg-Denmark%2C-Valby/1459265633/"
@@ -1899,9 +1913,24 @@
      "url": "https://careers.carlsberg.com/CarlsbergDK/job/Fredericia-Environment-Specialist%2C-Fredericia%2C-Carlsberg-Danmark/1462436333/"
     },
     {
+     "title": "Salgskonsulent søges til Aarhus, Carlsberg Danmark",
+     "reason": "ikke studiejob",
+     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Fredericia-Salgskonsulent-s%C3%B8ges-til-Aarhus%2C-Carlsberg-Danmark/1459107633/"
+    },
+    {
+     "title": "Technical Expert, Fredericia, Carlsberg Danmark",
+     "reason": "ikke studiejob",
+     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Fredericia-Technical-Expert%2C-Fredericia%2C-Carlsberg-Danmark/1458030733/"
+    },
+    {
      "title": "Manager, Brand Health Tracking & Measurement",
      "reason": "ikke studiejob",
      "url": "https://careers.carlsberg.com/job/Copenhagen-Manager%2C-Brand-Health-Tracking-&-Measurement/1462632033/"
+    },
+    {
+     "title": "Teknisk eventplanlægger til Carlsberg Danmark i Valby",
+     "reason": "ikke studiejob",
+     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Valby-Teknisk-eventplanl%C3%A6gger-til-Carlsberg-Danmark-i-Valby/1459255833/"
     },
     {
      "title": "Internship, Finance (Treasury)",
@@ -1919,19 +1948,14 @@
      "url": "https://careers.carlsberg.com/job/Shah-Alam%2C-Selangor-Packaging-Trainee-%2812-months-contract%29/1457609433/"
     },
     {
-     "title": "AP Intern with German",
-     "reason": "uden for Danmark (Poznan, PL)",
-     "url": "https://careers.carlsberg.com/job/Poznan-AP-Intern-with-German/1391378833/"
-    },
-    {
-     "title": "Internship Trainee, Brewery Visit",
+     "title": "Internship Trainee, Warehouse & Distribution",
      "reason": "uden for Danmark (Shah Alam, Selangor, MY)",
-     "url": "https://careers.carlsberg.com/job/Shah-Alam%2C-Selangor-Internship-Trainee%2C-Brewery-Visit/1454979833/"
+     "url": "https://careers.carlsberg.com/job/Shah-Alam%2C-Selangor-Internship-Trainee%2C-Warehouse-&-Distribution/1462925033/"
     },
     {
-     "title": "Commercial Sales Graduate",
-     "reason": "uden for Danmark (Hemel Hempstead, GB)",
-     "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Commercial-Sales-Graduate/1448943133/"
+     "title": "Transport & Distribution Intern with German",
+     "reason": "uden for Danmark (Poznan, PL)",
+     "url": "https://careers.carlsberg.com/job/Poznan-Transport-&-Distribution-Intern-with-German/1398294133/"
     },
     {
      "title": "Transport & Distribution Intern with French",
@@ -1939,38 +1963,43 @@
      "url": "https://careers.carlsberg.com/job/Poznan-Transport-&-Distribution-Intern-with-French/1458058033/"
     },
     {
+     "title": "Commercial Sales Graduate",
+     "reason": "uden for Danmark (Hemel Hempstead, GB)",
+     "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Commercial-Sales-Graduate/1448943133/"
+    },
+    {
+     "title": "AP Intern with German",
+     "reason": "uden for Danmark (Poznan, PL)",
+     "url": "https://careers.carlsberg.com/job/Poznan-AP-Intern-with-German/1391378833/"
+    },
+    {
      "title": "Finance Graduate",
      "reason": "uden for Danmark (Hemel Hempstead, GB)",
      "url": "https://careers.carlsberg.com/CarlsbergMarstons/job/Hemel-Hempstead-Finance-Graduate/1449058333/"
+    },
+    {
+     "title": "Internship Trainee, Brewery Visit",
+     "reason": "uden for Danmark (Shah Alam, Selangor, MY)",
+     "url": "https://careers.carlsberg.com/job/Shah-Alam%2C-Selangor-Internship-Trainee%2C-Brewery-Visit/1454979833/"
+    },
+    {
+     "title": "Graduate, Supply Chain, Frederia, Carlsberg Danmark",
+     "reason": "uden for Sjælland (Fredericia, DK)",
+     "url": "https://careers.carlsberg.com/CarlsbergDK/job/Fredericia-Graduate%2C-Supply-Chain%2C-Frederia%2C-Carlsberg-Danmark/1462999833/"
     }
    ]
   },
   "Coloplast": {
-   "count": 10,
+   "count": 11,
    "reasons": {
-    "ikke studiejob": 6,
+    "ikke studiejob": 7,
     "uden for Danmark": 4
    },
    "examples": [
     {
-     "title": "Supply Chain Launch Manager for global launch projects",
-     "reason": "ikke studiejob",
-     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Supply-Chain-Launch-Manager-for-global-launch-projects/1453791033/"
-    },
-    {
-     "title": "Product Manager - Wound and Tissue Repair Product Management team",
-     "reason": "ikke studiejob",
-     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Product-Manager-Wound-and-Tissue-Repair-Product-Management-team/1453424733/"
-    },
-    {
      "title": "Software System Engineer (1-year maternity cover)",
      "reason": "ikke studiejob",
      "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Software-System-Engineer-%281-year-maternity-cover%29/1435635233/"
-    },
-    {
-     "title": "Head of Design",
-     "reason": "ikke studiejob",
-     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Head-of-Design/1460291233/"
     },
     {
      "title": "Program Director, Digital Transformation",
@@ -1983,9 +2012,29 @@
      "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Early-Career-in-Finance/1460201133/"
     },
     {
-     "title": "Intern - R&D Engineer",
+     "title": "Head of Design",
+     "reason": "ikke studiejob",
+     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Head-of-Design/1460291233/"
+    },
+    {
+     "title": "Supply Chain Launch Manager for global launch projects",
+     "reason": "ikke studiejob",
+     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Supply-Chain-Launch-Manager-for-global-launch-projects/1453791033/"
+    },
+    {
+     "title": "Product Manager - Wound and Tissue Repair Product Management team",
+     "reason": "ikke studiejob",
+     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Product-Manager-Wound-and-Tissue-Repair-Product-Management-team/1453424733/"
+    },
+    {
+     "title": "Mechanical Design Engineer",
+     "reason": "ikke studiejob",
+     "url": "https://careers.coloplast.com/job/Humleb%C3%A6k-Mechanical-Design-Engineer/1450359133/"
+    },
+    {
+     "title": "Intern - R&D Electrical Engineer",
      "reason": "uden for Danmark (Minneapolis, MN, US)",
-     "url": "https://careers.coloplast.com/job/Minneapolis-Intern-R&D-Engineer-MN-55401/1439156733/"
+     "url": "https://careers.coloplast.com/job/Minneapolis-Intern-R&D-Electrical-Engineer-MN-55401/1439157133/"
     },
     {
      "title": "Instructional Design Intern",
@@ -1993,9 +2042,9 @@
      "url": "https://careers.coloplast.com/Kerecis/job/Arlington-HQ-Instructional-Design-Intern-VA-22201/1461934333/"
     },
     {
-     "title": "Intern - R&D Electrical Engineer",
+     "title": "Intern - R&D Engineer",
      "reason": "uden for Danmark (Minneapolis, MN, US)",
-     "url": "https://careers.coloplast.com/job/Minneapolis-Intern-R&D-Electrical-Engineer-MN-55401/1439157133/"
+     "url": "https://careers.coloplast.com/job/Minneapolis-Intern-R&D-Engineer-MN-55401/1439156733/"
     },
     {
      "title": "Sales Operations Intern",
@@ -2005,9 +2054,9 @@
    ]
   },
   "Colosseumklinikken Danmark ApS": {
-   "count": 11,
+   "count": 9,
    "reasons": {
-    "ikke studiejob": 10,
+    "ikke studiejob": 8,
     "ikke studiejob/praktik/graduate": 1
    },
    "examples": [
@@ -2033,14 +2082,6 @@
     },
     {
      "title": "Tandplejer til Slagelse",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Tandplejer til Kongens Nytorv",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Tandplejer til Dragør",
      "reason": "ikke studiejob"
     },
     {
@@ -2103,18 +2144,13 @@
    ]
   },
   "Coop": {
-   "count": 94,
+   "count": 91,
    "reasons": {
-    "ikke studiejob": 86,
-    "uden for Danmark": 7,
+    "ikke studiejob": 84,
+    "uden for Danmark": 6,
     "deltid uden fagligt nøgleord i titlen": 1
    },
    "examples": [
-    {
-     "title": "Souschef, 365discount Nordsjælland",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.coop.dk/job/Region-Sj%C3%A6lland-Souschef%2C-365discount-Nordsj%C3%A6lland-Regi-Region-Sj%C3%A6/1376659957/"
-    },
     {
      "title": "Souschef, SuperBrugsen Nr. Lyndelse",
      "reason": "ikke studiejob",
@@ -2139,11 +2175,6 @@
      "title": "Ledertrainee, Kvickly, Aalborg - Vestbyen",
      "reason": "ikke studiejob",
      "url": "https://jobs.coop.dk/job/Region-Nordjylland-Ledertrainee%2C-Kvickly%2C-Aalborg-Vestbyen-Regi-Region-Nor/1377379357/"
-    },
-    {
-     "title": "Souschef søges til SuperBrugsen, Løgumkloster",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.coop.dk/job/Region-Syddanmark-Souschef-s%C3%B8ges-til-SuperBrugsen%2C-L%C3%B8gumkloster-Regi-Region-Syd/1377451557/"
     },
     {
      "title": "Content Creator",
@@ -2174,11 +2205,6 @@
      "title": "Salgskoordinator, Kvickly Bruuns Galleri, Aarhus",
      "reason": "ikke studiejob",
      "url": "https://jobs.coop.dk/job/Region-Midtjylland-Salgskoordinator%2C-Kvickly-Bruuns-Galleri%2C-Aarhus-Regi-Region-Mid/1377685057/"
-    },
-    {
-     "title": "Region Syddanmark Salgsleder, 365discount Sædding Centeret Regi Region Syd",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.coop.dk/job/Region-Syddanmark-Salgsleder%2C-365discount-S%C3%A6dding-Centeret-Regi-Region-Syd/1376670057/"
     },
     {
      "title": "Salgsleder Nonfood, Brf. Kvickly Jyllinge",
@@ -2236,14 +2262,19 @@
      "url": "https://jobs.coop.dk/job/Region-Hovedstaden-Lukkevagt-Brugsen-%C3%98ster-Farimagsgade-Regi-Region-Hov/1377602957/"
     },
     {
-     "title": "Ledertrainee, SuperBrugsen Nibe",
-     "reason": "uden for Danmark ()",
-     "url": "https://jobs.coop.dk/job/Region-Nordjylland-Ledertrainee%2C-SuperBrugsen-Nibe-Regi-Region-Nor/1376638957/"
+     "title": "Souschef, 365discount Amager",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.coop.dk/job/Region-Hovedstaden-Souschef%2C-365discount-Amager-Regi-Region-Hov/1374724557/"
     },
     {
-     "title": "Ledertrainee, SuperBrugsen Hadsund",
-     "reason": "uden for Danmark ()",
-     "url": "https://jobs.coop.dk/job/Region-Nordjylland-Ledertrainee%2C-SuperBrugsen-Hadsund-Regi-Region-Nor/1376776257/"
+     "title": "Funktionsleder, Kvickly Albertslund",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.coop.dk/job/Region-Hovedstaden-Funktionsleder%2C-Kvickly-Albertslund-Regi-Region-Hov/1377342057/"
+    },
+    {
+     "title": "Souschef, 365discount Slangerup",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.coop.dk/job/Region-Hovedstaden-Souschef%2C-365discount-Slangerup-Regi-Region-Hov/1377149657/"
     },
     {
      "title": "Delikatesse deltid 25 timer, SuperBrugsen Sæby",
@@ -2271,6 +2302,11 @@
      "url": "https://jobs.coop.dk/job/Region-Midtjylland-Ledertrainee-Food%2C-Kvickly-Ebeltoft-Regi-Region-Mid/1378939257/"
     },
     {
+     "title": "Ledertrainee, SuperBrugsen Nibe",
+     "reason": "uden for Danmark ()",
+     "url": "https://jobs.coop.dk/job/Region-Nordjylland-Ledertrainee%2C-SuperBrugsen-Nibe-Regi-Region-Nor/1376638957/"
+    },
+    {
      "title": "Ungarbejder, Superbrugsen Lynge-Uggeløse",
      "reason": "deltid uden fagligt nøgleord i titlen",
      "url": "https://jobs.coop.dk/job/Region-Hovedstaden-Ungarbejder%2C-Superbrugsen-Lynge-Uggel%C3%B8se-Regi-Region-Hov/1378933157/"
@@ -2278,11 +2314,15 @@
    ]
   },
   "Cryos International – Denmark ApS": {
-   "count": 1,
+   "count": 2,
    "reasons": {
-    "ikke studiejob": 1
+    "ikke studiejob": 2
    },
    "examples": [
+    {
+     "title": "Laboratory Technologist til sædlaboratorie i Aarhus",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Erfaren fertilitetssygeplejerske eller jordemoder Genopslag",
      "reason": "ikke studiejob"
@@ -2327,15 +2367,15 @@
    },
    "examples": [
     {
+     "title": "Crew Support Officer",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Speditør til DFDS Logistics Denmark - Taulov",
      "reason": "ikke studiejob"
     },
     {
      "title": "Electrification Project Manager",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Legal Counsel",
      "reason": "ikke studiejob"
     },
     {
@@ -2409,9 +2449,10 @@
    ]
   },
   "DGI": {
-   "count": 3,
+   "count": 4,
    "reasons": {
     "ikke studiejob": 2,
+    "uden for Sjælland": 1,
     "deltid uden fagligt nøgleord i titlen": 1
    },
    "examples": [
@@ -2422,6 +2463,11 @@
     {
      "title": "DGI Nordsjælland søger en foreningskonsulent til svømning",
      "reason": "ikke studiejob"
+    },
+    {
+     "title": "DGI Østjylland søger bordtenniskoordinator",
+     "reason": "uden for Sjælland (Klamsagervej 19B, 1 tv, 8230 Åbyhøj, Den)",
+     "url": "https://dgi.career.emply.com/ad/dgi-ostjylland-soger-bordtenniskoordinator/0d5ost"
     },
     {
      "title": "DGI Storkøbenhavn søger løbekonsulent",
@@ -2454,11 +2500,19 @@
    ]
   },
   "DM": {
-   "count": 1,
+   "count": 3,
    "reasons": {
-    "ikke studiejob": 1
+    "ikke studiejob": 3
    },
    "examples": [
+    {
+     "title": "Erfaren konsulent søges til DM’s Medlemscenter",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "DM Fagforening søger konsulent til Medlemsrådgivningen",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Chef for Strategi og Politik til fagforeningen DM",
      "reason": "ikke studiejob"
@@ -2477,11 +2531,6 @@
      "url": "https://dsb.jobs.hr.cloud.sap/job/H%C3%B8je-Taastrup-Dataanalytiker-skab-indsigt-i-passagerdata-og-indt%C3%A6gter-i-DSB-2630/1461671733/"
     },
     {
-     "title": "Høje Taastrup Dokumentationsansvarlig til S banens IT signalsystemer hos DSB 2630",
-     "reason": "ikke studiejob",
-     "url": "https://dsb.jobs.hr.cloud.sap/job/H%C3%B8je-Taastrup-Dokumentationsansvarlig-til-S-banens-IT-signalsystemer-hos-DSB-2630/1458407633/"
-    },
-    {
      "title": "SAP Operations Manager - udbyg samarbejdet om vores SAP-drift",
      "reason": "ikke studiejob",
      "url": "https://dsb.jobs.hr.cloud.sap/job/H%C3%B8je-Taastrup-SAP-Operations-Manager-udbyg-samarbejdet-om-vores-SAP-drift-2630/1460541433/"
@@ -2495,6 +2544,11 @@
      "title": "Værkstedschef - Bliv ansvarlig for værkstederne i Øst og skab forbedringer gennem ledelse",
      "reason": "ikke studiejob",
      "url": "https://dsb.jobs.hr.cloud.sap/job/K%C3%B8benhavn-V%C3%A6rkstedschef-Bliv-ansvarlig-for-v%C3%A6rkstederne-i-%C3%98st-og-skab-forbedringer-gennem-ledelse-1577/1460211233/"
+    },
+    {
+     "title": "Personaleleder til lokomotivførergruppe i Drift Fjern- og Regionaltog i København",
+     "reason": "ikke studiejob",
+     "url": "https://dsb.jobs.hr.cloud.sap/job/K%C3%B8benhavn-K-Personaleleder-til-lokomotivf%C3%B8rergruppe-i-Drift-Fjern-og-Regionaltog-i-K%C3%B8benhavn-1358/1463033133/"
     }
    ]
   },
@@ -2507,6 +2561,11 @@
    },
    "examples": [
     {
+     "title": "SR Industrial Engineer (DC Implementation) Remote US",
+     "reason": "uden for Danmark (Springfield, N/A, US)",
+     "url": "https://jobs.dsv.com/job/Springfield-SR-Industrial-Engineer-%28DC-Implementation%29-Remote-US-NA-62701/1448680433/"
+    },
+    {
      "title": "Director, Project Engineering - Remote US",
      "reason": "uden for Danmark (Austin, N/A, US)",
      "url": "https://jobs.dsv.com/job/Austin-Director%2C-Project-Engineering-Remote-US-NA-78701/1409037233/"
@@ -2517,19 +2576,14 @@
      "url": "https://jobs.dsv.com/job/Horsens-Account-Manager-Pharma-&-Healthcare-82-8700/1452537333/"
     },
     {
-     "title": "Business Integration Manager",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.dsv.com/job/Horsens-Business-Integration-Manager-82-8700/1446658833/"
-    },
-    {
-     "title": "SR Industrial Engineer (DC Implementation) Remote US",
-     "reason": "uden for Danmark (Springfield, N/A, US)",
-     "url": "https://jobs.dsv.com/job/Springfield-SR-Industrial-Engineer-%28DC-Implementation%29-Remote-US-NA-62701/1448680433/"
-    },
-    {
      "title": "Head of Training - European Control Tower Platform (Kinaxis SCE)",
      "reason": "ikke studiejob",
      "url": "https://jobs.dsv.com/job/Horsens-Head-of-Training-European-Control-Tower-Platform-%28Kinaxis-SCE%29-82-8700/1449253333/"
+    },
+    {
+     "title": "Business Integration Manager",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.dsv.com/job/Horsens-Business-Integration-Manager-82-8700/1446658833/"
     },
     {
      "title": "Intern",
@@ -2547,6 +2601,16 @@
      "url": "https://jobs.dsv.com/job/Singapore-Intern-04-498783/1379696933/"
     },
     {
+     "title": "International Forwarder (M/F/D)",
+     "reason": "uden for Danmark (Komorniki K/Poznania, Grea, PL)",
+     "url": "https://jobs.dsv.com/job/Komorniki-KPoznania-International-Forwarder-%28MFD%29-Grea-62-052/1417125733/"
+    },
+    {
+     "title": "International Forwarder (M/F/D)",
+     "reason": "uden for Danmark (Duchnice, Maso, PL)",
+     "url": "https://jobs.dsv.com/job/Duchnice-International-Forwarder-%28MFD%29-Maso-05-850/1419303533/"
+    },
+    {
      "title": "Operations, Trainee",
      "reason": "uden for Danmark (Saint-Laurent, Queb, CA)",
      "url": "https://jobs.dsv.com/job/Saint-Laurent-Operations%2C-Trainee-Queb-H4R-0S1/1276046201/"
@@ -2557,9 +2621,9 @@
      "url": "https://jobs.dsv.com/job/Hedehusene-IT-Compliance-&-Assurance-Internal-IT-Auditor-84-2640/1462033833/"
     },
     {
-     "title": "Billing Specialist - Trainee",
-     "reason": "uden for Danmark (Brampton, ON, CA)",
-     "url": "https://jobs.dsv.com/job/Brampton-Billing-Specialist-Trainee-ON-00L6T-0B5/1461918533/"
+     "title": "IT Compliance & Assurance - Internal IT Auditor (M/F/D)",
+     "reason": "uden for Danmark (Warsaw, Maso, PL)",
+     "url": "https://jobs.dsv.com/job/Warsaw-IT-Compliance-&-Assurance-Internal-IT-Auditor-%28MFD%29-Maso-02-677/1459596933/"
     },
     {
      "title": "Freight Forwarder Assistant, International Transport (M/F/D)",
@@ -2567,24 +2631,14 @@
      "url": "https://jobs.dsv.com/job/Duchnice-Freight-Forwarder-Assistant%2C-International-Transport-%28MFD%29-Maso-05-850/1419289033/"
     },
     {
-     "title": "International Forwarder (M/F/D)",
-     "reason": "uden for Danmark (Duchnice, Maso, PL)",
-     "url": "https://jobs.dsv.com/job/Duchnice-International-Forwarder-%28MFD%29-Maso-05-850/1419303533/"
+     "title": "Billing Specialist - Trainee",
+     "reason": "uden for Danmark (Brampton, ON, CA)",
+     "url": "https://jobs.dsv.com/job/Brampton-Billing-Specialist-Trainee-ON-L6T-5W2/1461918533/"
     },
     {
      "title": "Trainee HR",
      "reason": "uden for Danmark (Rubi, B, ES)",
      "url": "https://jobs.dsv.com/job/Rubi-Trainee-HR-B-08191/1385451333/"
-    },
-    {
-     "title": "International Forwarder (M/F/D)",
-     "reason": "uden for Danmark (Komorniki K/Poznania, Grea, PL)",
-     "url": "https://jobs.dsv.com/job/Komorniki-KPoznania-International-Forwarder-%28MFD%29-Grea-62-052/1417125733/"
-    },
-    {
-     "title": "IT Compliance & Assurance - Internal IT Auditor (M/F/D)",
-     "reason": "uden for Danmark (Warsaw, Maso, PL)",
-     "url": "https://jobs.dsv.com/job/Warsaw-IT-Compliance-&-Assurance-Internal-IT-Auditor-%28MFD%29-Maso-02-677/1459596933/"
     },
     {
      "title": "Speditør til Domestic Trucking i Stilling - vær med til at holde verden i bevægelse",
@@ -2594,11 +2648,39 @@
    ]
   },
   "DTU": {
-   "count": 347,
+   "count": 356,
    "reasons": {
-    "ikke studiejob": 347
+    "ikke studiejob": 356
    },
    "examples": [
+    {
+     "title": "PhD scholarship in Thin-Film Zintl Phosphides for Solar Cells - DTU Nanolab",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "PhD scholarship in Biopreservation and predictive modelling for safer, sustainable ready-to-eat foods - DTU Food",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "PhD scholarship in AI Supported Modelling of Product Architecture and Configurator for Logistics Services - DTU Construct",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Postdoc in Polymer Synthesis, Biopolymer Modification and Recycling of Polymers - DTU Chemical Engineering",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Research Manager – DTU Food",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Postdoc in in Ship Response Modelling and Ocean Wave Data Analytics - DTU Construct",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Postdoc in Arctic and Maritime Surveillance from Space to Seabed - DTU Space",
+     "reason": "ikke studiejob (titel)"
+    },
     {
      "title": "Laboratory Assistant - DTU Bioengineering",
      "reason": "ikke studiejob (titel)"
@@ -2670,41 +2752,13 @@
     {
      "title": "Postdoc in Stochastic Grey-Box Models for Liquid Immersion Cooling - DTU Compute",
      "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Postdoc in protein- and peptide-based biomaterial development - BRIGHT",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Two PhD scholarships in Universal Design for Continuity of Care between Care Facilities and Emergency Departments - DTU Construct",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Project manager for PHODESIK - DTU Nanolab",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "PhD scholarship in Massively Parallel Atomic-Scale Simulations - DTU Physics",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "PhD scholarship in structural biology - DTU Bioengineering",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "PhD scholarship in Human health nutritional impact modelling for absolute sustainability assessment of food and diets - DTU Sustain",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "PhD scholarship in Twisted Oxide Membranes and Emergent Interface Coupling - DTU Energy",
-     "reason": "ikke studiejob (titel)"
     }
    ]
   },
   "Dagrofa ApS": {
-   "count": 65,
+   "count": 66,
    "reasons": {
-    "ikke studiejob": 64,
+    "ikke studiejob": 65,
     "ikke studiejob/praktik/graduate": 1
    },
    "examples": [
@@ -2765,6 +2819,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Delikatesseassistent MENY´S Køkken – MENY Hjerting",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Delikatesseassistent til MENY Hadsund",
      "reason": "ikke studiejob"
     },
@@ -2805,10 +2863,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Kreditorassistent med fokus på afstemninger",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Salgsassistent frugt & grønt søges til SPAR i Lind",
      "reason": "ikke studiejob/praktik/graduate",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2180&ProjectId=148839&DepartmentId=19537&MediaId=5"
@@ -2838,39 +2892,9 @@
    },
    "examples": [
     {
-     "title": "Datadetektiv med interesse for public service og demokrati",
+     "title": "Områdechef for Ressource- og Kapacitetsstyring i DR Medieproduktionsstyring",
      "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Datadetektiv-med-interesse-for-public-service-og-demokrati-0999/1458828933/"
-    },
-    {
-     "title": "Strategikonsulent til Strategi, Organisation og Porteføljestyring i Teknologi og Produktion",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Strategikonsulent-til-Strategi%2C-Organisation-og-Portef%C3%B8ljestyring-i-Teknologi-og-Produktion-0999/1460751633/"
-    },
-    {
-     "title": "Teamleder til Brand- og Indholdsdesign",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Teamleder-til-Brand-og-Indholdsdesign-0999/1458793333/"
-    },
-    {
-     "title": "ServiceNow Platform Manager",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-ServiceNow-Platform-Manager-0999/1460536933/"
-    },
-    {
-     "title": "Kreativ projektleder til DR Salg i Aarhus",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/Aarhus-Kreativ-projektleder-til-DR-Salg-i-Aarhus-8200/1461387733/"
-    },
-    {
-     "title": "Ledende produktionschef i Medieproduktionsstyring",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Ledende-produktionschef-i-Medieproduktionsstyring-0999/1461387133/"
-    },
-    {
-     "title": "Produktchef for brugerindgange",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Produktchef-for-brugerindgange-0999/1459829533/"
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Omr%C3%A5dechef-for-Ressource-og-Kapacitetsstyring-i-DR-Medieproduktionsstyring-0999/1462688133/"
     },
     {
      "title": "Chef for Datastyring",
@@ -2878,29 +2902,9 @@
      "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Chef-for-Datastyring-0999/1460920733/"
     },
     {
-     "title": "Nyhedsreporter til DR Bornholm",
+     "title": "Kreativ projektleder til DR Salg i Aarhus",
      "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/R%C3%B8nne-Nyhedsreporter-til-DR-Bornholm-3700/1460714033/"
-    },
-    {
-     "title": "Programleder",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Programleder-0999/1461658333/"
-    },
-    {
-     "title": "Teamleder til HR Service og Uddannelse",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Teamleder-til-HR-Service-og-Uddannelse-0999/1461889533/"
-    },
-    {
-     "title": "Redaktionschef for tværgående indhold og udvikling",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Redaktionschef-for-tv%C3%A6rg%C3%A5ende-indhold-og-udvikling-0999/1460708233/"
-    },
-    {
-     "title": "Områdechef for Ressource- og Kapacitetsstyring i DR Medieproduktionsstyring",
-     "reason": "ikke studiejob",
-     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Omr%C3%A5dechef-for-Ressource-og-Kapacitetsstyring-i-DR-Medieproduktionsstyring-0999/1462688133/"
+     "url": "https://dr.jobs.hr.cloud.sap/job/Aarhus-Kreativ-projektleder-til-DR-Salg-i-Aarhus-8200/1461387733/"
     },
     {
      "title": "Android Developers for DRTV",
@@ -2908,9 +2912,59 @@
      "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Android-Developers-for-DRTV-0999/1462475433/"
     },
     {
+     "title": "Teamleder til HR Service og Uddannelse",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Teamleder-til-HR-Service-og-Uddannelse-0999/1461889533/"
+    },
+    {
      "title": "iOS Developers for DRTV",
      "reason": "ikke studiejob",
      "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-iOS-Developers-for-DRTV-0999/1462412733/"
+    },
+    {
+     "title": "Ledende produktionschef i Medieproduktionsstyring",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Ledende-produktionschef-i-Medieproduktionsstyring-0999/1461387133/"
+    },
+    {
+     "title": "Datadetektiv med interesse for public service og demokrati",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Datadetektiv-med-interesse-for-public-service-og-demokrati-0999/1458828933/"
+    },
+    {
+     "title": "Redaktionschef for tværgående indhold og udvikling",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Redaktionschef-for-tv%C3%A6rg%C3%A5ende-indhold-og-udvikling-0999/1460708233/"
+    },
+    {
+     "title": "Nyhedsreporter til DR Bornholm",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/R%C3%B8nne-Nyhedsreporter-til-DR-Bornholm-3700/1460714033/"
+    },
+    {
+     "title": "Strategisk og retningssættende chef for DR Jura",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Strategisk-og-retningss%C3%A6ttende-chef-for-DR-Jura-0999/1462923533/"
+    },
+    {
+     "title": "ServiceNow Platform Manager",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-ServiceNow-Platform-Manager-0999/1460536933/"
+    },
+    {
+     "title": "Programleder",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Programleder-0999/1461658333/"
+    },
+    {
+     "title": "Produktchef for brugerindgange",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Produktchef-for-brugerindgange-0999/1459829533/"
+    },
+    {
+     "title": "Strategikonsulent til Strategi, Organisation og Porteføljestyring i Teknologi og Produktion",
+     "reason": "ikke studiejob",
+     "url": "https://dr.jobs.hr.cloud.sap/job/K%C3%B8benhavn-C-Strategikonsulent-til-Strategi%2C-Organisation-og-Portef%C3%B8ljestyring-i-Teknologi-og-Produktion-0999/1460751633/"
     }
    ]
   },
@@ -2957,11 +3011,15 @@
    ]
   },
   "Dansk Erhverv": {
-   "count": 3,
+   "count": 4,
    "reasons": {
-    "ikke studiejob": 3
+    "ikke studiejob": 4
    },
    "examples": [
+    {
+     "title": "Fagchef til Medier & Kreative Erhverv i Dansk Erhverv",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Faglig konsulent til Dansk Erhverv, Digital Handel",
      "reason": "ikke studiejob"
@@ -2983,11 +3041,11 @@
    },
    "examples": [
     {
-     "title": "Rekrutteringskonsulent til DI Netværk",
+     "title": "Konsulent med flair for politisk interessevaretagelse og afvikling af faglige events til DI Rådgiverne",
      "reason": "ikke studiejob"
     },
     {
-     "title": "Konsulent til DI Turisme, Kultur & Oplevelser",
+     "title": "Rekrutteringskonsulent til DI Netværk",
      "reason": "ikke studiejob"
     },
     {
@@ -3001,10 +3059,10 @@
    ]
   },
   "Danske Bank": {
-   "count": 113,
+   "count": 97,
    "reasons": {
     "uden for Danmark": 2,
-    "ikke studiejob": 111
+    "ikke studiejob": 95
    },
    "examples": [
     {
@@ -3016,7 +3074,7 @@
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Junior Operations Officer in Buying and Owning Real Estate Hub",
+     "title": "Product Owner for MarTech",
      "reason": "ikke studiejob (titel)"
     },
     {
@@ -3044,10 +3102,6 @@
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Business Analyst, Capital Exposure Management",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
      "title": "Loan Administration Professional",
      "reason": "ikke studiejob (titel)"
     },
@@ -3057,10 +3111,6 @@
     },
     {
      "title": "Data Scientist / Applied AI Specialist for AI Assist Squad",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Team Leader, Customer Service",
      "reason": "ikke studiejob (titel)"
     },
     {
@@ -3084,19 +3134,23 @@
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "AML Analyst in Know Your Client (KYC) Department",
+     "title": "Business Functional Specialist in Aarhus",
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Head of OTC Derivatives Services in Markets Services",
+     "title": "Senior Derivatives and Collateral Specialist",
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Experienced Internal Auditor – Regulatory Compliance",
+     "title": "Technology Reliability Specialist",
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Junior Operations Officer in Buying and Owning Real Estate Hub",
+     "title": "Senior Process Partner",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Java Chapter Lead",
      "reason": "ikke studiejob (titel)"
     },
     {
@@ -3112,15 +3166,19 @@
      "reason": "ikke studiejob (titel)"
     },
     {
+     "title": "Chief Data Privacy Consultant",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
      "title": "Student worker in Responsible Investment (Stewardship Focus)",
      "reason": "uden for Danmark (STOCKHOLM, Sweden)"
     }
    ]
   },
   "Danske Commodities": {
-   "count": 6,
+   "count": 5,
    "reasons": {
-    "ikke studiejob": 5,
+    "ikke studiejob": 4,
     "uden for Sjælland": 1
    },
    "examples": [
@@ -3134,10 +3192,6 @@
     },
     {
      "title": "Senior AI platform engineer",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Data license coordinator",
      "reason": "ikke studiejob"
     },
     {
@@ -3168,21 +3222,13 @@
    ]
   },
   "Danske Spil": {
-   "count": 3,
+   "count": 1,
    "reasons": {
-    "ikke studiejob": 3
+    "ikke studiejob": 1
    },
    "examples": [
     {
      "title": "Agil Tester med fokus på AI og testautomatisering",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Senior IT-sikkerhedsarkitekt",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "IT-sikkerhedsspecialist",
      "reason": "ikke studiejob"
     }
    ]
@@ -3208,12 +3254,24 @@
    ]
   },
   "Deloitte": {
-   "count": 17,
+   "count": 20,
    "reasons": {
-    "ikke studiejob": 16,
+    "ikke studiejob": 19,
     "uden for Sjælland": 1
    },
    "examples": [
+    {
+     "title": "Experienced and Independent Finance Controller for Deloitte Internal Finance",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Join our Board & Executive Advisory as a Assistant Manager/ Manager",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Join our Board & Executive Advisory team as a Consultant / Senior Consultant",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Manager/Senior Manager SAP Tax",
      "reason": "ikke studiejob"
@@ -3286,10 +3344,10 @@
    ]
   },
   "Demant": {
-   "count": 14,
+   "count": 13,
    "reasons": {
     "uden for Danmark": 7,
-    "ikke studiejob": 7
+    "ikke studiejob": 6
    },
    "examples": [
     {
@@ -3298,19 +3356,9 @@
      "url": "https://careers.demant.com/audika_New_Zealand/job/Rotorua-Clinician%2C-Audiologist-Rotorua-3010/1458654233/"
     },
     {
-     "title": "Audiology Support Specialist - Kitchener, ON. - Hybrid",
-     "reason": "uden for Danmark (Kitchener, ON, CA)",
-     "url": "https://careers.demant.com/demant/job/Kitchener-Audiology-Support-Specialist-Kitchener%2C-ON_-Hybrid-ON-N2R-1A7/1459035333/"
-    },
-    {
-     "title": "Outbound Call Centre Representative - Remote Opportunity, 12 months max. term contract Australia",
-     "reason": "uden for Danmark (AU)",
-     "url": "https://careers.demant.com/audika_Australia/job/Outbound-Call-Centre-Representative-Remote-Opportunity%2C-12-months-max_-term-contract-Australia/1451029533/"
-    },
-    {
-     "title": "AI & Cloud Software Engineer",
+     "title": "International Product Trainer",
      "reason": "ikke studiejob",
-     "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-AI-&-Cloud-Software-Engineer-2765/1457929633/"
+     "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-International-Product-Trainer-2765/1462178233/"
     },
     {
      "title": "Join Audika's Clinician Talent Pool inNZ",
@@ -3318,14 +3366,14 @@
      "url": "https://careers.demant.com/audika_New_Zealand/job/Join-Audika's-Clinician-Talent-Pool-inNZ/1026757801/"
     },
     {
+     "title": "Accounting Analyst/Associate - North York, Toronto, ON. Hybrid",
+     "reason": "uden for Danmark (Toronto, ON, CA)",
+     "url": "https://careers.demant.com/hearinglife_Canada/job/Toronto-Accounting-AnalystAssociate-North-York%2C-Toronto%2C-ON_-Hybrid-ON-M2N-6K1/1457037233/"
+    },
+    {
      "title": "Project manager (f/m/d) driving product development with a focus on software",
      "reason": "ikke studiejob",
      "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Project-manager-%28fmd%29-driving-product-development-with-a-focus-on-software-2765/1460251233/"
-    },
-    {
-     "title": "International Product Trainer",
-     "reason": "ikke studiejob",
-     "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-International-Product-Trainer-2765/1462178233/"
     },
     {
      "title": "Communication Partner, Demant Diagnostics",
@@ -3333,9 +3381,19 @@
      "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Communication-Partner%2C-Demant-Diagnostics-2765/1461439333/"
     },
     {
-     "title": "Communication Partner - Demant, Hearing Aids",
+     "title": "Outbound Call Centre Representative - Remote Opportunity, 12 months max. term contract Australia",
+     "reason": "uden for Danmark (AU)",
+     "url": "https://careers.demant.com/audika_Australia/job/Outbound-Call-Centre-Representative-Remote-Opportunity%2C-12-months-max_-term-contract-Australia/1451029533/"
+    },
+    {
+     "title": "Audiology Support Specialist - Kitchener, ON. - Hybrid",
+     "reason": "uden for Danmark (Kitchener, ON, CA)",
+     "url": "https://careers.demant.com/demant/job/Kitchener-Audiology-Support-Specialist-Kitchener%2C-ON_-Hybrid-ON-N2R-1A7/1459035333/"
+    },
+    {
+     "title": "AI & Cloud Software Engineer",
      "reason": "ikke studiejob",
-     "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Communication-Partner-Demant%2C-Hearing-Aids-2765/1458754033/"
+     "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-AI-&-Cloud-Software-Engineer-2765/1457929633/"
     },
     {
      "title": "Technical Product Owner, Chipset Test & Support",
@@ -3346,11 +3404,6 @@
      "title": "Principal Electro-Acoustic Engineer",
      "reason": "ikke studiejob",
      "url": "https://careers.demant.com/demant/job/Sm%C3%B8rum-Principal-Electro-Acoustic-Engineer-2765/1458488733/"
-    },
-    {
-     "title": "Accounting Analyst/Associate - North York, Toronto, ON. Hybrid",
-     "reason": "uden for Danmark (Toronto, ON, CA)",
-     "url": "https://careers.demant.com/hearinglife_Canada/job/Toronto-Accounting-AnalystAssociate-North-York%2C-Toronto%2C-ON_-Hybrid-ON-M2N-6K1/1457037233/"
     },
     {
      "title": "Trainee in Robotic Process Automation team",
@@ -3365,14 +3418,22 @@
    ]
   },
   "EG": {
-   "count": 34,
+   "count": 36,
    "reasons": {
-    "ikke studiejob": 33,
+    "ikke studiejob": 35,
     "uden for Sjælland": 1
    },
    "examples": [
     {
      "title": "Infrastructure Services Engineer",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Debitorkonsulent, Business Analyst - ØS Indsigt",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Product Engineer - Healthcare",
      "reason": "ikke studiejob"
     },
     {
@@ -3464,14 +3525,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Product Owner - Payroll, Rostering & Finance",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Product Engineer - Construction",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Student Assistant - Legal and compliance",
      "reason": "uden for Sjælland (Aarhus, Hedeager Hedeager 44 8200 Aarhus)",
      "url": "https://careers.egsoftware.com/jobs/8751790-student-assistant-legal-and-compliance"
@@ -3553,10 +3606,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Ungshuset Hampen søger musikmedarbejder",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Uddannet ernæringsassistent til Egedal Kommunes Madservice",
      "reason": "ikke studiejob"
     },
@@ -3605,6 +3654,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Plejecenter Egeparken søger barselsvikar til rengøring",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Vil du gerne arbejde som personlig assistent for en lærer?",
      "reason": "deltid uden fagligt nøgleord i titlen",
      "url": "https://egedalkommune.career.emply.com/ad/vil-du-gerne-arbejde-som-personlig-assistent-for-en-laerer/nmpuqf"
@@ -3622,9 +3675,9 @@
    ]
   },
   "Energinet": {
-   "count": 20,
+   "count": 19,
    "reasons": {
-    "ikke studiejob": 20
+    "ikke studiejob": 19
    },
    "examples": [
     {
@@ -3632,7 +3685,7 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Afdelingsleder til nyetableret afdeling med fokus på anlægsteknik",
+     "title": "Afdelingsleder til nyetableret afdeling med fokus på driftsteknik",
      "reason": "ikke studiejob"
     },
     {
@@ -3676,10 +3729,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Platformsudvikler til platformteam med fokus på at understøtte fremtidens digitale energimarked",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "PLC-specialist/programmør til driftssikre automationsløsninger",
      "reason": "ikke studiejob"
     },
@@ -3696,11 +3745,11 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Senior Manager til IT Compliance and Continuity – skab retning og sammenhæng",
+     "title": "Ressourcekoordinator til HSE",
      "reason": "ikke studiejob"
     },
     {
-     "title": "Technical Service Delivery Manager til stabil og fremtidssikret IT-infrastruktur",
+     "title": "Senior Manager til IT Compliance and Continuity – skab retning og sammenhæng",
      "reason": "ikke studiejob"
     },
     {
@@ -3736,11 +3785,11 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Gravesjak til NO-DIG og Vand",
+     "title": "Specialarbejder til NO-DIG og Vand",
      "reason": "ikke studiejob"
     },
     {
-     "title": "Specialarbejder til NO-DIG og Vand",
+     "title": "Er du typen, der får mennesker til at føle sig velkomne?",
      "reason": "ikke studiejob"
     },
     {
@@ -3758,17 +3807,13 @@
    ]
   },
   "Erhvervsakademi København": {
-   "count": 7,
+   "count": 6,
    "reasons": {
-    "ikke studiejob": 7
+    "ikke studiejob": 6
    },
    "examples": [
     {
      "title": "Underviser i service, oplevelse og forretningsudvikling",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Studieadministrativ koordinator/PA til Studiefremdrift på EK (Erhvervsakademi København)",
      "reason": "ikke studiejob"
     },
     {
@@ -3802,7 +3847,7 @@
    },
    "examples": [
     {
-     "title": "Auditør til proceskontrol – og hygiejneaudits",
+     "title": "Auditor til proceskontrol – og hygiejneaudits",
      "reason": "ikke studiejob"
     },
     {
@@ -3885,9 +3930,9 @@
    ]
   },
   "Faxe Kommune": {
-   "count": 26,
+   "count": 27,
    "reasons": {
-    "ikke studiejob": 25,
+    "ikke studiejob": 26,
     "deltid uden fagligt nøgleord i titlen": 1
    },
    "examples": [
@@ -3940,6 +3985,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Social og sundhedsassistenter til nattevagtstillinger på Mosaik Husenes nye 4 pladser -et botilbud for unge med autismespektrumforstyrrelser, kognitiv nedsættel",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Social- og sundhedshjælper til dagvagt i distrikt Nord, Haslev",
      "reason": "ikke studiejob"
     },
@@ -3988,10 +4037,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Ydelsesrådgiver til fleksjobområdet i Faxe Kommune",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Bogopsætter på Faxe Bibliotekerne",
      "reason": "deltid uden fagligt nøgleord i titlen",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=1372&ProjectId=147281&DepartmentId=20025&MediaId=5"
@@ -4018,29 +4063,12 @@
     }
    ]
   },
-  "Folkekirkens Nødhjælp": {
-   "count": 1,
-   "reasons": {
-    "ikke studiejob": 1
-   },
-   "examples": [
-    {
-     "title": "Advisor for Global Partnerships and Resource Mobilisation – Fluent French",
-     "reason": "ikke studiejob"
-    }
-   ]
-  },
   "Forsvaret": {
-   "count": 47,
+   "count": 50,
    "reasons": {
-    "ikke studiejob": 47
+    "ikke studiejob": 50
    },
    "examples": [
-    {
-     "title": "Forsyningscenter Wing Aalborg søger lager- og logistikoperatører",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=172414&DepartmentId=20222&MediaId=4735"
-    },
     {
      "title": "Lager- og logistikoperatør til Værksted Aalborg ved Forsvaret Vedligeholdelsestjeneste i Aalborg",
      "reason": "ikke studiejob (titel)",
@@ -4112,11 +4140,6 @@
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=173002&DepartmentId=19319&MediaId=4735"
     },
     {
-     "title": "Vil du bidrage til Kongerigets sikkerhed og være en del af opbygningen af Forsvarets civilt-militære samarbejde?",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=172786&DepartmentId=19301&MediaId=4735"
-    },
-    {
      "title": "Mekaniker til værksted Slagelse ved Forsvarets Vedligeholdelsestjeneste",
      "reason": "ikke studiejob (titel)",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=170328&DepartmentId=20224&MediaId=4735"
@@ -4127,6 +4150,11 @@
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=170687&DepartmentId=19331&MediaId=4735"
     },
     {
+     "title": "Faglærer til Forsvarets Vedligeholdelsestjeneste i Aalborg",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=173332&DepartmentId=20224&MediaId=4735"
+    },
+    {
      "title": "Medarbejder til arbejdsmiljø, sikkerhed og drift ved Veterancentret",
      "reason": "ikke studiejob (titel)",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=170371&DepartmentId=20098&MediaId=4735"
@@ -4135,6 +4163,11 @@
      "title": "Stedfortrædende chef/Næstkommanderende til Vedligeholdelsesafdelingen ved Etablissement- og Terrænkommandoen i Hjørring",
      "reason": "ikke studiejob (titel)",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=172506&DepartmentId=19441&MediaId=4735"
+    },
+    {
+     "title": "Vil du bidrage til Kongerigets sikkerhed og være en del af opbygningen af Forsvarets civilt-militære samarbejde?",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=172786&DepartmentId=19301&MediaId=4735"
     },
     {
      "title": "Kontorhjælper til Bookingelementet, Motorforvaltningssektionen ved Forsyningsafdelingen, Forsvarets Forsyningstjeneste",
@@ -4157,22 +4190,30 @@
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=173535&DepartmentId=19777&MediaId=4735"
     },
     {
-     "title": "Civil Bilsagkyndig ved Forsvarets Bilsyn.",
+     "title": "Administrativ medarbejder til Forsvarets Køreskole i Aalborg",
      "reason": "ikke studiejob (titel)",
-     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=174207&DepartmentId=19338&MediaId=4735"
+     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=173240&DepartmentId=19338&MediaId=4735"
     }
    ]
   },
   "Frederiksberg Kommune": {
-   "count": 64,
+   "count": 66,
    "reasons": {
-    "ikke studiejob": 62,
+    "ikke studiejob": 64,
     "deltid uden fagligt nøgleord i titlen": 1,
     "ikke studiejob/praktik/graduate": 1
    },
    "examples": [
     {
+     "title": "Vær med til at skabe en ny vuggestuestue på Planeten – vi søger pædagoger og pædagogmedhjælpere",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Vil du være med på holdet? Kort aftenvagt fra kl. 17-21 søges på Ingeborggården, du skal være uddannet SSH eller SSA.",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Vil du lede tæt på den pædagogiske praksis? Børnebyen Planeten søger en afdelingsleder til vuggestuen",
      "reason": "ikke studiejob"
     },
     {
@@ -4224,10 +4265,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Socialfaglig medarbejder søges til nyt vejlederteam efter SEL §85",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Social- og sundhedshjælperelever til Grundforløb 2 fra januar 2027",
      "reason": "ikke studiejob"
     },
@@ -4268,10 +4305,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Sagsbehandler til Borgerstyret Personlig Assistance og Kompensationsydelser",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Socialrådgiver til det specialiserede voksenområde Frederiksberg",
      "reason": "deltid uden fagligt nøgleord i titlen",
      "url": "https://job.frederiksberg.dk/ad/socialradgiver-til-det-specialiserede-voksenomrade-frederiksberg/1zm1yx"
@@ -4284,9 +4317,9 @@
    ]
   },
   "Furesø Kommune": {
-   "count": 33,
+   "count": 34,
    "reasons": {
-    "ikke studiejob": 32,
+    "ikke studiejob": 33,
     "ikke studiejob/praktik/graduate": 1
    },
    "examples": [
@@ -4367,6 +4400,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Leder til Sundhedsplejen i Furesø Kommune - Vil du stå i spidsen for faglighed, fællesskab og udvikling?",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Kontrolmedarbejder til indsats mod socialt bedrageri til en fast stilling i Ydelse, Rådighed og Kontrol på 37 timer pr. 1. februar 2027",
      "reason": "ikke studiejob"
     },
@@ -4384,10 +4421,6 @@
     },
     {
      "title": "Har du lyst til at arbejde som pædagogisk vikar i et dagtilbud, hvor mange vælger at blive lidt længere?",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Erfaren pædagogmedhjælper til Humlehaven – gør en forskel i et specialiseret dagtilbud",
      "reason": "ikke studiejob"
     },
     {
@@ -4418,9 +4451,9 @@
    ]
   },
   "GML A/S": {
-   "count": 41,
+   "count": 40,
    "reasons": {
-    "ikke studiejob": 40,
+    "ikke studiejob": 39,
     "uden for Sjælland": 1
    },
    "examples": [
@@ -4532,10 +4565,10 @@
    ]
   },
   "Genmab": {
-   "count": 132,
+   "count": 130,
    "reasons": {
-    "ikke studiejob": 92,
-    "uden for Danmark": 40
+    "ikke studiejob": 94,
+    "uden for Danmark": 36
    },
    "examples": [
     {
@@ -4559,11 +4592,11 @@
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Director, US Clinical Nurse Education",
+     "title": "Associate Director, Business Insights & Analytics - Gyn-Onc",
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Associate Director, Business Insights & Analytics - Gyn-Onc",
+     "title": "Director, US Clinical Nurse Education",
      "reason": "ikke studiejob (titel)"
     },
     {
@@ -4572,6 +4605,14 @@
     },
     {
      "title": "Manager or Senior Manager, Commercial FP&A",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Associate Director, Commercial Effectiveness",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Director, Global Marketing, Early Portfolio",
      "reason": "ikke studiejob (titel)"
     },
     {
@@ -4587,27 +4628,11 @@
      "reason": "ikke studiejob (titel)"
     },
     {
-     "title": "Director, Global Marketing, Early Portfolio",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Associate Director, Commercial Effectiveness",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
      "title": "VP Legal, US Commercialization",
      "reason": "ikke studiejob (titel)"
     },
     {
      "title": "Manager, Oncology Value Consultant",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "(Sr) Medical Science Liaison, gynäkologische Onkologie – Region Nord-West",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "(Sr) Medical Science Liaison, Onkologie/Kopf-Hals-Tumore – Region Nord-West oder Süd-Ost",
      "reason": "ikke studiejob (titel)"
     },
     {
@@ -4619,11 +4644,27 @@
      "reason": "ikke studiejob (titel)"
     },
     {
+     "title": "(Sr) Medical Science Liaison, gynäkologische Onkologie – Region Nord-West",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "(Sr) Medical Science Liaison, Onkologie/Kopf-Hals-Tumore – Region Nord-West oder Süd-Ost",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Manager, HR Operations Europe",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
      "title": "Patient and Consumer Experience Marketing, Head & Neck Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
      "title": "Strategic Pricing Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Standards and Systems Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
@@ -4635,59 +4676,23 @@
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
-     "title": "Program Management Intern",
+     "title": "Laboratory Operations Improvement Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Clinical & Statistical Programming Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Senior Manager, Speakers Bureau and Sponsorships, Operational Excellence",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Field & Marketing Operations Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
      "title": "Patient Engagement & Professional Relations Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "DD&AI Intern - AI and Process Automation",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Associate Director, Group Manager of Regulatory Operations",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Trial Master File Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Global Medical Affairs Strategy Intern – Gynecologic Oncology",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Senior Manager, Medical Writing",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Clinical Trial Delivery Strategy & Business Effectiveness Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Patient Services Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Senior Manager/Manager, RA CMC",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "Senior Manager, Clinical Research Scientist",
-     "reason": "ikke studiejob (titel)"
-    },
-    {
-     "title": "US Medical Affairs, Solid Tumor Strategy Summer Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Evidence Generation Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Omnichannel Strategy Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
@@ -4699,19 +4704,15 @@
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
-     "title": "Standards and Systems Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
-     "title": "Laboratory Operations Improvement Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+     "title": "Director, Team Lead Bioanalytical Science",
+     "reason": "ikke studiejob (titel)"
     },
     {
      "title": "TechOps Strategic Insights Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
-     "title": "Clinical & Statistical Programming Intern",
+     "title": "Program Management Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
@@ -4727,15 +4728,47 @@
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
-     "title": "Field & Marketing Operations Intern",
-     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
-    },
-    {
      "title": "Communications & Change Management Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     },
     {
+     "title": "DD&AI Intern - AI and Process Automation",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
      "title": "EPKINLY FL/DLBCL Commercial Marketing Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Associate Director, Group Manager of Regulatory Operations",
+     "reason": "ikke studiejob (titel)"
+    },
+    {
+     "title": "Trial Master File Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Global Medical Affairs Strategy Intern – Gynecologic Oncology",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Clinical Trial Delivery Strategy & Business Effectiveness Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "Patient Services Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "US CORE Graduate Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "US Medical Affairs, Solid Tumor Strategy Summer Intern",
+     "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
+    },
+    {
+     "title": "US Medical Affairs, Solid Tumor Gynecologic Oncology Intern",
      "reason": "uden for Danmark (Princeton, New Jersey, United States of )"
     }
    ]
@@ -4856,9 +4889,9 @@
    ]
   },
   "HOFOR": {
-   "count": 13,
+   "count": 12,
    "reasons": {
-    "ikke studiejob": 13
+    "ikke studiejob": 12
    },
    "examples": [
     {
@@ -4875,10 +4908,6 @@
     },
     {
      "title": "Forretningsudvikler til kommerciel udvikling af HOFORs vind- og solportefølje",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Generalist til HOFORs kritiske vandinfrastruktur",
      "reason": "ikke studiejob"
     },
     {
@@ -4988,9 +5017,9 @@
    ]
   },
   "Herlev Kommune": {
-   "count": 14,
+   "count": 16,
    "reasons": {
-    "ikke studiejob": 14
+    "ikke studiejob": 16
    },
    "examples": [
     {
@@ -5010,11 +5039,19 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Socialpædagog søges til spændende stilling på Skovgården – Vi søger en opnormering til et af vores teams.",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Pædagogisk medarbejder til Botilbud Højsletten",
      "reason": "ikke studiejob"
     },
     {
      "title": "Pædagog til Herlevgårds vuggestue – to mindre huse, nære relationer og stor faglighed",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Matematiklærer til mellemtrin/udskoling på Lindehøjskolen",
      "reason": "ikke studiejob"
     },
     {
@@ -5052,9 +5089,9 @@
    ]
   },
   "Hvidovre Kommune": {
-   "count": 30,
+   "count": 32,
    "reasons": {
-    "ikke studiejob": 30
+    "ikke studiejob": 32
    },
    "examples": [
     {
@@ -5066,7 +5103,7 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Bliv faglig leder på Engstrandskolen – og vær med til at skabe en skole i særklasse",
+     "title": "Bliv den forskel, der gør hverdagen bedre – SOSU-assistent søges til Distrikt Vest",
      "reason": "ikke studiejob"
     },
     {
@@ -5091,6 +5128,10 @@
     },
     {
      "title": "Ernæringsassistent til KommuneKøkkenet Hvidovre",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Faglige ledere til Holmegårdsskolen",
      "reason": "ikke studiejob"
     },
     {
@@ -5122,6 +5163,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Psykolog til barselsvikariat til opgaver på specialområdet hos PPR Hvidovre",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Social- og sundhedsassistent søges til Krogstenshave plejehjem, afdeling 31 stuen",
      "reason": "ikke studiejob"
     },
@@ -5148,14 +5193,6 @@
     {
      "title": "Teamleder for Indsats og Virksomhedsservice",
      "reason": "ikke studiejob"
-    },
-    {
-     "title": "Timelønnede afløsere søges til Krogstenshave plejehjem afd. 29",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "To kvalitetssygeplejersker til Krogstenshave Plejehjem",
-     "reason": "ikke studiejob"
     }
    ]
   },
@@ -5166,79 +5203,109 @@
    },
    "examples": [
     {
-     "title": "Koordinátor*ka směny v logistice (picking) IKEA Černý Most Praha, Praha Logistik Fuldtid",
+     "title": "Assistant Manager, Customer Relations Management at MyTOWN Shopping Centre Kuala Lumpur, Kuala Lumpur Marketing og Kommunikation Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/prag/koordinator-ka-smeny-v-logistice-picking-ikea-cerny-most/24107/97235942576"
+     "url": "https://jobs.ikea.com/da/job/kuala-lumpur/assistant-manager-customer-relations-management-at-mytown-shopping-centre/24107/104152249136"
     },
     {
-     "title": "Mitarbeiter:in Verkauf Schlafzimmerabteilung 80% Dietlikon Dietlikon (Dorf), Kanton Zürich Salg Fuldtid",
+     "title": "Koordinátor*ka denní směny v logistice (doplňování) IKEA Černý Most (20 hod./týden) Praha, Praha Logistik Deltid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/dietlikon-dietlikon-dorf/mitarbeiter-in-verkauf-schlafzimmerabteilung-80/24107/104094456352"
+     "url": "https://jobs.ikea.com/da/job/prag/koordinator-ka-denni-smeny-v-logistice-doplnovani-ikea-cerny-most-20-hod-tyden/24107/104152069264"
     },
     {
-     "title": "Mitarbeiter:in Bereich Kasse und Kinderparadies 20-30% Luzern, Kanton Luzern Kundeservice Deltid",
+     "title": "Ausbildung - Verkäufer (w/m/d) im Einzelhandel - Brinkum Bremen-Brinkum, Niedersachsen Salg Apprenticeship",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/luzern/mitarbeiter-in-bereich-kasse-und-kinderparadies-20-30/24107/104094456224"
+     "url": "https://jobs.ikea.com/da/job/brinkum/ausbildung-verkaufer-w-m-d-im-einzelhandel-brinkum/24107/103422664448"
     },
     {
-     "title": "Mitarbeiter:in Kundenservice 80% Basel-Pratteln, Kanton Basel-Landschaft Kundeservice Deltid",
+     "title": "Kundenservice Mitarbeiter (w/m/d) - Teilzeit (23 Std./Woche) Walldorf, Baden-Württemberg Kundeservice Deltid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/pratteln/mitarbeiter-in-kundenservice-80/24107/103717377456"
+     "url": "https://jobs.ikea.com/da/job/walldorf/kundenservice-mitarbeiter-w-m-d-teilzeit-23-std-woche/24107/102770806864"
     },
     {
-     "title": "Vendedor/a colchones IKEA Valladolid (16h/sem, viernes y sábados) Arroyo de la Encomienda, Comunidad Autónoma de Castilla y León Salg Deltid",
+     "title": "Collaborateur*trice logistique -80% Aubonne, Canton de Vaud Logistik Deltid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/arroyo-de-la-encomienda/vendedor-a-colchones-ikea-valladolid-16h-sem-viernes-y-sabados/24107/104094451968"
+     "url": "https://jobs.ikea.com/da/job/aubonne/collaborateur-trice-logistique-80/24107/95356933312"
     },
     {
-     "title": "Employé Relation clients F/H - CDI - Temps Plein Marseille, Provence-Alpes-Côte d'Azur Kundeservice Fuldtid",
+     "title": "Retail Sales Coworker Elizabeth, NJ Salg Deltid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/marseille/employe-relation-clients-f-h-cdi-temps-plein/24107/104094451504"
+     "url": "https://jobs.ikea.com/da/job/elizabeth/retail-sales-coworker/24107/104152050800"
     },
     {
-     "title": "Employé Relation clients F/H - CDI - Temps Partiel La Maxe, Grand Est Kundeservice Deltid",
+     "title": "Store IT Specialist Tampa, FL IT Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/la-maxe/employe-relation-clients-f-h-cdi-temps-partiel/24107/103735702800"
+     "url": "https://jobs.ikea.com/da/job/tampa/store-it-specialist/24107/104152050704"
     },
     {
-     "title": "Employé Restauration F/H - CDI - Temps Plein Toulouse, Occitanie Restaurant (IKEA Food) Fuldtid",
+     "title": "Food Service and Dishwashing Associate (34-40hrs/wk) Brooklyn, NY Restaurant (IKEA Food) Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/toulouse/employe-restauration-f-h-cdi-temps-plein/24107/104094451376"
+     "url": "https://jobs.ikea.com/da/job/brooklyn/food-service-and-dishwashing-associate-34-40hrs-wk/24107/104152050624"
     },
     {
-     "title": "Conseiller(ère) en vente et mise en rayon Boucherville, Québec Salg Deltid",
+     "title": "Retail Loss Prevention and Safety Associate (Full-Time) South Philadelphia, Philadelphia, PA Sikkerhed Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/boucherville/conseiller-ere-en-vente-et-mise-en-rayon/24107/102819722336"
+     "url": "https://jobs.ikea.com/da/job/philadelphia/retail-loss-prevention-and-safety-associate-full-time/24107/104152050592"
     },
     {
-     "title": "Employé Restauration F/H - CDI - Temps partiel 25h Strasbourg, Grand Est Restaurant (IKEA Food) Deltid",
+     "title": "Retail Sales Associate West Chester, OH Salg Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/strasbourg/employe-restauration-f-h-cdi-temps-partiel-25h/24107/101277776048"
+     "url": "https://jobs.ikea.com/da/job/olde-west-chester/retail-sales-associate/24107/104152050352"
     },
     {
-     "title": "Conseiller(ère) en vente Boucherville, Québec Salg Fuldtid",
+     "title": "Do you want to influence CDC Vesty to be the growth enabler in IKEA Norway? Vestby, Vestby, Viken Økonomi og Forretningsstyring Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/boucherville/conseiller-ere-en-vente/24107/103494127008"
+     "url": "https://jobs.ikea.com/da/job/vestby/do-you-want-to-influence-cdc-vesty-to-be-the-growth-enabler-in-ikea-norway/24107/104152049520"
     },
     {
-     "title": "Visual Merchandiser - London City London, England Grafik og Indretning Fuldtid",
+     "title": "Fulfilment Operations Co-worker Calgary, Alberta Logistik Deltid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/london/visual-merchandiser-london-city/24107/104094450160"
+     "url": "https://jobs.ikea.com/da/job/calgary/fulfilment-operations-co-worker/24107/104152044688"
     },
     {
-     "title": "Visual Merchandising Team Assistant - London City London, England Grafik og Indretning Deltid",
+     "title": "Shop Design Manager I Halifax, Nova Scotia Grafik og Indretning Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/london/visual-merchandising-team-assistant-london-city/24107/104094450144"
+     "url": "https://jobs.ikea.com/da/job/halifax/shop-design-manager-i/24107/104152043984"
     },
     {
-     "title": "Food Service Associate - Full Time Pittsburgh, PA Restaurant (IKEA Food) Fuldtid",
+     "title": "Retail Carts Attendant East Palo Alto, CA Kundeservice Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/pittsburgh/food-service-associate-full-time/24107/104094450128"
+     "url": "https://jobs.ikea.com/da/job/east-palo-alto/retail-carts-attendant/24107/102577250272"
     },
     {
-     "title": "PA/PY Junior Specialist Bengaluru, Karnataka Personale Fuldtid",
+     "title": "Fulfilment Operations Team Leader South Philadelphia, Philadelphia, PA Logistik Fuldtid",
      "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/bengaluru/pa-py-junior-specialist/24107/104094450080"
+     "url": "https://jobs.ikea.com/da/job/philadelphia/fulfilment-operations-team-leader/24107/102299397872"
+    },
+    {
+     "title": "IKEA Bistro & Svenske Madmarked, 12 timer pr. uge, Taastrup Taastrup, Region Hovedstaden Restaurant (IKEA Food) Deltid",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://jobs.ikea.com/da/job/taastrup/ikea-bistro-and-svenske-madmarked-12-timer-pr-uge-taastrup/24107/104130852640"
+    },
+    {
+     "title": "Køkkenmedarbejder til Restauranten, 30 timer pr. uge, Taastrup Taastrup, Region Hovedstaden Restaurant (IKEA Food) Deltid",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://jobs.ikea.com/da/job/taastrup/k%c3%b8kkenmedarbejder-til-restauranten-30-timer-pr-uge-taastrup/24107/104130852624"
+    },
+    {
+     "title": "IKEA Food medarbejder, Restauranten, 12 timer pr. uge, Taastrup Taastrup, Region Hovedstaden Restaurant (IKEA Food) Deltid",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://jobs.ikea.com/da/job/taastrup/ikea-food-medarbejder-restauranten-12-timer-pr-uge-taastrup/24107/104130852608"
+    },
+    {
+     "title": "Salgsmedarbejder til Soveværelsesmøbler og Børnenes IKEA, 37 timer pr. uge, Gentofte Gentofte Kommune, Region Hovedstaden Salg Fuldtid",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://jobs.ikea.com/da/job/gentofte-kommune/salgsmedarbejder-til-sovev%c3%a6relsesm%c3%b8bler-og-b%c3%b8rnenes-ikea-37-timer-pr-uge-gentofte/24107/103078161856"
+    },
+    {
+     "title": "Logistikmedarbejder til tidlige morgenvagter, 12 timer pr. uge, Odense Odense, Region Syddanmark Logistik Deltid",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://jobs.ikea.com/da/job/odense/logistikmedarbejder-til-tidlige-morgenvagter-12-timer-pr-uge-odense/24107/101260778272"
+    },
+    {
+     "title": "Logistikmedarbejder til tidlige morgenvagter, 30 timer pr. uge, Odense Odense, Region Syddanmark Logistik Deltid",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://jobs.ikea.com/da/job/odense/logistikmedarbejder-til-tidlige-morgenvagter-30-timer-pr-uge-odense/24107/104124107040"
     },
     {
      "title": "Kundeservicemedarbejder, under 18 år, 8-15 timer pr. uge, Gentofte Gentofte Kommune, Region Hovedstaden Kundeservice Deltid",
@@ -5259,54 +5326,19 @@
      "title": "Kundeservicemedarbejder, Kasselinjen, 30 timer pr. uge, Taastrup Taastrup, Region Hovedstaden Kundeservice Deltid",
      "reason": "ikke studiejob (titel)",
      "url": "https://jobs.ikea.com/da/job/taastrup/kundeservicemedarbejder-kasselinjen-30-timer-pr-uge-taastrup/24107/104007779696"
-    },
-    {
-     "title": "Kundeservicemedarbejder på 30-37 timer pr. uge, IKEA Aalborg Aalborg, Region Nordjylland Kundeservice Fuldtid",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/aalborg/kundeservicemedarbejder-pa-30-37-timer-pr-uge-ikea-aalborg/24107/104007779616"
-    },
-    {
-     "title": "IKEA Bistro & Det Svenske Madmarked, 25 timer pr. uge, Aarhus Aarhus, Region Midtjylland Restaurant (IKEA Food) Deltid",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/aarhus/ikea-bistro-and-det-svenske-madmarked-25-timer-pr-uge-aarhus/24107/103992190704"
-    },
-    {
-     "title": "Salgsmedarbejder under 18, 8 timer pr. uge, Gentofte Gentofte Kommune, Region Hovedstaden Kundeservice Deltid",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/gentofte-kommune/salgsmedarbejder-under-18-8-timer-pr-uge-gentofte/24107/103152520144"
-    },
-    {
-     "title": "Kvlitetsmedarbejder til Cirkulär og Recovery, 30 timer pr. uge, IKEA Odense Odense, Region Syddanmark Salg Deltid",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/odense/kvlitetsmedarbejder-til-cirkular-og-recovery-30-timer-pr-uge-ikea-odense/24107/102005222672"
-    },
-    {
-     "title": "Alsidig håndværker til IKEA Gentofte Gentofte Kommune, Region Hovedstaden Grafik og Indretning Fuldtid",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/gentofte-kommune/alsidig-handv%c3%a6rker-til-ikea-gentofte/24107/103814211440"
-    },
-    {
-     "title": "Kundeservicemedarbejder til Kasselinjen, 8-15 timer pr. uge, Aarhus Aarhus, Region Midtjylland Kundeservice Deltid",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://jobs.ikea.com/da/job/aarhus/kundeservicemedarbejder-til-kasselinjen-8-15-timer-pr-uge-aarhus/24107/103818639232"
     }
    ]
   },
   "ISS": {
-   "count": 15,
+   "count": 18,
    "reasons": {
-    "ikke studiejob": 15
+    "ikke studiejob": 18
    },
    "examples": [
     {
      "title": "Vi søger en Service Manager til Service Desk og Postfunktion i Brøndby",
      "reason": "ikke studiejob",
      "url": "https://jobs.issworld.com/job/Danmark-Vi-s%C3%B8ger-en-Service-Manager-til-Service-Desk-og-Postfunktion-i-Br%C3%B8ndby-9999/1378094157/"
-    },
-    {
-     "title": "Vi søger en engageret Teamleder til vores kunde i Nordhavn",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-%C3%98-Vi-s%C3%B8ger-en-engageret-Teamleder-til-vores-kunde-i-Nordhavn-2100/1378241457/"
     },
     {
      "title": "ISS søger en Datacenter Critical Environment Technician hos vores kunde i København",
@@ -5329,14 +5361,34 @@
      "url": "https://jobs.issworld.com/job/Aalborg-ISS-s%C3%B8ger-en-struktureret-teknisk-sikkerhedskoordinator-til-vores-kunde-i-Aalborg-9000/1373693057/"
     },
     {
+     "title": "Vi søger en Handyman til Midtsjælland, Nordsjælland og Københavnsområdet",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-V-Vi-s%C3%B8ger-en-Handyman-til-Midtsj%C3%A6lland%2C-Nordsj%C3%A6lland-og-K%C3%B8benhavnsomr%C3%A5det-1577/1379219257/"
+    },
+    {
+     "title": "Vi søger en elektriker/teknisk Handyman til Midtsjælland og Københavnsområdet",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-V-Vi-s%C3%B8ger-en-elektrikerteknisk-Handyman-til-Midtsj%C3%A6lland-og-K%C3%B8benhavnsomr%C3%A5det-1577/1379221357/"
+    },
+    {
      "title": "Project Manager til Site Service team i Hillerød",
      "reason": "ikke studiejob",
      "url": "https://jobs.issworld.com/job/Hiller%C3%B8d-Project-Manager-til-Site-Service-team-i-Hiller%C3%B8d-3400/1367911357/"
     },
     {
-     "title": "Vi søger Souschef til Foodplace-koncept i personalekantine på Christianshavn",
+     "title": "Vi søger en Souschef søges til vores kunde i Odense",
      "reason": "ikke studiejob",
-     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-K-Vi-s%C3%B8ger-Souschef-til-Foodplace-koncept-i-personalekantine-p%C3%A5-Christianshavn-1401/1376787557/"
+     "url": "https://jobs.issworld.com/job/Odense-Vi-s%C3%B8ger-en-Souschef-s%C3%B8ges-til-vores-kunde-i-Odense-5000/1377722857/"
+    },
+    {
+     "title": "Bliv Reimbursement Specialist hos ISS Danmark",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-NV-Bliv-Reimbursement-Specialist-hos-ISS-Danmark-2400/1377934257/"
+    },
+    {
+     "title": "Vi søger en engageret Teamleder til vores kunde i Nordhavn",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-%C3%98-Vi-s%C3%B8ger-en-engageret-Teamleder-til-vores-kunde-i-Nordhavn-2100/1378241457/"
     },
     {
      "title": "Business Central Cloud Product Specialist",
@@ -5364,14 +5416,14 @@
      "url": "https://jobs.issworld.com/job/Aalborg-Vi-s%C3%B8ger-en-Floorhost-til-attraktiv-kunde-i-Aalborg-9000/1377720857/"
     },
     {
-     "title": "Vi søger en Souschef søges til vores kunde i Odense",
+     "title": "ISS søger en Ejendomsfunktionær - Kørende funktion på tværs af Jylland og Fyn",
      "reason": "ikke studiejob",
-     "url": "https://jobs.issworld.com/job/Odense-Vi-s%C3%B8ger-en-Souschef-s%C3%B8ges-til-vores-kunde-i-Odense-5000/1377722857/"
+     "url": "https://jobs.issworld.com/job/Aarhus-C-ISS-s%C3%B8ger-en-Ejendomsfunktion%C3%A6r-K%C3%B8rende-funktion-p%C3%A5-tv%C3%A6rs-af-Jylland-og-Fyn-8000/1372552257/"
     },
     {
-     "title": "Bliv Reimbursement Specialist hos ISS Danmark",
+     "title": "Vi søger Souschef til Foodplace-koncept i personalekantine på Christianshavn",
      "reason": "ikke studiejob",
-     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-NV-Bliv-Reimbursement-Specialist-hos-ISS-Danmark-2400/1377934257/"
+     "url": "https://jobs.issworld.com/job/K%C3%B8benhavn-K-Vi-s%C3%B8ger-Souschef-til-Foodplace-koncept-i-personalekantine-p%C3%A5-Christianshavn-1401/1376787557/"
     }
    ]
   },
@@ -5403,31 +5455,6 @@
     },
     {
      "title": "Postdoctoral Researcher in Explainable and Human-Centered Computer Vision at IT University of Copenhagen",
-     "reason": "ikke studiejob"
-    }
-   ]
-  },
-  "If Skadeforsikring": {
-   "count": 4,
-   "reasons": {
-    "uden for Danmark": 2,
-    "ikke studiejob": 2
-   },
-   "examples": [
-    {
-     "title": "Säljande försäkringsrådgivare - Student (deltid)",
-     "reason": "uden for Danmark (Mölndal)"
-    },
-    {
-     "title": "Student inom kvantitativ riskanalys till Capital Modelling",
-     "reason": "uden for Danmark (Stockholm)"
-    },
-    {
-     "title": "Finanselever med lyst til udvikling 2027",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Skaderådgiver",
      "reason": "ikke studiejob"
     }
    ]
@@ -5607,12 +5634,20 @@
    ]
   },
   "JYSK": {
-   "count": 46,
+   "count": 47,
    "reasons": {
-    "ikke studiejob": 32,
+    "ikke studiejob": 33,
     "ikke studiejob/praktik/graduate": 14
    },
    "examples": [
+    {
+     "title": "HR Recruiter til JYSK Distributionscenter i Uldum",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Sælger til JYSK Tønder",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "TikTok Specialist",
      "reason": "ikke studiejob"
@@ -5674,10 +5709,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Team Leader, Retail Support Team",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Salgsleder til Aabenraa",
      "reason": "ikke studiejob"
     },
@@ -5707,10 +5738,6 @@
     },
     {
      "title": "Sælger til JYSK Esbjerg",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Salgsleder til JYSK Gentofte",
      "reason": "ikke studiejob"
     },
     {
@@ -5786,25 +5813,13 @@
    ]
   },
   "KFUM's Sociale Arbejde": {
-   "count": 5,
+   "count": 2,
    "reasons": {
-    "ikke studiejob": 5
+    "ikke studiejob": 2
    },
    "examples": [
     {
-     "title": "Erfaren regnskabsassistent til KFUM’s Sociale Arbejde",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "PÆDAGOG TIL BØRN OG UNGEHJEMMET FRØRUPSKOLEN HELSEHJEMMET",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Rengøringsassistent til Børne- og ungehjemmene Frørupskolen og Helsehjemmet",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Socialpædagog eller socialrådgiver til KFUM's Kollegium",
      "reason": "ikke studiejob"
     },
     {
@@ -5814,11 +5829,16 @@
    ]
   },
   "KIRKBI A/S": {
-   "count": 1,
+   "count": 2,
    "reasons": {
+    "ikke studiejob": 1,
     "uden for Sjælland": 1
    },
    "examples": [
+    {
+     "title": "Senior Programme Manager, Nordics",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Student Worker - Strategy",
      "reason": "uden for Sjælland (Billund Koldingvej 2 7190 Billund Denmar)",
@@ -5857,9 +5877,34 @@
      "url": "https://jobs.kmd.net/job/Ballerup-Pricing-Specialist-2750/1462221433/"
     },
     {
+     "title": "Bid Coordinator",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.kmd.net/job/Ballerup-Bid-Coordinator-2750/1462410533/"
+    },
+    {
+     "title": "Service Delivery Manager",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.kmd.net/job/Ballerup-Service-Delivery-Manager-2750/1461699833/"
+    },
+    {
+     "title": "Marketing Advisor",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.kmd.net/job/Ballerup-Marketing-Advisor-2750/1456448833/"
+    },
+    {
      "title": "Business Consultant",
      "reason": "ikke studiejob",
      "url": "https://jobs.kmd.net/job/Ballerup-Business-Consultant-2750/1456466733/"
+    },
+    {
+     "title": "Test Manager til vores S/4HANA-transformation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.kmd.net/job/Aalborg-Test-Manager-til-vores-S4HANA-transformation-9000/1458803533/"
+    },
+    {
+     "title": "SAP Enterprise Architect",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.kmd.net/job/Ballerup-SAP-Enterprise-Architect-2750/1455673233/"
     },
     {
      "title": "Business consultant",
@@ -5870,31 +5915,6 @@
      "title": "Project Manager",
      "reason": "ikke studiejob",
      "url": "https://jobs.kmd.net/job/Ballerup-Project-Manager-2750/1456442533/"
-    },
-    {
-     "title": "SAP Enterprise Architect",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.kmd.net/job/Ballerup-SAP-Enterprise-Architect-2750/1455673233/"
-    },
-    {
-     "title": "Test Manager til vores S/4HANA-transformation",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.kmd.net/job/Aalborg-Test-Manager-til-vores-S4HANA-transformation-9000/1458803533/"
-    },
-    {
-     "title": "Marketing Advisor",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.kmd.net/job/Ballerup-Marketing-Advisor-2750/1456448833/"
-    },
-    {
-     "title": "Bid Coordinator",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.kmd.net/job/Ballerup-Bid-Coordinator-2750/1462410533/"
-    },
-    {
-     "title": "Service Delivery Manager",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.kmd.net/job/Ballerup-Service-Delivery-Manager-2750/1461699833/"
     },
     {
      "title": "IT Tools & Governance Intern",
@@ -5914,9 +5934,9 @@
    ]
   },
   "KPMG": {
-   "count": 6,
+   "count": 7,
    "reasons": {
-    "ikke studiejob": 6
+    "ikke studiejob": 7
    },
    "examples": [
     {
@@ -5940,6 +5960,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Salesforce Consultant - Customer & Growth",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Senior Consultant - Digital Finance",
      "reason": "ikke studiejob"
     }
@@ -5958,9 +5982,9 @@
    ]
   },
   "Kromann Reumert": {
-   "count": 3,
+   "count": 2,
    "reasons": {
-    "ikke studiejob": 2,
+    "ikke studiejob": 1,
     "uden for Sjælland": 1
    },
    "examples": [
@@ -5968,11 +5992,6 @@
      "title": "Finance Accountant til vores Finansafdeling",
      "reason": "ikke studiejob (titel)",
      "url": "https://kromannreumert.com/karriere/ledige-stillinger/finance-accountant-til-vores-finansafdeling-11-26"
-    },
-    {
-     "title": "IT-supporter med stærkt teknisk fundament til vores kontor i København",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://kromannreumert.com/karriere/ledige-stillinger/it-supporter-med-staerkt-teknisk-fundament-til-vores-kontor-koebenhavn-11-26"
     },
     {
      "title": "Imødekommende studentermedhjælper (fuld tid) til reception og service, Aarhus",
@@ -6014,82 +6033,12 @@
    ]
   },
   "Københavns Kommune": {
-   "count": 274,
+   "count": 278,
    "reasons": {
-    "ikke studiejob": 273,
+    "ikke studiejob": 277,
     "ikke studiejob/praktik/graduate": 1
    },
    "examples": [
-    {
-     "title": "Pædagog til vuggestuegruppe i Filosofvænget",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/paedagog-til-vuggestuegruppe-i-filosofvaenget"
-    },
-    {
-     "title": "Plejefamilie til søskendepar på 12 og 15 år",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/plejefamilie-til-soeskendepar-paa-12-og-15-aar"
-    },
-    {
-     "title": "Pædagog til Mariehønerne i Haven – vær med til at skabe trygge relationer og udviklende hverdage i vuggestuen",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/paedagog-til-mariehoenerne-i-haven-vaer-med-til-at-skabe-trygge-relationer-og-udviklende-hverdage-i-vuggestuen"
-    },
-    {
-     "title": "Afdelingsleder til Amagerfælledvej 199 Hus 1 – et botilbud i Center for Længerevarende Boformer",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/afdelingsleder-til-amagerfaelledvej-199-hus-1-et-botilbud-i-center-for-laengerevarende-boformer"
-    },
-    {
-     "title": "Struktureret nyhedsbrevsredaktør til Københavns Biblioteker",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/struktureret-nyhedsbrevsredaktoer-til-koebenhavns-biblioteker"
-    },
-    {
-     "title": "Erfarne børne- og ungerådgivere til nyt tværgående myndighedsteam på børneområdet i Din Sociale Indgang",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/erfarne-boerne-og-ungeraadgivere-til-nyt-tvaergaaende-myndighedsteam-paa-boerneomraadet-i-din-sociale-indgang"
-    },
-    {
-     "title": "To afdelingsledere til bo- og dagtilbuddet Musvågevej",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/to-afdelingsledere-til-bo-og-dagtilbuddet-musvaagevej"
-    },
-    {
-     "title": "To administrative medarbejdere til ledelsessekretariatet i enheden Bynatur og Renhold",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/to-administrative-medarbejdere-til-ledelsessekretariatet-i-enheden-bynatur-og-renhold"
-    },
-    {
-     "title": "Projektleder til arealoptimeringsprojekt i Klima-, Miljø- og Teknikforvaltningen i Københavns Kommune",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/projektleder-til-arealoptimeringsprojekt-i-klima--miljoe-og-teknikforvaltningen-i-koebenhavns-kommune"
-    },
-    {
-     "title": "To flyvere (pædagogmedhjælpere), som stadig elsker at lege med lego og lede efter myrer, søges til vuggestuen og børnehaven i Rosenvang",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/to-flyvere-paedagogmedhjaelpere-som-stadig-elsker-at-lege-med-lego-og-lede-efter-myrer-soeges-til-vuggestuen-og-boernehaven-i-rosenvang"
-    },
-    {
-     "title": "Vil du deltage i udvikling af Københavns svømmetilbud og styrke samarbejdet mellem foreninger og byens blå rum hos SvømKBH?",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/vil-du-deltage-i-udvikling-af-koebenhavns-svoemmetilbud-og-styrke-samarbejdet-mellem-foreninger-og-byens-blaa-rum-hos-svoemkbh%3F"
-    },
-    {
-     "title": "Struktureret og serviceminded direktionssekretær til Koncernservice",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/struktureret-og-serviceminded-direktionssekretaer-til-koncernservice"
-    },
-    {
-     "title": "Nye generalistkolleger med politisk tæft til Afdeling for Strategisk Folkesundhed i Københavns Kommune",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/nye-generalistkolleger-med-politisk-taeft-til-afdeling-for-strategisk-folkesundhed-i-koebenhavns-kommune"
-    },
-    {
-     "title": "Plejefamilie til støtteophold til pige på 4 år",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/plejefamilie-til-stoetteophold-til-pige-paa-4-aar"
-    },
     {
      "title": "Dansk- og engelsklærer til udskolingen på Husum Skole",
      "reason": "ikke studiejob (titel)",
@@ -6126,9 +6075,9 @@
      "url": "https://www.kk.dk/ledigestillinger/paedagog-til-basisgruppen-i-haven-skab-trygge-relationer-og-deltagelsesmuligheder-for-boern-med-saerlige-behov"
     },
     {
-     "title": "Pædagog til Kennedygårdens vuggestue",
+     "title": "Pædagogmedhjælper til vores vuggestueafdeling i Enghusene (barselsvikariat)",
      "reason": "ikke studiejob (titel)",
-     "url": "https://www.kk.dk/ledigestillinger/paedagog-til-kennedygaardens-vuggestue"
+     "url": "https://www.kk.dk/ledigestillinger/paedagogmedhjaelper-til-vores-vuggestueafdeling-i-enghusene-barselsvikariat"
     },
     {
      "title": "Sekretær til Tingbjerg Skole og Fritid",
@@ -6146,9 +6095,112 @@
      "url": "https://www.kk.dk/ledigestillinger/ambitioes-co-teacher-med-styrke-i-dansk-engelsk-idraet-og-med-blik-for-skoleudvikling-til-skolen-paa-amagerbro"
     },
     {
+     "title": "Erfaren pædagogisk assistent til Børnehuset Abel og Viktorias vuggestue på Vesterbro – skab plads til leg og nærvær",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/erfaren-paedagogisk-assistent-til-boernehuset-abel-og-viktorias-vuggestue-paa-vesterbro-skab-plads-til-leg-og-naervaer"
+    },
+    {
+     "title": "Pædagog til Kennedygårdens vuggestue",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/paedagog-til-kennedygaardens-vuggestue"
+    },
+    {
+     "title": "Pædagogiske medarbejdere til Drivhuset i Vanløse",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/paedagogiske-medarbejdere-til-drivhuset-i-vanloese"
+    },
+    {
+     "title": "Arabisktalende sundhedsfaglig medarbejder med demensfaglig indsigt til projektstilling i Sundheds- og Omsorgsforvaltningen",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/arabisktalende-sundhedsfaglig-medarbejder-med-demensfaglig-indsigt-til-projektstilling-i-sundheds-og-omsorgsforvaltningen"
+    },
+    {
+     "title": "Tandlæger til Børne- og Ungdomstandplejen i Københavns Kommune",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/tandlaeger-til-boerne-og-ungdomstandplejen-i-koebenhavns-kommune"
+    },
+    {
+     "title": "Administrativ medarbejder med lyst til at tage ansvar for planlægning, koordinering og opfølgning i Center for Rengøring",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/administrativ-medarbejder-med-lyst-til-at-tage-ansvar-for-planlaegning-koordinering-og-opfoelgning-i-center-for-rengoering"
+    },
+    {
+     "title": "Pædagogisk personale til relations- og overgangsarbejde samt særlige indsatser på Nordøstamager Skole",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/paedagogisk-personale-til-relations-og-overgangsarbejde-samt-saerlige-indsatser-paa-nordoestamager-skole"
+    },
+    {
+     "title": "Pædagogisk leder til Fritidscenter Ørestad i Fritidsklynge Amager",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/paedagogisk-leder-til-fritidscenter-oerestad-i-fritidsklynge-amager"
+    },
+    {
+     "title": "Erfarne pædagoger til Børnehuset Abel og Viktoria – vær med til at præge vores praksis og skabe Vesterbros bedste vuggestue",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/erfarne-paedagoger-til-boernehuset-abel-og-viktoria-vaer-med-til-at-praege-vores-praksis-og-skabe-vesterbros-bedste-vuggestue"
+    },
+    {
+     "title": "Pædagoger til børnehaven i Småbørnenes Forsamlingshus i Københavns Nordvestkvarter",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/paedagoger-til-boernehaven-i-smaaboernenes-forsamlingshus-i-koebenhavns-nordvestkvarter"
+    },
+    {
+     "title": "Pædagog til vuggestuen i Børnehuset i Skovkvarteret på Amager – tydelige rammer med plads til nærvær",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/paedagog-til-vuggestuen-i-boernehuset-i-skovkvarteret-paa-amager-tydelige-rammer-med-plads-til-naervaer"
+    },
+    {
+     "title": "Vil du være med til at hjælpe børn og deres familier, når bekymringen er akut? Bliv socialrådgiver i Frontteamet i Din Sociale Indgang (barselsvikariat)",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/vil-du-vaere-med-til-at-hjaelpe-boern-og-deres-familier-naar-bekymringen-er-akut%3F-bliv-socialraadgiver-i-frontteamet-i-din-sociale-indgang-barselsvikariat"
+    },
+    {
+     "title": "Matematiklærer til Afdeling A (børnehaveklasse-5. klasse) på Nørrebro Park Skole",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/matematiklaerer-til-afdeling-a-boernehaveklasse-5-klasse-paa-noerrebro-park-skole"
+    },
+    {
+     "title": "Erfaren pædagogmedhjælper til flyverstilling i Valby Vuggestue, hvor vi har nærværende vuggestueliv og høj pædagogisk kvalitet",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.kk.dk/ledigestillinger/erfaren-paedagogmedhjaelper-til-flyverstilling-i-valby-vuggestue-hvor-vi-har-naervaerende-vuggestueliv-og-hoej-paedagogisk-kvalitet"
+    },
+    {
      "title": "Nyuddannet pædagog til familiestue i den lille integrerede daginstitution Eventyrhaven i Valby",
      "reason": "ikke studiejob/praktik/graduate",
      "url": "https://www.kk.dk/ledigestillinger/nyuddannet-paedagog-til-familiestue-i-den-lille-integrerede-daginstitution-eventyrhaven-i-valby"
+    }
+   ]
+  },
+  "Københavns Lufthavne": {
+   "count": 5,
+   "reasons": {
+    "ikke studiejob": 5
+   },
+   "examples": [
+    {
+     "title": "Teknikere til fiber, netværk og kabelinstallation",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.cph.dk/job/K%C3%B8benhavns-Lufthavn-Teknikere-til-fiber%2C-netv%C3%A6rk-og-kabelinstallation/1461096033/"
+    },
+    {
+     "title": "Chief Information Security Officer (CISO)",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.cph.dk/job/K%C3%B8benhavns-Lufthavn-Chief-Information-Security-Officer-%28CISO%29/1461333433/"
+    },
+    {
+     "title": "People Duty Manager til Security Check Passenger",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.cph.dk/job/K%C3%B8benhavns-Lufthavn-People-Duty-Manager-til-Security-Check-Passenger/1460624533/"
+    },
+    {
+     "title": "Security Officer - Security Check Passenger",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.cph.dk/job/K%C3%B8benhavns-Lufthavn-Security-Officer-Security-Check-Passenger/1460255833/"
+    },
+    {
+     "title": "Administrativ Koordinator til Ressource Management (barselsvikariat)",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.cph.dk/job/K%C3%B8benhavns-Lufthavn-Administrativ-Koordinator-til-Ressource-Management-%28barselsvikariat%29/1462555633/"
     }
    ]
   },
@@ -6181,10 +6233,10 @@
    ]
   },
   "L'Oréal Groupe": {
-   "count": 83,
+   "count": 86,
    "reasons": {
     "ikke studiejob": 8,
-    "uden for Danmark": 75
+    "uden for Danmark": 78
    },
    "examples": [
     {
@@ -6238,14 +6290,34 @@
      "url": "https://careers.loreal.com/en/job/copenhagen/l-oreal-for-youth-talent-community/3456/45588622080"
     },
     {
+     "title": "6-MONTH INTERNSHIP - Starting January / March 2027 – Amélioration continue - Service Client– Master's ½ - €1700/month",
+     "reason": "uden for Danmark (Vichy, Auvergne-Rhône-Alpes, France)",
+     "url": "https://careers.loreal.com/en/job/vichy/6-month-internship-starting-january-march-2027-amelioration-continue-service-client-master-s-1700-m/3456/47455556096"
+    },
+    {
+     "title": "EHS & FACILITIES INTERNSHIP",
+     "reason": "uden for Danmark (Bekasi, West Java, Indonesia)",
+     "url": "https://careers.loreal.com/en/job/bekasi/ehs-and-facilities-internship/3456/47446935168"
+    },
+    {
+     "title": "[OneSG] 1H2027 Marketing/Digital Intern",
+     "reason": "uden for Danmark (Singapore, Central Singapore, Singapore)",
+     "url": "https://careers.loreal.com/en/job/singapore/onesg-1h2027-marketing-digital-intern/3456/42700046464"
+    },
+    {
      "title": "HR SeedZ Trainee",
      "reason": "uden for Danmark (Warsaw, Masovian Voivodeship, Poland)",
      "url": "https://careers.loreal.com/en/job/warsaw/hr-seedz-trainee/3456/47427431104"
     },
     {
-     "title": "Treasury Intern — L’Oréal Ukraine Corporate Finance",
+     "title": "Treasury Intern — Corporate Finance — L’Oréal Ukraine",
      "reason": "uden for Danmark (Kyiv, Kyiv City, Ukraine)",
-     "url": "https://careers.loreal.com/en/job/kyiv/treasury-intern-l-oreal-ukraine-corporate-finance/3456/47427430336"
+     "url": "https://careers.loreal.com/en/job/kyiv/treasury-intern-corporate-finance-l-oreal-ukraine/3456/47427430336"
+    },
+    {
+     "title": "Marketing Intern — La Roche-Posay — L’Oréal Dermatological Beauty",
+     "reason": "uden for Danmark (Kyiv, Kyiv City, Ukraine)",
+     "url": "https://careers.loreal.com/en/job/kyiv/marketing-intern-la-roche-posay-l-oreal-dermatological-beauty/3456/47427430144"
     },
     {
      "title": "Commercial Intern — L’Oréal Luxe Division",
@@ -6271,11 +6343,6 @@
      "title": "[OneSG] 1H2027 Finance Intern",
      "reason": "uden for Danmark (Singapore, Central Singapore, Singapore)",
      "url": "https://careers.loreal.com/en/job/singapore/onesg-1h2027-finance-intern/3456/42700057536"
-    },
-    {
-     "title": "[OneSG] 1H2027 Marketing/Digital Intern",
-     "reason": "uden for Danmark (Singapore, Central Singapore, Singapore)",
-     "url": "https://careers.loreal.com/en/job/singapore/onesg-1h2027-marketing-digital-intern/3456/42700046464"
     },
     {
      "title": "Manufacturing Supply Chain Internship - Settimo Plant",
@@ -6308,9 +6375,9 @@
      "url": "https://careers.loreal.com/en/job/madrid/internships-spain-6-months-starting-march-2027/3456/45901413184"
     },
     {
-     "title": "Operations Intern",
+     "title": "Operations Intern — Supply Chain — L’Oréal Ukraine",
      "reason": "uden for Danmark (Kyiv, Kyiv City, Ukraine)",
-     "url": "https://careers.loreal.com/en/job/kyiv/operations-intern/3456/47370282496"
+     "url": "https://careers.loreal.com/en/job/kyiv/operations-intern-supply-chain-l-oreal-ukraine/3456/47370282496"
     },
     {
      "title": "Internships Marketing (Paid) - Per February 2027",
@@ -6336,21 +6403,6 @@
      "title": "Internships Supply Chain (Paid) - February 2027",
      "reason": "uden for Danmark (Hoofddorp, North Holland, Netherlands)",
      "url": "https://careers.loreal.com/en/job/hoofddorp/internships-supply-chain-paid-february-2027/3456/43655305024"
-    },
-    {
-     "title": "Internships HR (Paid) - February 2027",
-     "reason": "uden for Danmark (Hoofddorp, North Holland, Netherlands)",
-     "url": "https://careers.loreal.com/en/job/hoofddorp/internships-hr-paid-february-2027/3456/43655304704"
-    },
-    {
-     "title": "Internships Digital (Paid) - February 2027",
-     "reason": "uden for Danmark (Hoofddorp, North Holland, Netherlands)",
-     "url": "https://careers.loreal.com/en/job/hoofddorp/internships-digital-paid-february-2027/3456/43655304512"
-    },
-    {
-     "title": "Internships E-Commerce & Sales (Paid) - February 2027",
-     "reason": "uden for Danmark (Hoofddorp, North Holland, Netherlands)",
-     "url": "https://careers.loreal.com/en/job/hoofddorp/internships-e-commerce-and-sales-paid-february-2027/3456/43655304256"
     }
    ]
   },
@@ -6489,19 +6541,9 @@
    },
    "examples": [
     {
-     "title": "Laboratorieassistent, Quality Control Small Molecules",
+     "title": "Global Digital Learning Specialist",
      "reason": "ikke studiejob",
-     "url": "https://jobs.lundbeck/job/Copenhagen-Laboratorieassistent%2C-Quality-Control-Small-Molecules-Dani/1456407733/"
-    },
-    {
-     "title": "Principal Toxicologist",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.lundbeck/job/Copenhagen-Principal-Toxicologist-Dani/1460209033/"
-    },
-    {
-     "title": "Data Platform Engineer, SAP Data & Analytics",
-     "reason": "ikke studiejob",
-     "url": "https://jobs.lundbeck/job/Copenhagen-Data-Platform-Engineer%2C-SAP-Data-&-Analytics-Dani/1458407033/"
+     "url": "https://jobs.lundbeck/job/Copenhagen-Global-Digital-Learning-Specialist-Dani/1460642233/"
     },
     {
      "title": "Director, IT Quality Assurance",
@@ -6514,14 +6556,19 @@
      "url": "https://jobs.lundbeck/job/Nyk%C3%B8bing-Sj%C3%A6lland-Warehouse-operater-Sj%C3%A6l/1459177633/"
     },
     {
+     "title": "Data Platform Engineer, SAP Data & Analytics",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.lundbeck/job/Copenhagen-Data-Platform-Engineer%2C-SAP-Data-&-Analytics-Dani/1458407033/"
+    },
+    {
      "title": "Operator for evening shift",
      "reason": "ikke studiejob",
      "url": "https://jobs.lundbeck/job/Copenhagen-Operator-for-evening-shift-Dani/1462185533/"
     },
     {
-     "title": "IT Quality & Compliance Coordinator",
+     "title": "Operatører søges til pakkeri på fast dag- og aftenhold, Finished Goods Production",
      "reason": "ikke studiejob",
-     "url": "https://jobs.lundbeck/job/Copenhagen-IT-Quality-&-Compliance-Coordinator-Dani/1457558233/"
+     "url": "https://jobs.lundbeck/job/Copenhagen-Operat%C3%B8rer-s%C3%B8ges-til-pakkeri-p%C3%A5-fast-dag-og-aftenhold%2C-Finished-Goods-Production-Dani/1462894733/"
     },
     {
      "title": "Antibody Analytical Scientist",
@@ -6529,14 +6576,19 @@
      "url": "https://jobs.lundbeck/job/Copenhagen-Antibody-Analytical-Scientist-Dani/1459668333/"
     },
     {
-     "title": "Global Digital Learning Specialist",
+     "title": "IT Quality & Compliance Coordinator",
      "reason": "ikke studiejob",
-     "url": "https://jobs.lundbeck/job/Copenhagen-Global-Digital-Learning-Specialist-Dani/1460642233/"
+     "url": "https://jobs.lundbeck/job/Copenhagen-IT-Quality-&-Compliance-Coordinator-Dani/1457558233/"
     },
     {
      "title": "Automation Engineer",
      "reason": "ikke studiejob",
      "url": "https://jobs.lundbeck/job/Nyk%C3%B8bing-Sj%C3%A6lland-Automation-Engineer-Zeal/1461434933/"
+    },
+    {
+     "title": "Principal Toxicologist",
+     "reason": "ikke studiejob",
+     "url": "https://jobs.lundbeck/job/Copenhagen-Principal-Toxicologist-Dani/1460209033/"
     }
    ]
   },
@@ -6550,6 +6602,11 @@
      "title": "Finansiel rådgiver til Lån & Spar Østerbro",
      "reason": "ikke studiejob (titel)",
      "url": "https://lsb.easycruit.com/vacancy/3683793/197915?iso=dk"
+    },
+    {
+     "title": "Finansiel rådgiver – Frederiksberg, Falkoner",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://lsb.easycruit.com/vacancy/3674065/197899?iso=dk"
     },
     {
      "title": "Finansiel rådgiver til Lån & Spar i Aarhus",
@@ -6600,11 +6657,6 @@
      "title": "Finansiel rådgiver til Lån & Spar Amager",
      "reason": "ikke studiejob (titel)",
      "url": "https://lsb.easycruit.com/vacancy/3676441/197923?iso=dk"
-    },
-    {
-     "title": "Finansiel rådgiver til Lån & Spar på Peter Bangsvej",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://lsb.easycruit.com/vacancy/3675921/197917?iso=dk"
     },
     {
      "title": "Finansiel rådgiver til Lån & Spar – midt på Frederiksberg",
@@ -6903,9 +6955,9 @@
    ]
   },
   "Netcompany": {
-   "count": 28,
+   "count": 27,
    "reasons": {
-    "ikke studiejob": 28
+    "ikke studiejob": 27
    },
    "examples": [
     {
@@ -7010,10 +7062,46 @@
     }
    ]
   },
-  "Nine United A/S": {
-   "count": 5,
+  "Newsec Property Asset Management Denmark A/S": {
+   "count": 7,
    "reasons": {
-    "ikke studiejob": 4,
+    "ikke studiejob": 7
+   },
+   "examples": [
+    {
+     "title": "Kickstart din karriere som administrationselev i Back Office",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Driftsassistent til erhvervsejendomme",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Driftsleder til nyere boligejendomme i Storkøbenhavn",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Kickstart din karriere som kontorelev i HR",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Driftschef til udvikling af ejendomme",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Driftsleder til ejendomme i Storkøbenhavn",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Handelsansvarlig til Foreningsadministration",
+     "reason": "ikke studiejob"
+    }
+   ]
+  },
+  "Nine United A/S": {
+   "count": 6,
+   "reasons": {
+    "ikke studiejob": 5,
     "opslaget har ingen tekst": 1
    },
    "examples": [
@@ -7034,6 +7122,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Product Developer – Furniture & Objects",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Internship with Nine United",
      "reason": "opslaget har ingen tekst",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2182&ProjectId=143866&DepartmentId=19024&MediaId=5"
@@ -7041,10 +7133,10 @@
    ]
   },
   "Nordea": {
-   "count": 14,
+   "count": 13,
    "reasons": {
     "uden for Danmark": 1,
-    "ikke studiejob": 13
+    "ikke studiejob": 12
    },
    "examples": [
     {
@@ -7108,11 +7200,6 @@
      "url": "https://careers.nordea.com/job/Taastrup-Senior-IT-Analyst-2630/1449396533/?feedId=451033&utm_source=CareerSite"
     },
     {
-     "title": "Senior Software Engineer - AI-Assisted Legacy Modernisation",
-     "reason": "ikke studiejob",
-     "url": "https://careers.nordea.com/job/Helsinki-Senior-Software-Engineer-AI-Assisted-Legacy-Modernisation-00500/1458333433/?feedId=451033&utm_source=CareerSite"
-    },
-    {
      "title": "Senior Strategy Partner in LC&I Office",
      "reason": "ikke studiejob",
      "url": "https://careers.nordea.com/job/Helsinki-Senior-Strategy-Partner-in-LC&I-Office-00500/1458724233/?feedId=451033&utm_source=CareerSite"
@@ -7170,15 +7257,15 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Erfaren leder til Helhedsplejen i Nordfyns Kommune",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Erfaren jurist til Nordfyns Kommune",
      "reason": "ikke studiejob"
     },
     {
      "title": "Bliv ergoterapeut i Dagtilbudsdistrikt Sletten – og vær med til at styrke børns deltagelsesmuligheder",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Bliv en del af aftenteamet på Møllehaven, Bogense",
      "reason": "ikke studiejob"
     }
    ]
@@ -7384,9 +7471,9 @@
    ]
   },
   "Novo Nordisk": {
-   "count": 36,
+   "count": 32,
    "reasons": {
-    "ikke studiejob": 36
+    "ikke studiejob": 32
    },
    "examples": [
     {
@@ -7405,6 +7492,11 @@
      "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Director%2C-Executive-Assistant-to-Global-Research-Capi/1462748533/"
     },
     {
+     "title": "PA VP Assistant",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-PA-VP-Assistant-Capi/1461446533/"
+    },
+    {
      "title": "Vendor Manager",
      "reason": "ikke studiejob (titel)",
      "url": "https://careers.novonordisk.com/job/%C3%98restad-Vendor-Manager-Capi/1459687633/"
@@ -7413,11 +7505,6 @@
      "title": "Senior PV Technology Professional",
      "reason": "ikke studiejob (titel)",
      "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Senior-PV-Technology-Professional-Capi/1461882133/"
-    },
-    {
-     "title": "Senior Application Security Engineer",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Application-Security-Engineer-Capi/1458305833/"
     },
     {
      "title": "Finance Compliance Partner",
@@ -7470,11 +7557,6 @@
      "url": "https://careers.novonordisk.com/job/Hiller%C3%B8d-Product-Development-Engineer-Lead-Capi/1458460633/"
     },
     {
-     "title": "Senior Manager for CMC API Cultivation Pilot Plant",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Senior-Manager-for-CMC-API-Cultivation-Pilot-Plant-Capi/1457184933/"
-    },
-    {
      "title": "Regulatory Principal Specialist, Global Regulatory Lead",
      "reason": "ikke studiejob (titel)",
      "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Principal-Specialist%2C-Global-Regulatory-Lead-Capi/1461387333/"
@@ -7490,16 +7572,6 @@
      "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Clinical-Pharmacology-Specialist-Capi/1460500733/"
     },
     {
-     "title": "Regulatory Affairs Specialist",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Regulatory-Affairs-Specialist-Capi/1460807833/"
-    },
-    {
-     "title": "Associate General Counsel - Consumer Partnerships",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Associate-General-Counsel-Consumer-Partnerships-Capi/1461115333/"
-    },
-    {
      "title": "Senior Platform Engineer, Ballerup, Denmark",
      "reason": "ikke studiejob (titel)",
      "url": "https://careers.novonordisk.com/job/Ballerup-Senior-Platform-Engineer%2C-Ballerup%2C-Denmark-Capi/1462632233/"
@@ -7513,15 +7585,34 @@
      "title": "Occupational Health Physician",
      "reason": "ikke studiejob (titel)",
      "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Occupational-Health-Physician-Capi/1461481033/"
+    },
+    {
+     "title": "Director, Safety Surveillance Development - Rare Disease",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://careers.novonordisk.com/job/S%C3%B8borg-Director%2C-Safety-Surveillance-Development-Rare-Disease-Capi/1462514533/"
+    },
+    {
+     "title": "Data Privacy Consultant",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://careers.novonordisk.com/job/Bagsv%C3%A6rd-Data-Privacy-Consultant-Capi/1463096333/"
+    },
+    {
+     "title": "Health & Safety Partner for CMC Clinical Supplies",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://careers.novonordisk.com/job/M%C3%A5l%C3%B8v-Health-&-Safety-Partner-for-CMC-Clinical-Supplies-Capi/1461428933/"
     }
    ]
   },
   "Novo Nordisk Fonden": {
-   "count": 4,
+   "count": 5,
    "reasons": {
-    "ikke studiejob": 4
+    "ikke studiejob": 5
    },
    "examples": [
+    {
+     "title": "Director of Quantum",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Senior Legal Counsel",
      "reason": "ikke studiejob"
@@ -7541,20 +7632,25 @@
    ]
   },
   "Nykredit": {
-   "count": 22,
+   "count": 21,
    "reasons": {
-    "ikke studiejob": 22
+    "ikke studiejob": 21
    },
    "examples": [
     {
-     "title": "Bliv jurist eller advokat i Banking Legal, Erhverv & Kapital",
+     "title": "Bliv supporter i Bank Erhverv i Høje Taastrup",
      "reason": "ikke studiejob (titel)",
-     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5647"
+     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5694"
     },
     {
-     "title": "Bliv analytiker eller senioranalytiker i Vurdering, Support og Udvikling",
+     "title": "Bliv seniorspecialist til Vulnerability Management",
      "reason": "ikke studiejob (titel)",
-     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5649"
+     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5673"
+    },
+    {
+     "title": "Bliv totalrådgiver i Nykredit og Spar Nord i Slagelse",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5681"
     },
     {
      "title": "Bliv privatrådgiver i Nykredit og Spar Nord i Slagelse",
@@ -7562,9 +7658,9 @@
      "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5680"
     },
     {
-     "title": "Bliv totalrådgiver i Nykredit og Spar Nord i Slagelse",
+     "title": "Bliv jurist eller advokat i Banking Legal, Erhverv & Kapital",
      "reason": "ikke studiejob (titel)",
-     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5681"
+     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5647"
     },
     {
      "title": "Bliv Senior Data Engineer til Financial Crime Prevention",
@@ -7575,11 +7671,6 @@
      "title": "Bliv erhvervsspecialist til Nykredit Leasing",
      "reason": "ikke studiejob (titel)",
      "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5682"
-    },
-    {
-     "title": "Bliv supporter i Bank Erhverv i Høje Taastrup",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5694"
     },
     {
      "title": "Bliv Development Lead til nogle af Danmarks vigtigste realkreditløsninger",
@@ -7625,11 +7716,6 @@
      "title": "Bliv privatrådgiver i Nykredit Spar Nord Lyngby og gør en forskel for vores kunder",
      "reason": "ikke studiejob (titel)",
      "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5406"
-    },
-    {
-     "title": "Bliv totalrådgiver i Nykredit Spar Nord Lyngby og gør en forskel for vores kunder",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://www.nykredit.com/karriere/stillinger/stilling/?jobId=2026-5407"
     },
     {
      "title": "Seniorforretningsanalytiker der vil og kan skabe fremtidens understøttelse af treasury-området",
@@ -7755,9 +7841,9 @@
    ]
   },
   "OK-Fonden": {
-   "count": 6,
+   "count": 7,
    "reasons": {
-    "ikke studiejob": 6
+    "ikke studiejob": 7
    },
    "examples": [
     {
@@ -7778,6 +7864,10 @@
     },
     {
      "title": "OK-Fonden Høng Erhvervsskole søger flere miljøterapeutiske kollegaer",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "faste stillinger som SSH og SSA til OK-Fonden",
      "reason": "ikke studiejob"
     },
     {
@@ -7817,17 +7907,13 @@
    ]
   },
   "PA Consulting Group": {
-   "count": 11,
+   "count": 10,
    "reasons": {
-    "ikke studiejob": 11
+    "ikke studiejob": 10
    },
    "examples": [
     {
      "title": "Management konsulenter - IT Strategy, Sourcing og Business Integration",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Senior Management Consultant - Risk, Compliance & Financial Crime Prevention",
      "reason": "ikke studiejob"
     },
     {
@@ -7948,9 +8034,9 @@
    ]
   },
   "Pandora": {
-   "count": 20,
+   "count": 24,
    "reasons": {
-    "uden for Danmark": 16,
+    "uden for Danmark": 20,
     "ikke studiejob": 4
    },
    "examples": [
@@ -7995,6 +8081,11 @@
      "url": "https://careers.pandoragroup.com/en-gb/student-assistant-hr-m-f-d/job/BDD761F810462E346FB92DF1ABF139AB__en-gb"
     },
     {
+     "title": "Retail Excellence Intern",
+     "reason": "uden for Danmark (La Défense, La D, FR)",
+     "url": "https://careers.pandoragroup.com/en-gb/retail-excellence-intern/job/E0671EFCD8608F3045A6DDC68F6B6C6B__en-gb"
+    },
+    {
      "title": "Manager, Internal Audit",
      "reason": "uden for Danmark (Bangkok, Prav, TH)",
      "url": "https://careers.pandoragroup.com/manager-internal-audit/job/0D486813ADB7F34C1603CE57A719D900"
@@ -8013,6 +8104,11 @@
      "title": "Student Assistant, HR (m/f/d)",
      "reason": "uden for Danmark (Hamburg, HH, DE)",
      "url": "https://careers.pandoragroup.com/student-assistant-hr-m-f-d/job/BDD761F810462E346FB92DF1ABF139AB"
+    },
+    {
+     "title": "Retail Excellence Intern",
+     "reason": "uden for Danmark (La Défense, La D, FR)",
+     "url": "https://careers.pandoragroup.com/retail-excellence-intern/job/E0671EFCD8608F3045A6DDC68F6B6C6B"
     },
     {
      "title": "Manager, Internal Audit",
@@ -8035,6 +8131,11 @@
      "url": "https://careers.pandoragroup.com/pl/student-assistant-hr-m-f-d/job/BDD761F810462E346FB92DF1ABF139AB__pl"
     },
     {
+     "title": "Retail Excellence Intern",
+     "reason": "uden for Danmark (La Défense, La D, FR)",
+     "url": "https://careers.pandoragroup.com/pl/retail-excellence-intern/job/E0671EFCD8608F3045A6DDC68F6B6C6B__pl"
+    },
+    {
      "title": "Manager, Internal Audit",
      "reason": "uden for Danmark (Bangkok, Prav, TH)",
      "url": "https://careers.pandoragroup.com/th/manager-internal-audit/job/0D486813ADB7F34C1603CE57A719D900__th"
@@ -8053,6 +8154,11 @@
      "title": "Student Assistant, HR (m/f/d)",
      "reason": "uden for Danmark (Hamburg, HH, DE)",
      "url": "https://careers.pandoragroup.com/th/student-assistant-hr-m-f-d/job/BDD761F810462E346FB92DF1ABF139AB__th"
+    },
+    {
+     "title": "Retail Excellence Intern",
+     "reason": "uden for Danmark (La Défense, La D, FR)",
+     "url": "https://careers.pandoragroup.com/th/retail-excellence-intern/job/E0671EFCD8608F3045A6DDC68F6B6C6B__th"
     }
    ]
   },
@@ -8066,6 +8172,11 @@
      "title": "Pensionsrådgiver til PensionDanmarks rådgivningscenter",
      "reason": "ikke studiejob (titel)",
      "url": "https://pensiondanmark-career.talent-soft.com/job/job-pensionsradgiver-til-pensiondanmarks-radgivningscenter_127.aspx"
+    },
+    {
+     "title": "Finanselev til Pensionsrådgivning",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://pensiondanmark-career.talent-soft.com/job/job-finanselev-til-pensionsradgivning_146.aspx"
     },
     {
      "title": "AI Business Analyst",
@@ -8091,11 +8202,6 @@
      "title": "Automation Quality & Performance Specialist",
      "reason": "ikke studiejob (titel)",
      "url": "https://pensiondanmark-career.talent-soft.com/job/job-automation-quality-performance-specialist-_144.aspx"
-    },
-    {
-     "title": "Finanselev til Pensionsrådgivning",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://pensiondanmark-career.talent-soft.com/job/job-finanselev-til-pensionsradgivning_146.aspx"
     },
     {
      "title": "Senior Porteføljekonsulent",
@@ -8143,9 +8249,9 @@
    ]
   },
   "Poul Schmith / Kammeradvokaten": {
-   "count": 6,
+   "count": 7,
    "reasons": {
-    "ikke studiejob": 6
+    "ikke studiejob": 7
    },
    "examples": [
     {
@@ -8154,6 +8260,10 @@
     },
     {
      "title": "Junior Sagscontroller til Sagscontrolling og Rejsefunktionen hos Poul Schmith",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "HR Business Partner til Poul Schmiths kontor i Aarhus",
      "reason": "ikke studiejob"
     },
     {
@@ -8388,13 +8498,17 @@
    ]
   },
   "Region Hovedstaden": {
-   "count": 221,
+   "count": 225,
    "reasons": {
-    "ikke studiejob": 217,
-    "ikke studiejob/praktik/graduate": 1,
-    "deltid uden fagligt nøgleord i titlen": 3
+    "ikke studiejob": 221,
+    "ikke studiejob/praktik/graduate": 2,
+    "deltid uden fagligt nøgleord i titlen": 2
    },
    "examples": [
+    {
+     "title": "2 Introduktionsstillinger i Gynækologi og Obstetrik på Amager og Hvidovre Hospital",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "2 nye kollegaer til Hjælpemiddelservice i Center for Service, Logistik og Forsyning på Amager og Hvidovre Hospital",
      "reason": "ikke studiejob"
@@ -8448,6 +8562,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Afsnitsledende overlæge til intensivt sengeafsnit på Psykiatrisk Center Ballerup",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Afsnitsleder for Akutsygepleje Team Vest - en del af Afdeling for Borgernær Sundhed",
      "reason": "ikke studiejob"
     },
@@ -8488,14 +8606,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Børne- og Ungdomspsykiatrisk Center søger Psykolog med autismefaglig ekspertise til udvikling af nye tidlige indsatser i STIME",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Chauffører til prøvetransport - Center for Ejendomme",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Omsorgsfuld og ansvarsbevidst medhjælper/rengøring til Geelsgårdhjemmene",
      "reason": "ikke studiejob/praktik/graduate",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=342&ProjectId=272145&DepartmentId=12105&MediaId=5"
@@ -8506,23 +8616,28 @@
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=342&ProjectId=271934&DepartmentId=14258&MediaId=5"
     },
     {
-     "title": "Recoverymentor søges til lukket specialafsnit for patienter der bor på botilbud, på Psykiatrisk Center København, Bispebjerg-matriklen",
-     "reason": "deltid uden fagligt nøgleord i titlen",
-     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=342&ProjectId=271749&DepartmentId=14370&MediaId=5"
-    },
-    {
      "title": "Recoverymentor til Psykiatrisk Ambulatorium i Helsingør, Psykiatrisk Center Nordsjælland",
      "reason": "deltid uden fagligt nøgleord i titlen",
      "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=342&ProjectId=272032&DepartmentId=22042&MediaId=5"
+    },
+    {
+     "title": "Studentermedhjælpere/sabbatårsstuderende til sundhedsforskning på Herlev og Gen-tofte Hospital, Center for Translational Cardiology and Pragmatic Randomized Tri",
+     "reason": "ikke studiejob/praktik/graduate",
+     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=342&ProjectId=272182&DepartmentId=28519&MediaId=5"
     }
    ]
   },
   "Royal Unibrew": {
-   "count": 9,
+   "count": 10,
    "reasons": {
-    "ikke studiejob": 9
+    "ikke studiejob": 10
    },
    "examples": [
+    {
+     "title": "Executive Assistant",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://career2.successfactors.eu/career?career_ns=job_listing&company=royalunibr&navBarLevel=JOB_SEARCH&rcm_site_locale=da_DK&career_job_req_id=3200&selected_lang=en_GB"
+    },
     {
      "title": "Group Procurement Manager, Marketing & Professional Services",
      "reason": "ikke studiejob (titel)",
@@ -8577,14 +8692,14 @@
    },
    "examples": [
     {
-     "title": "PORTØR",
-     "reason": "ikke studiejob",
-     "url": "https://careers.sasgroup.net/job/Kastrup-PORT%C3%98R/1460122533/"
-    },
-    {
      "title": "EXPERIENCED FIRST OFFICER",
      "reason": "ikke studiejob",
      "url": "https://careers.sasgroup.net/job/Kastrup-EXPERIENCED-FIRST-OFFICER/1288107401/"
+    },
+    {
+     "title": "PORTØR",
+     "reason": "ikke studiejob",
+     "url": "https://careers.sasgroup.net/job/Kastrup-PORT%C3%98R/1460122533/"
     },
     {
      "title": "DIRECT ENTRY CAPTAIN E195 (TR/NTR) - ALL BASES",
@@ -8737,21 +8852,13 @@
    ]
   },
   "Scantox A/S": {
-   "count": 3,
+   "count": 1,
    "reasons": {
-    "ikke studiejob": 3
+    "ikke studiejob": 1
    },
    "examples": [
     {
      "title": "Quality Assurance Associate",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Laborant til vores analyse og præparationslaboratorier",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Bioanalytiker/laborant til Histologisk afdeling",
      "reason": "ikke studiejob"
     }
    ]
@@ -8772,15 +8879,31 @@
     }
    ]
   },
-  "Solrød Kommune": {
-   "count": 14,
+  "Sedgwick Danmark": {
+   "count": 1,
    "reasons": {
-    "ikke studiejob": 13,
+    "uden for Danmark": 1
+   },
+   "examples": [
+    {
+     "title": "College Intern - Talent Acquisition (Part-Time)",
+     "reason": "uden for Danmark (3 steder)"
+    }
+   ]
+  },
+  "Solrød Kommune": {
+   "count": 17,
+   "reasons": {
+    "ikke studiejob": 16,
     "ikke studiejob/praktik/graduate": 1
    },
    "examples": [
     {
      "title": "Udelivspædagog til Naturbørnehaven",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "SSA til aftenvagt på Rehabiliteringen",
      "reason": "ikke studiejob"
     },
     {
@@ -8812,6 +8935,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "PPR Solrød søger en ny psykolog",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Medhjælper (Fleksibel flyver funktion) til Eventyrhaven",
      "reason": "ikke studiejob"
     },
@@ -8832,6 +8959,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Børne- og ungerådgiver til specialområdet i Familieafdelingen i Solrød Kommune",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Vi søger timelønnede medarbejdere søges til Christians Have Plejecenter – primært til aftenvagter og nat",
      "reason": "ikke studiejob/praktik/graduate",
      "url": "https://solrod.career.emply.com/ad/vi-soger-timelonnede-medarbejdere-soges-til-christians-have-plejecenter-primae/yuh5l7"
@@ -8839,12 +8970,12 @@
    ]
   },
   "Statens Rekrutteringsløsning (staten)": {
-   "count": 291,
+   "count": 273,
    "reasons": {
-    "ikke studiejob": 276,
+    "ikke studiejob": 257,
+    "uden for Sjælland": 7,
     "deltid uden fagligt nøgleord i titlen": 1,
-    "ikke studiejob/praktik/graduate": 8,
-    "uden for Sjælland": 6
+    "ikke studiejob/praktik/graduate": 8
    },
    "examples": [
     {
@@ -8888,10 +9019,6 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Akademisk medarbejder med ansvar for faglig koordinering til Kødkontrol-sekretariatet i Aarhus N",
-     "reason": "ikke studiejob"
-    },
-    {
      "title": "Alsidig projektassistent til bygge- og anlægsprojekter",
      "reason": "ikke studiejob"
     },
@@ -8916,7 +9043,7 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Bliv en del af Slotsholmens maskinrum i arbejdet med EU’s erhvervspolitik og konkurrencekraft",
+     "title": "Barselsvikar til Statens It's servicedesk i Ballerup",
      "reason": "ikke studiejob"
     },
     {
@@ -8936,6 +9063,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Botaniker og entomolog til Nordjylland",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Brænder du for corporate finance, økonomiske analyser eller finansiering?",
      "reason": "ikke studiejob"
     },
@@ -8944,8 +9075,13 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Contract manager til Danmarks Fængsler",
+     "title": "Byggeleder til grøn og bæredygtig jernbane",
      "reason": "ikke studiejob"
+    },
+    {
+     "title": "Administrativ medarbejder til arrester i Syddanmarks arrester og tilsyn",
+     "reason": "uden for Sjælland (Region Syddanmark)",
+     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=174252&DepartmentId=19152&MediaId=5"
     },
     {
      "title": "Akademisk medarbejder (Deltid og tidsbegrænset)",
@@ -9025,13 +9161,17 @@
    ]
   },
   "Stevns Kommune": {
-   "count": 21,
+   "count": 24,
    "reasons": {
-    "ikke studiejob": 21
+    "ikke studiejob": 24
    },
    "examples": [
     {
      "title": "Vær med til at forme fremtidens beskæftigelsesindsats i Stevns – med fokus på digitalisering, implementering og gruppeforløb?",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Vi søger en ny kollega til det udekørende team i Socialpsykiatrien i Stevns Kommune",
      "reason": "ikke studiejob"
     },
     {
@@ -9064,6 +9204,10 @@
     },
     {
      "title": "Rødvig Børnecenter søger en pædagog til vuggestuen",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Pædagog til Stevns Dagskole",
      "reason": "ikke studiejob"
     },
     {
@@ -9113,14 +9257,19 @@
     {
      "title": "Afsnitsleder af køkken og rengøring i Sundhed og Omsorg",
      "reason": "ikke studiejob"
+    },
+    {
+     "title": "Afdelingsleder til SFO Hopstar på Store Heddinge Skole(genopslag)",
+     "reason": "ikke studiejob"
     }
    ]
   },
   "Syddjurs Kommune": {
-   "count": 30,
+   "count": 31,
    "reasons": {
     "ikke studiejob": 29,
-    "ikke studiejob/praktik/graduate": 1
+    "ikke studiejob/praktik/graduate": 1,
+    "uden for Sjælland": 1
    },
    "examples": [
     {
@@ -9192,6 +9341,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Pædagog til Kolind SFO og Skole",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Plejehjemsleder til Lillerupparken i Rønde",
      "reason": "ikke studiejob"
     },
@@ -9205,10 +9358,6 @@
     },
     {
      "title": "Har du sans for orden, omsorg og mennesker? Vi søger en rengøringsassistent til vores Borgerteams i hjemmeplejen.",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Genopslag - SyBA søger afdelingsleder til botilbud i Ryomgård",
      "reason": "ikke studiejob"
     },
     {
@@ -9227,6 +9376,11 @@
      "title": "Omsorgsmedarbejder i aftenvagt til Plejehjemmet Rosengården",
      "reason": "ikke studiejob/praktik/graduate",
      "url": "https://syddjurs.career.emply.com/ad/omsorgsmedarbejder-i-aftenvagt-til-plejehjemmet-rosengarden/klra6a"
+    },
+    {
+     "title": "Ebeltoft Ungdomsskolehus søger en kreativ ildsjæl",
+     "reason": "uden for Sjælland (Egedalsvej, 2, 8400, Ebeltoft, Denmark)",
+     "url": "https://syddjurs.career.emply.com/ad/ebeltoft-ungdomsskolehus-soger-en-kreativ-ildsjael/fwhtxr"
     }
    ]
   },
@@ -9249,11 +9403,15 @@
    ]
   },
   "TORM": {
-   "count": 2,
+   "count": 3,
    "reasons": {
-    "ikke studiejob": 2
+    "ikke studiejob": 3
    },
    "examples": [
+    {
+     "title": "Assistant People Manager",
+     "reason": "ikke studiejob"
+    },
     {
      "title": "Crewing Specialist (Makati)",
      "reason": "ikke studiejob"
@@ -9289,17 +9447,13 @@
    ]
   },
   "Tivoli": {
-   "count": 5,
+   "count": 4,
    "reasons": {
-    "ikke studiejob": 5
+    "ikke studiejob": 4
    },
    "examples": [
     {
      "title": "Er du en af Tivolis Crowd Safety kolleger til sommersæsonen 2027?",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Leder af Forlystelsesdrift",
      "reason": "ikke studiejob"
     },
     {
@@ -9317,9 +9471,9 @@
    ]
   },
   "Truvio Commerce Denmark A/S": {
-   "count": 15,
+   "count": 14,
    "reasons": {
-    "ikke studiejob": 15
+    "ikke studiejob": 14
    },
    "examples": [
     {
@@ -9340,10 +9494,6 @@
     },
     {
      "title": "Partner Sales Executive, Business Central",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Accounts Payable (AP) Specialist",
      "reason": "ikke studiejob"
     },
     {
@@ -9385,31 +9535,21 @@
    ]
   },
   "Tryg": {
-   "count": 16,
+   "count": 19,
    "reasons": {
-    "ikke studiejob": 14,
+    "ikke studiejob": 17,
     "uden for Sjælland": 2
    },
    "examples": [
     {
-     "title": "Sanctions Officer til Trygs centrale enhed til sanktionsscreening og forebyggelse af hvidvask (AML)",
+     "title": "Leder til Mæglersupport, Commercial Lines DK",
      "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Sanctions-Officer-til-Trygs-centrale-enhed-til-sanktionsscreening-og-forebyggelse-af-hvidvask-%28AML%29/1462284833/"
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Leder-til-M%C3%A6glersupport%2C-Commercial-Lines-DK/1463060533/"
     },
     {
      "title": "Skadebehandler til Bilskade i TJM Forsikring (Vikariat)",
      "reason": "ikke studiejob",
      "url": "https://careers.tryg.com/TJM/job/Valby-Skadebehandler-til-Bilskade-i-TJM-Forsikring-%28Vikariat%29/1433984133/"
-    },
-    {
-     "title": "Aktuar til Alka Pricing and Modelling",
-     "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Aktuar-til-Alka-Pricing-and-Modelling/1461013633/"
-    },
-    {
-     "title": "Salgstalent til rolle som forsikringsrådgiver",
-     "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/%C3%85rhus-N-Salgstalent-til-rolle-som-forsikringsr%C3%A5dgiver/1391717633/"
     },
     {
      "title": "Data Platform Governance Architect",
@@ -9422,9 +9562,29 @@
      "url": "https://careers.tryg.com/Alka/job/Ballerup-Medlemsr%C3%A5dgiver-med-fokus-p%C3%A5-medlemskontakt-og-m%C3%B8debooking/1458390933/"
     },
     {
-     "title": "Data Platform Governance Architect",
+     "title": "Kunderådgiver til Retention",
      "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Data-Platform-Governance-Architect/1458061633/"
+     "url": "https://careers.tryg.com/Tryg/job/N%C3%A6stved-Kunder%C3%A5dgiver-til-Retention/1458941533/"
+    },
+    {
+     "title": "Portfolio Analyst, Commercial Lines DK",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Portfolio-Analyst%2C-Commercial-Lines-DK/1462140633/"
+    },
+    {
+     "title": "IT Sourcing Manager",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-IT-Sourcing-Manager/1462437533/"
+    },
+    {
+     "title": "Landbrugsrådgiver",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/%C3%85rhus-N-Landbrugsr%C3%A5dgiver/1462832733/"
+    },
+    {
+     "title": "Salgschef til Alka Outbound",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Alka/job/Ballerup-Salgschef-til-Alka-Outbound/1424748633/"
     },
     {
      "title": "Business Development Manager - Digitale kundeoplevelser (B2B), Commercial Lines DK",
@@ -9437,29 +9597,34 @@
      "url": "https://careers.tryg.com/Tryg/job/Ballerup-Videoproducer-%28projektans%C3%A6ttelse%29/1461837833/"
     },
     {
-     "title": "Kunderådgiver til Retention",
+     "title": "Aktuar til Alka Pricing and Modelling",
      "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/N%C3%A6stved-Kunder%C3%A5dgiver-til-Retention/1458941533/"
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Aktuar-til-Alka-Pricing-and-Modelling/1461013633/"
+    },
+    {
+     "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Digital-Business-Analyst-M%C3%A6glerportalen-%28B2B%29%2C-Commercial-Lines-DK/1462955533/"
+    },
+    {
+     "title": "Sanctions Officer til Trygs centrale enhed til sanktionsscreening og forebyggelse af hvidvask (AML)",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Sanctions-Officer-til-Trygs-centrale-enhed-til-sanktionsscreening-og-forebyggelse-af-hvidvask-%28AML%29/1462284833/"
+    },
+    {
+     "title": "Salgstalent til rolle som forsikringsrådgiver",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/%C3%85rhus-N-Salgstalent-til-rolle-som-forsikringsr%C3%A5dgiver/1391717633/"
+    },
+    {
+     "title": "Data Platform Governance Architect",
+     "reason": "ikke studiejob",
+     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Data-Platform-Governance-Architect/1458061633/"
     },
     {
      "title": "Bliv privatassurandør i Trygs nye salgskanal - vi søger i hele Danmark",
      "reason": "ikke studiejob",
      "url": "https://careers.tryg.com/Tryg/job/Ballerup-Bliv-privatassurand%C3%B8r-i-Trygs-nye-salgskanal-vi-s%C3%B8ger-i-hele-Danmark/1454144733/"
-    },
-    {
-     "title": "Portfolio Analyst",
-     "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/Ballerup-Portfolio-Analyst/1462140633/"
-    },
-    {
-     "title": "IT Sourcing Manager",
-     "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Tryg/job/Ballerup-IT-Sourcing-Manager/1462437533/"
-    },
-    {
-     "title": "Salgschef til Alka Outbound",
-     "reason": "ikke studiejob",
-     "url": "https://careers.tryg.com/Alka/job/Ballerup-Salgschef-til-Alka-Outbound/1424748633/"
     },
     {
      "title": "Studentermedhjælper til Kundefront Partnersalg",
@@ -9564,7 +9729,7 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Lead AI/ML Architect",
+     "title": "Lead AI/ML Engineer",
      "reason": "ikke studiejob"
     },
     {
@@ -9582,18 +9747,14 @@
    ]
   },
   "Udviklings- og Forenklingsstyrelsen": {
-   "count": 56,
+   "count": 57,
    "reasons": {
     "ikke studiejob": 55,
-    "uden for Sjælland": 1
+    "uden for Sjælland": 2
    },
    "examples": [
     {
      "title": "Adjunkter/lektorer søges til læreruddannelsen og professionsmasteruddannelsen i undervisning og skoleudvikling ved UC SYD",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "Administrativ medarbejder søges til UC SYD Campus Aabenraa",
      "reason": "ikke studiejob"
     },
     {
@@ -9606,6 +9767,10 @@
     },
     {
      "title": "Bager-/konditorfaglærer til UCH - vær med til at uddanne fremtidens faglærte",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Bliv underviser på AARHUS TECHs bygningsmaleruddannelse",
      "reason": "ikke studiejob"
     },
     {
@@ -9673,6 +9838,10 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Serviceassistentelev søges til TEC – med speciale i virksomhedsservice",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Studieadministrativ medarbejder til processer og optag",
      "reason": "ikke studiejob"
     },
@@ -9685,8 +9854,9 @@
      "reason": "ikke studiejob"
     },
     {
-     "title": "Søg uopfordret",
-     "reason": "ikke studiejob"
+     "title": "SPS-medarbejder",
+     "reason": "uden for Sjælland (Sønderhøj Sønderhøj 30, 8260 Viby J)",
+     "url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194590&DepartmentId=8299&MediaId=5"
     },
     {
      "title": "Studentermedhjælper til studieadministration",
@@ -9696,9 +9866,9 @@
    ]
   },
   "Vallensbæk Kommune": {
-   "count": 8,
+   "count": 11,
    "reasons": {
-    "ikke studiejob": 8
+    "ikke studiejob": 11
    },
    "examples": [
     {
@@ -9714,11 +9884,23 @@
      "reason": "ikke studiejob"
     },
     {
+     "title": "Koordinator med fagligt ansvar for Digital sikkerhed",
+     "reason": "ikke studiejob"
+    },
+    {
      "title": "Livredder / teknisk servicemedarbejder til dameafdelingen i Vallensbæk Vand- og Idrætsby – 37 timer",
      "reason": "ikke studiejob"
     },
     {
      "title": "Medhjælper / PAU til Kirkebæk",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Social- og sundhedsassistent til aftenvagt på Højstruphave Plejecenter",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Social- og sundhedsassistent til dagvagt på Højstruphave Plejecenter",
      "reason": "ikke studiejob"
     },
     {
@@ -9736,9 +9918,9 @@
    ]
   },
   "Vejen Kommune": {
-   "count": 32,
+   "count": 33,
    "reasons": {
-    "ikke studiejob": 31,
+    "ikke studiejob": 32,
     "uden for Sjælland": 1
    },
    "examples": [
@@ -9780,6 +9962,10 @@
     },
     {
      "title": "SSA/SSH søges til Hjemmeplejen Vejen Syd",
+     "reason": "ikke studiejob"
+    },
+    {
+     "title": "Socialrådgiver til Introduktion- og udviklingscenter",
      "reason": "ikke studiejob"
     },
     {
@@ -9836,10 +10022,6 @@
     },
     {
      "title": "Dygtig planlægger søges til at designe det gode hverdagsliv",
-     "reason": "ikke studiejob"
-    },
-    {
-     "title": "DIN FAGLIGHED KAN GØRE EN FORSKEL - Nørrevang søger en social- og sundhedsassistent",
      "reason": "ikke studiejob"
     },
     {
@@ -9905,10 +10087,10 @@
    ]
   },
   "Ørsted": {
-   "count": 30,
+   "count": 33,
    "reasons": {
-    "ikke studiejob": 15,
-    "uden for Danmark": 15
+    "ikke studiejob": 16,
+    "uden for Danmark": 17
    },
    "examples": [
     {
@@ -9962,14 +10144,14 @@
      "url": "https://orsted.com/en/careers/vacancies-list/2026/09/32610-industrielektriker-laerling-til-nybro-gasbehandlingsanlaeg"
     },
     {
-     "title": "Senior Mechanical Specialist til Skærbækværket eller Avedøreværket",
-     "reason": "ikke studiejob (titel)",
-     "url": "https://orsted.com/en/careers/vacancies-list/2026/11/32904-senior-mechanical-specialist-til-skaerbaekvaerket-eller-avedoerevaerket"
-    },
-    {
      "title": "Senior Sustainability Advisor",
      "reason": "ikke studiejob (titel)",
      "url": "https://orsted.com/en/careers/vacancies-list/2026/11/32995-senior-sustainability-advisor"
+    },
+    {
+     "title": "Senior Mechanical Specialist til Skærbækværket eller Avedøreværket",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://orsted.com/en/careers/vacancies-list/2026/11/32904-senior-mechanical-specialist-til-skaerbaekvaerket-eller-avedoerevaerket"
     },
     {
      "title": "SCADA Engineer",
@@ -10017,6 +10199,11 @@
      "url": "https://orsted.com/en/careers/vacancies-list/2026/11/32949-senior-brand-specialist-maternity-cover"
     },
     {
+     "title": "Consents And Environment Coordinator, Fixed Term Contract",
+     "reason": "uden for Danmark (Taiwan Taipei City)",
+     "url": "https://orsted.com/en/careers/vacancies-list/2026/12/33040-consents-and-environment-coordinator-fixed-term-contract"
+    },
+    {
      "title": "Head Of Tools Coordination & Maintenance",
      "reason": "ikke studiejob (titel)",
      "url": "https://orsted.com/en/careers/vacancies-list/2026/11/32947-head-of-tools-coordination-and-maintenance"
@@ -10032,14 +10219,14 @@
      "url": "https://orsted.com/en/careers/vacancies-list/2026/07/32636-trading-system-engineer"
     },
     {
-     "title": "Senior AWS Platform Engineer",
-     "reason": "uden for Danmark (Malaysia Kuala Lumpur)",
-     "url": "https://orsted.com/en/careers/vacancies-list/2026/07/32311-senior-aws-platform-engineer"
-    },
-    {
      "title": "Mechanical Reliability Engineer",
      "reason": "uden for Danmark (Taiwan Taichung City)",
      "url": "https://orsted.com/en/careers/vacancies-list/2026/12/32992-mechanical-reliability-engineer"
+    },
+    {
+     "title": "Senior AWS Platform Engineer",
+     "reason": "uden for Danmark (Malaysia Kuala Lumpur)",
+     "url": "https://orsted.com/en/careers/vacancies-list/2026/07/32311-senior-aws-platform-engineer"
     },
     {
      "title": "Senior Wind Technician",
@@ -10050,6 +10237,16 @@
      "title": "Transmission Specialist",
      "reason": "uden for Danmark (United States East Setauket)",
      "url": "https://orsted.com/en/careers/vacancies-list/2026/06/32565-transmission-specialist"
+    },
+    {
+     "title": "Wind Technician",
+     "reason": "uden for Danmark (Netherlands Vlissingen)",
+     "url": "https://orsted.com/en/careers/vacancies-list/2026/12/33035-wind-technician"
+    },
+    {
+     "title": "Head of Project Controls Excellence (m/f/d)",
+     "reason": "ikke studiejob (titel)",
+     "url": "https://orsted.com/en/careers/vacancies-list/2026/12/33056-head-of-project-controls-excellence-m-f-d"
     },
     {
      "title": "Associate Lead / Lead Business Controller",

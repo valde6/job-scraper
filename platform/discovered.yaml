@@ -1079,3 +1079,13 @@ employers:
     at: '2026-12-02'
     via: jobindex-link
     evidence: https://karnovgroupdenmark.teamtailor.com/sso_login
+- name: Newsec Property Asset Management Denmark A/S
+  career_url: https://career.newsec.dk
+  status: opdaget
+  source:
+    type: teamtailor
+    url: https://career.newsec.dk
+  discovered:
+    at: '2026-12-04'
+    via: jobindex-link
+    evidence: https://career.newsec.dk/jobs/8837408-kickstart-din-karriere-som-administrationselev-i-back-office?promotion=2326416-jobindex

@@ -1,54 +1,94 @@
 {
- "started": "2026-12-02T22:49:06+00:00",
- "ads_read": 41,
+ "started": "2026-12-04T02:04:10+00:00",
+ "ads_read": 33,
  "candidates": [
   {
-   "name": "Nordværk I/S",
-   "type": "hrmanager",
+   "name": "Newsec Property Asset Management Denmark A/S",
+   "type": "teamtailor",
    "cfg": {
-    "cid": "2768",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2768&ProjectId=143931&DepartmentId=18973&MediaId=4629"
+    "url": "https://career.newsec.dk"
    },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=2768&ProjectId=143931&DepartmentId=18973&MediaId=4629",
-   "cid": "2768",
-   "listed": 10,
+   "evidence": "https://career.newsec.dk/jobs/8837408-kickstart-din-karriere-som-administrationselev-i-back-office?promotion=2326416-jobindex",
+   "listed": 8,
+   "matched": 1
+  },
+  {
+   "name": "Københavns Professionshøjskole",
+   "type": "emply",
+   "cfg": {
+    "url": "https://kp.career.emply.com"
+   },
+   "evidence": "https://kp.career.emply.com/ad/adjunkt-lektor-til-undervisning-og-vejledning-pa-bioanalytikeruddannelsen/92eznu/da",
+   "listed": 0,
    "matched": 0
   },
   {
-   "name": "Karnov Group Denmark A/S",
+   "name": "Konsulenthuset ballisager A/S",
    "type": "teamtailor",
    "cfg": {
-    "url": "https://karnovgroupdenmark.teamtailor.com"
+    "url": "https://app.teamtailor.com"
    },
-   "evidence": "https://karnovgroupdenmark.teamtailor.com/sso_login",
-   "listed": 2,
-   "matched": 1
+   "evidence": "https://app.teamtailor.com/companies/_zuju5UIDtA@eu/dashboard",
+   "listed": 0,
+   "matched": 0
   }
  ],
  "added": [
   {
-   "name": "Nordværk I/S",
-   "type": "hrmanager",
-   "listed": 10,
-   "matched": 0
-  },
-  {
-   "name": "Karnov Group Denmark A/S",
+   "name": "Newsec Property Asset Management Denmark A/S",
    "type": "teamtailor",
-   "listed": 2,
+   "listed": 8,
    "matched": 1
   }
  ],
  "rejected": [
   {
-   "name": "UC SYD",
+   "name": "Odense Kommune",
+   "type": "hrmanager",
+   "cfg": {
+    "cid": "3256",
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3256&ProjectId=145110&DepartmentId=19365&MediaId=4630&SkipAdvertisement=true"
+   },
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3256&ProjectId=145110&DepartmentId=19365&MediaId=4630&SkipAdvertisement=true",
+   "reason": "HR-Manager-alias ikke fundet"
+  },
+  {
+   "name": "Københavns Professionshøjskole",
+   "type": "emply",
+   "cfg": {
+    "url": "https://kp.career.emply.com"
+   },
+   "evidence": "https://kp.career.emply.com/ad/adjunkt-lektor-til-undervisning-og-vejledning-pa-bioanalytikeruddannelsen/92eznu/da",
+   "reason": "0 opslag"
+  },
+  {
+   "name": "Erhvervsakademi Aarhus",
    "type": "hrmanager",
    "cfg": {
     "cid": "5001",
-    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194588&DepartmentId=8359&MediaId=5"
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194590&DepartmentId=8299&MediaId=59"
    },
-   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194588&DepartmentId=8359&MediaId=5",
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=5001&ProjectId=194590&DepartmentId=8299&MediaId=59",
    "reason": "HR-Manager-alias ikke fundet"
+  },
+  {
+   "name": "Køge Kommune",
+   "type": "hrmanager",
+   "cfg": {
+    "cid": "3378",
+    "probe_url": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3378&ProjectId=143673&DepartmentId=19158&MediaId=4634"
+   },
+   "evidence": "https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3378&ProjectId=143673&DepartmentId=19158&MediaId=4634",
+   "reason": "HR-Manager-alias ikke fundet"
+  },
+  {
+   "name": "Konsulenthuset ballisager A/S",
+   "type": "teamtailor",
+   "cfg": {
+    "url": "https://app.teamtailor.com"
+   },
+   "evidence": "https://app.teamtailor.com/companies/_zuju5UIDtA@eu/dashboard",
+   "reason": "0 opslag"
   }
  ]
 }
