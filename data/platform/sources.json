@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:07:00+00:00",
+ "generated_at": "2026-12-04T01:31:22+00:00",
  "sources": [
   {
    "name": "Novo Nordisk",
@@ -37,15 +37,15 @@
    "name": "Danske Bank",
    "type": "oracle",
    "ok": true,
-   "listed": 5,
-   "matched": 2,
+   "listed": 3,
+   "matched": 1,
    "error": null
   },
   {
    "name": "Deloitte",
    "type": "smartrecruiters",
    "ok": true,
-   "listed": 19,
+   "listed": 22,
    "matched": 1,
    "error": null
   },
@@ -55,7 +55,7 @@
    "ok": false,
    "listed": null,
    "matched": null,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/job/Copenhagen/Bliv-revisortrainee-hos-PwC-Hellerup---start-din-karriere-og"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Campus_Careers/jobs"
   },
   {
    "name": "Carlsberg",
@@ -109,7 +109,7 @@
    "name": "Nykredit",
    "type": "browser",
    "ok": true,
-   "listed": 26,
+   "listed": 25,
    "matched": 4,
    "error": null
   },
@@ -213,7 +213,7 @@
    "name": "Dansk Industri",
    "type": "teamtailor",
    "ok": true,
-   "listed": 10,
+   "listed": 8,
    "matched": 4,
    "error": null
   },
@@ -229,7 +229,7 @@
    "name": "Ørsted",
    "type": "browser",
    "ok": true,
-   "listed": 30,
+   "listed": 33,
    "matched": 0,
    "error": null
   },
@@ -237,7 +237,7 @@
    "name": "KPMG",
    "type": "hrmanager",
    "ok": true,
-   "listed": 7,
+   "listed": 8,
    "matched": 0,
    "error": null
   },
@@ -261,7 +261,7 @@
    "name": "PA Consulting Group",
    "type": "smartrecruiters",
    "ok": true,
-   "listed": 11,
+   "listed": 10,
    "matched": 0,
    "error": null
   },
@@ -277,7 +277,7 @@
    "name": "Danske Commodities",
    "type": "teamtailor",
    "ok": true,
-   "listed": 7,
+   "listed": 6,
    "matched": 1,
    "error": null
   },
@@ -285,7 +285,7 @@
    "name": "Netcompany",
    "type": "smartrecruiters",
    "ok": true,
-   "listed": 32,
+   "listed": 31,
    "matched": 3,
    "error": null
   },
@@ -341,7 +341,7 @@
    "name": "IKEA",
    "type": "generic",
    "ok": true,
-   "listed": 30,
+   "listed": 26,
    "matched": 0,
    "error": null
   },
@@ -405,7 +405,7 @@
    "name": "(Jobindex RSS)",
    "type": "jobindex",
    "ok": true,
-   "listed": 395,
+   "listed": 387,
    "matched": 31,
    "error": null
   }
